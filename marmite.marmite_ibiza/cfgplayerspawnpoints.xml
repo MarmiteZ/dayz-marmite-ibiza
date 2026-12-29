@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<playerspawnpoints>
+    <fresh>
+        <spawn_params>
+            <min_dist_infected>30</min_dist_infected>
+            <max_dist_infected>70</max_dist_infected>
+            <min_dist_player>65</min_dist_player>
+            <max_dist_player>150</max_dist_player>
+            <min_dist_static>0</min_dist_static>
+            <max_dist_static>2</max_dist_static>
+        </spawn_params>
+        <generator_params>
+            <grid_density>4</grid_density>
+            <grid_width>200</grid_width>
+            <grid_height>200</grid_height>
+            <min_dist_static>0</min_dist_static>
+            <max_dist_static>2</max_dist_static>
+            <min_steepness>-45</min_steepness>
+            <max_steepness>45</max_steepness>
+        </generator_params>
+        <group_params>
+            <enablegroups>true</enablegroups>
+            <groups_as_regular>true</groups_as_regular>
+            <lifetime>120</lifetime>
+            <counter>2</counter>
+        </group_params>
+        <generator_posbubbles>
+            <group name="EsPaTorratWest">
+                <pos x="10810.000000" z="13830.000000" />
+            </group>
+            <group name="EsPaTorratCove">
+                <pos x="11140.000000" z="14440.000000" />
+            </group>
+            <group name="SesTostades">
+                <pos x="11490.000000" z="14460.000000" />
+            </group>
+            <group name="NorthCape">
+                <pos x="12080.000000" z="14470.000000" />
+            </group>
+            <group name="SmugglerCove">
+                <pos x="12478.000000" z="13712.000000" />
+            </group>
+            <group name="NortheastCove">
+                <pos x="12930.000000" z="13830.000000" />
+            </group>
+            <group name="FarDeSaTorradaN">
+                <pos x="13580.000000" z="12980.000000" />
+            </group>
+            <group name="CalaTorradaSouth">
+                <pos x="13600.000000" z="12180.000000" />
+            </group>
+        <group name="SantFreshieDelMar">
+                <pos x="13748.000000" z="13634.000000" />
+            </group>
+        </generator_posbubbles>
+    </fresh>
+    <hop>
+        <spawn_params>
+            <min_dist_infected>30.0</min_dist_infected>
+            <max_dist_infected>70.0</max_dist_infected>
+            <min_dist_player>25.0</min_dist_player>
+            <max_dist_player>70.0</max_dist_player>
+            <min_dist_static>0.5</min_dist_static>
+            <max_dist_static>2.0</max_dist_static>
+        </spawn_params>
+        <generator_params>
+            <grid_density>4</grid_density>
+            <grid_width>150</grid_width>
+            <grid_height>150</grid_height>
+            <min_dist_static>0</min_dist_static>
+            <max_dist_static>2</max_dist_static>
+            <min_steepness>-45</min_steepness>
+            <max_steepness>45</max_steepness>
+        </generator_params>
+        <group_params>
+            <enablegroups>false</enablegroups>
+            <groups_as_regular>true</groups_as_regular>
+            <lifetime>360</lifetime>
+            <counter>-1</counter>
+        </group_params>
+        <generator_posbubbles>
+            <group name="IbizaCity">
+                <pos x="8480.000000" z="6570.000000" />
+                <pos x="8600.000000" z="7370.000000" />
+                <pos x="8640.000000" z="6810.000000" />
+                <pos x="8840.000000" z="7370.000000" />
+                <pos x="8480.000000" z="6370.000000" />
+            </group>
+            <group name="SantJordiCoast">
+                <pos x="7870.000000" z="6310.000000" />
+                <pos x="8310.000000" z="6470.000000" />
+                <pos x="7710.000000" z="6070.000000" />
+                <pos x="7950.000000" z="6030.000000" />
+                <pos x="7550.000000" z="5950.000000" />
+            </group>
+            <group name="SesPortesCoast">
+                <pos x="7180.000000" z="3840.000000" />
+                <pos x="8020.000000" z="3840.000000" />
+                <pos x="7620.000000" z="4640.000000" />
+                <pos x="7220.000000" z="4480.000000" />
+            </group>
+            <group name="CalaMarmiteWest">
+                <pos x="2240.000000" z="5110.000000" />
+            </group>
+            <group name="AlcaToastCoast">
+                <pos x="2760.000000" z="8520.000000" />
+                <pos x="3120.000000" z="8760.000000" />
+                <pos x="2800.000000" z="8760.000000" />
+                <pos x="3080.000000" z="8960.000000" />
+                <pos x="2520.000000" z="8520.000000" />
+            </group>
+            <group name="SantAntoast">
+                <pos x="4780.000000" z="8800.000000" />
+                <pos x="4780.000000" z="9480.000000" />
+                <pos x="5060.000000" z="8640.000000" />
+                <pos x="5260.000000" z="8560.000000" />
+                <pos x="5100.000000" z="8920.000000" />
+            </group>
+            <group name="SantMiquelNorth">
+                <pos x="9560.000000" z="13500.000000" />
+                <pos x="9120.000000" z="12940.000000" />
+                <pos x="9120.000000" z="12780.000000" />
+                <pos x="9680.000000" z="13100.000000" />
+                <pos x="9560.000000" z="13260.000000" />
+            </group>
+            <group name="FarDeSaTorrada">
+                <pos x="13300.000000" z="13000.000000" />
+                <pos x="13460.000000" z="12200.000000" />
+                <pos x="12940.000000" z="13200.000000" />
+                <pos x="13620.000000" z="12160.000000" />
+            </group>
+            <group name="LasDaliasCoast">
+                <pos x="12760.000000" z="10400.000000" />
+                <pos x="12960.000000" z="10240.000000" />
+                <pos x="13000.000000" z="10440.000000" />
+                <pos x="13120.000000" z="10720.000000" />
+            </group>
+            <group name="SantaEularia">
+                <pos x="12180.000000" z="9720.000000" />
+                <pos x="11540.000000" z="9560.000000" />
+                <pos x="12500.000000" z="10000.000000" />
+                <pos x="12340.000000" z="10200.000000" />
+                <pos x="12380.000000" z="10360.000000" />
+            </group>
+            <group name="ElUltimoBaile">
+                <pos x="10880.000000" z="8340.000000" />
+                <pos x="11000.000000" z="8100.000000" />
+                <pos x="10040.000000" z="6860.000000" />
+                <pos x="10720.000000" z="8060.000000" />
+                <pos x="10640.000000" z="8220.000000" />
+            </group>
+        </generator_posbubbles>
+    </hop>
+    <travel>
+        <spawn_params>
+            <min_dist_infected>30.0</min_dist_infected>
+            <max_dist_infected>70.0</max_dist_infected>
+            <min_dist_player>25.0</min_dist_player>
+            <max_dist_player>70.0</max_dist_player>
+            <min_dist_static>0.5</min_dist_static>
+            <max_dist_static>2.0</max_dist_static>
+        </spawn_params>
+        <generator_params>
+            <grid_density>4</grid_density>
+            <grid_width>150</grid_width>
+            <grid_height>150</grid_height>
+            <min_dist_static>0</min_dist_static>
+            <max_dist_static>2</max_dist_static>
+            <min_steepness>-45</min_steepness>
+            <max_steepness>45</max_steepness>
+        </generator_params>
+        <group_params>
+            <enablegroups>false</enablegroups>
+            <groups_as_regular>true</groups_as_regular>
+            <lifetime>360</lifetime>
+            <counter>-1</counter>
+        </group_params>
+        <generator_posbubbles>
+            <group name="IbizaCity">
+                <pos x="8480.000000" z="6570.000000" />
+                <pos x="8600.000000" z="7370.000000" />
+                <pos x="8640.000000" z="6810.000000" />
+                <pos x="8840.000000" z="7370.000000" />
+                <pos x="8480.000000" z="6370.000000" />
+            </group>
+            <group name="SantJordiCoast">
+                <pos x="7870.000000" z="6310.000000" />
+                <pos x="8310.000000" z="6470.000000" />
+                <pos x="7710.000000" z="6070.000000" />
+                <pos x="7950.000000" z="6030.000000" />
+                <pos x="7550.000000" z="5950.000000" />
+            </group>
+            <group name="SesPortesCoast">
+                <pos x="7180.000000" z="3840.000000" />
+                <pos x="8020.000000" z="3840.000000" />
+                <pos x="7620.000000" z="4640.000000" />
+                <pos x="7220.000000" z="4480.000000" />
+            </group>
+            <group name="CalaMarmiteWest">
+                <pos x="2240.000000" z="5110.000000" />
+            </group>
+            <group name="AlcaToastCoast">
+                <pos x="2760.000000" z="8520.000000" />
+                <pos x="3120.000000" z="8760.000000" />
+                <pos x="2800.000000" z="8760.000000" />
+                <pos x="3080.000000" z="8960.000000" />
+                <pos x="2520.000000" z="8520.000000" />
+            </group>
+            <group name="SantAntoast">
+                <pos x="4780.000000" z="8800.000000" />
+                <pos x="4780.000000" z="9480.000000" />
+                <pos x="5060.000000" z="8640.000000" />
+                <pos x="5260.000000" z="8560.000000" />
+                <pos x="5100.000000" z="8920.000000" />
+            </group>
+            <group name="SantMiquelNorth">
+                <pos x="9560.000000" z="13500.000000" />
+                <pos x="9120.000000" z="12940.000000" />
+                <pos x="9120.000000" z="12780.000000" />
+                <pos x="9680.000000" z="13100.000000" />
+                <pos x="9560.000000" z="13260.000000" />
+            </group>
+            <group name="FarDeSaTorrada">
+                <pos x="13300.000000" z="13000.000000" />
+                <pos x="13460.000000" z="12200.000000" />
+                <pos x="12940.000000" z="13200.000000" />
+                <pos x="13620.000000" z="12160.000000" />
+            </group>
+            <group name="LasDaliasCoast">
+                <pos x="12760.000000" z="10400.000000" />
+                <pos x="12960.000000" z="10240.000000" />
+                <pos x="13000.000000" z="10440.000000" />
+                <pos x="13120.000000" z="10720.000000" />
+            </group>
+            <group name="SantaEularia">
+                <pos x="12180.000000" z="9720.000000" />
+                <pos x="11540.000000" z="9560.000000" />
+                <pos x="12500.000000" z="10000.000000" />
+                <pos x="12340.000000" z="10200.000000" />
+                <pos x="12380.000000" z="10360.000000" />
+            </group>
+            <group name="ElUltimoBaile">
+                <pos x="10880.000000" z="8340.000000" />
+                <pos x="11000.000000" z="8100.000000" />
+                <pos x="10040.000000" z="6860.000000" />
+                <pos x="10720.000000" z="8060.000000" />
+                <pos x="10640.000000" z="8220.000000" />
+            </group>
+        </generator_posbubbles>
+    </travel>
+</playerspawnpoints>

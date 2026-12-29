@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<territory-type>
+    <!-- Bear Territory 1: Mountain Spring Backcountry -->
+    <territory color="4294923520">
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="12993.0" z="13027.0" r="150"/>
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="13099.0" z="13117.0" r="150"/>
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="12849.0" z="12963.0" r="140"/>
+    </territory>
+    <!-- Bear Territory 2: Can Ombra Remote Wilderness -->
+    <territory color="4294923520">
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="13061.0" z="13209.0" r="150"/>
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="13173.0" z="13309.4" r="150"/>
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="12917.0" z="13109.0" r="140"/>
+    </territory>
+    <!-- Bear Territory 3: Cooter's Ridge High Wilderness -->
+    <territory color="4294923520">
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="9614.0" z="13320.0" r="150"/>
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="9696.0" z="13410.0" r="150"/>
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="9470.0" z="13220.0" r="140"/>
+    </territory>
+    <!-- Bear Territory 4: Smuggler Cove Remote Headland -->
+    <territory color="4294923520">
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="12500.0" z="13794.8" r="150"/>
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="12527.8" z="13804.7" r="150"/>
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="12357.6" z="13668.0" r="140"/>
+    </territory>
+    <!-- Bear Territory 5: Order of Lord Litten Deep Woods -->
+    <territory color="4294923520">
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="12671.0" z="12876.6" r="150"/>
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="12795.0" z="12977.0" r="150"/>
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="12521.0" z="12787.0" r="140"/>
+    </territory>
+    <!-- Bear Territory 6: Far de Sa Torrada Remote Headland -->
+    <territory color="4294923520">
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="14140.0" z="13127.0" r="150"/>
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="14138.2" z="13121.6" r="150"/>
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="13996.0" z="13056.6" r="140"/>
+    </territory>
+    <!-- Bear Territory 7: Cova de Can Marca Northern Ridges -->
+    <territory color="4294923520">
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="9190.0" z="13244.0" r="150"/>
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="9320.0" z="13298.0" r="150"/>
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="9070.0" z="13132.0" r="140"/>
+    </territory>
+    <!-- Bear Territory 8: Castell de Sa Crosta Mountain Ridge -->
+    <territory color="4294923520">
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="8450.0" z="11950.0" r="150"/>
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="8580.0" z="12040.0" r="150"/>
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="8330.0" z="11850.0" r="140"/>
+    </territory>
+    <!-- Bear Territory 9: Presa de Sa Marmita Remote Valley -->
+    <territory color="4294923520">
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="7332.0" z="10450.0" r="150"/>
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="7450.0" z="10540.0" r="150"/>
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="7200.0" z="10350.0" r="140"/>
+    </territory>
+    <!-- Bear Territory 10: Bosque del Cabo Perdido Deep Forest -->
+    <territory color="4294923520">
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="3427.0" z="5051.8" r="150"/>
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="3545.0" z="5145.0" r="150"/>
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="3319.0" z="4931.0" r="140"/>
+    </territory>
+    <!-- Bear Territory 11: Bosque de las Sombras Remote Ravine -->
+    <territory color="4294923520">
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="2995.0" z="8382.0" r="150"/>
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="3125.0" z="8472.0" r="150"/>
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="2875.0" z="8282.0" r="140"/>
+    </territory>
+    <!-- Bear Territory 12: Bosque del Lodo Negro Backcountry -->
+    <territory color="4294923520">
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="10150.0" z="7430.0" r="150"/>
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="10280.0" z="7520.0" r="150"/>
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="10030.0" z="7330.0" r="140"/>
+    </territory>
+    <!-- Bear Territory 13: Torre des Savinar Coastal Cliffs -->
+    <territory color="4294923520">
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="2884.0" z="5387.0" r="150"/>
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="2990.0" z="5477.0" r="150"/>
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="2740.0" z="5287.0" r="140"/>
+    </territory>
+    <!-- Bear Territory 14: Time & Space / Stonehenge Backcountry -->
+    <territory color="4294923520">
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="2814.8" z="8090.0" r="150"/>
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="2924.0" z="8168.0" r="150"/>
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="2757.1" z="8026.0" r="140"/>
+    </territory>
+    <!-- Bear Territory 15: Cala Marmite West Isolated Cove -->
+    <territory color="4294923520">
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="1900.0" z="5028.0" r="150"/>
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="1937.3" z="5045.2" r="150"/>
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="1732.0" z="4963.1" r="140"/>
+    </territory>
+    <!-- Bear Territory 16: Es Raco Perdut Mountain Hollow -->
+    <territory color="4294923520">
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="4154.0" z="6207.0" r="150"/>
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="4284.0" z="6249.0" r="150"/>
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="4034.0" z="6059.0" r="140"/>
+    </territory>
+    <!-- Bear Territory 17: North-West Mountain Ridge -->
+    <territory color="4294923520">
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="6288.1" z="12327.5" r="150"/>
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="6402.5" z="12440.9" r="150"/>
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="6224.2" z="12158.9" r="140"/>
+    </territory>
+    <!-- Bear Territory 18: North-Central High Pine Ridge -->
+    <territory color="4294923520">
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="8050.0" z="12650.0" r="150"/>
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="8180.0" z="12740.0" r="150"/>
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="7930.0" z="12550.0" r="140"/>
+    </territory>
+    <!-- Bear Territory 19: North-East Backcountry Hunting Trail -->
+    <territory color="4294923520">
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="11539.6" z="12586.0" r="150"/>
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="11674.0" z="12680.4" r="150"/>
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="11430.0" z="12480.0" r="140"/>
+    </territory>
+    <!-- Bear Territory 20: Faro de Cap Bovril Remote Cape -->
+    <territory color="4294923520">
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="12100.0" z="14450.0" r="150"/>
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="12122.7" z="14527.5" r="150"/>
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="11980.0" z="14350.0" r="140"/>
+    </territory>
+    <!-- Bear Territory 21: Faro de Punta Vegemite Remote Headland -->
+    <territory color="4294923520">
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="4552.0" z="10060.0" r="150"/>
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="4670.0" z="10150.0" r="150"/>
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="4444.0" z="10001.6" r="140"/>
+    </territory>
+    <!-- Bear Territory 22: Faro de Punta Tostada Remote SW Coast -->
+    <territory color="4294923520">
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="4952.0" z="4900.0" r="150"/>
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="5070.0" z="4990.0" r="150"/>
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="4900.3" z="4889.2" r="140"/>
+    </territory>
+    <!-- Bear Territory 23: Central-East Remote Hunting Valley -->
+    <territory color="4294923520">
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="11950.0" z="11350.0" r="150"/>
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="12080.0" z="11440.0" r="150"/>
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="11830.0" z="11250.0" r="140"/>
+    </territory>
+    <!-- Bear Territory 24: Cala Toast South Remote Island Woods -->
+    <territory color="4294923520">
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="10191.0" z="2339.0" r="150"/>
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="10291.4" z="2405.0" r="150"/>
+        <zone name="Graze" smin="0" smax="0" dmin="1" dmax="1" x="10166.1" z="2287.0" r="140"/>
+    </territory>
+</territory-type>

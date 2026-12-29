@@ -1,0 +1,268 @@
+{
+    "Triggers": [
+        {
+            "Position": [
+                2435.28,
+                9.34,
+                6163.75
+            ],
+            "Orientation": [
+                60.0,
+                0.0,
+                0.0
+            ],
+            "Size": [
+                10.0,
+                3.8,
+                22.0
+            ],
+            "EyeAccommodation": 0.35,
+            "Breadcrumbs": [],
+            "InterpolationSpeed": 4.0,
+            "UseLinePointFade": 0,
+            "AmbientSoundType": "Bunker"
+        },
+        {
+            "Position": [
+                2456.93,
+                9.34,
+                6176.25
+            ],
+            "Orientation": [
+                60.0,
+                0.0,
+                0.0
+            ],
+            "Size": [
+                14.0,
+                3.8,
+                28.0
+            ],
+            "EyeAccommodation": 0.0,
+            "Breadcrumbs": [],
+            "InterpolationSpeed": 6.0,
+            "UseLinePointFade": 0,
+            "AmbientSoundType": "Bunker"
+        },
+        {
+            "Position": [
+                8986.0,
+                21.35,
+                6493.0
+            ],
+            "Orientation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Size": [
+                22.0,
+                3.8,
+                22.0
+            ],
+            "EyeAccommodation": 0.35,
+            "Breadcrumbs": [],
+            "InterpolationSpeed": 4.0,
+            "UseLinePointFade": 0,
+            "AmbientSoundType": "Bunker"
+        },
+        {
+            "Position": [
+                8986.0,
+                21.35,
+                6467.5
+            ],
+            "Orientation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Size": [
+                16.0,
+                3.8,
+                29.0
+            ],
+            "EyeAccommodation": 0.0,
+            "Breadcrumbs": [],
+            "InterpolationSpeed": 6.0,
+            "UseLinePointFade": 0,
+            "AmbientSoundType": "Bunker"
+        },
+        {
+            "Position": [
+                10127.0,
+                15.1,
+                14040.0
+            ],
+            "Orientation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Size": [
+                22.0,
+                3.8,
+                22.0
+            ],
+            "EyeAccommodation": 0.35,
+            "Breadcrumbs": [],
+            "InterpolationSpeed": 4.0,
+            "UseLinePointFade": 0,
+            "AmbientSoundType": "Bunker"
+        },
+        {
+            "Position": [
+                10152.5,
+                15.1,
+                14040.0
+            ],
+            "Orientation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Size": [
+                29.0,
+                3.8,
+                16.0
+            ],
+            "EyeAccommodation": 0.0,
+            "Breadcrumbs": [],
+            "InterpolationSpeed": 6.0,
+            "UseLinePointFade": 0,
+            "AmbientSoundType": "Bunker"
+        },
+        {
+            "Position": [
+                7742.28,
+                132.9,
+                10859.47
+            ],
+            "Orientation": [
+                51.0,
+                0.0,
+                0.0
+            ],
+            "Size": [
+                22.0,
+                3.8,
+                22.0
+            ],
+            "EyeAccommodation": 0.35,
+            "Breadcrumbs": [],
+            "InterpolationSpeed": 4.0,
+            "UseLinePointFade": 0,
+            "AmbientSoundType": "Bunker"
+        },
+        {
+            "Position": [
+                7761.7,
+                132.9,
+                10875.19
+            ],
+            "Orientation": [
+                51.0,
+                0.0,
+                0.0
+            ],
+            "Size": [
+                16.0,
+                3.8,
+                28.0
+            ],
+            "EyeAccommodation": 0.0,
+            "Breadcrumbs": [],
+            "InterpolationSpeed": 6.0,
+            "UseLinePointFade": 0,
+            "AmbientSoundType": "Bunker"
+        },
+        {
+            "Position": [
+                10110.0,
+                44.52,
+                10566.0
+            ],
+            "Orientation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Size": [
+                14.0,
+                3.8,
+                32.0
+            ],
+            "EyeAccommodation": 0.35,
+            "Breadcrumbs": [],
+            "InterpolationSpeed": 4.0,
+            "UseLinePointFade": 0,
+            "AmbientSoundType": "Bunker"
+        },
+        {
+            "Position": [
+                10106.0,
+                44.52,
+                10603.5
+            ],
+            "Orientation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Size": [
+                32.0,
+                3.8,
+                43.0
+            ],
+            "EyeAccommodation": 0.0,
+            "Breadcrumbs": [],
+            "InterpolationSpeed": 6.0,
+            "UseLinePointFade": 0,
+            "AmbientSoundType": "Bunker"
+        },
+        {
+            "Position": [
+                4485.0,
+                6.2,
+                8868.0
+            ],
+            "Orientation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Size": [
+                106.0,
+                3.8,
+                32.0
+            ],
+            "EyeAccommodation": 0.35,
+            "Breadcrumbs": [],
+            "InterpolationSpeed": 4.0,
+            "UseLinePointFade": 0,
+            "AmbientSoundType": "Bunker"
+        },
+        {
+            "Position": [
+                4485.0,
+                6.2,
+                8912.5
+            ],
+            "Orientation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "Size": [
+                30.0,
+                3.8,
+                57.0
+            ],
+            "EyeAccommodation": 0.0,
+            "Breadcrumbs": [],
+            "InterpolationSpeed": 6.0,
+            "UseLinePointFade": 0,
+            "AmbientSoundType": "Bunker"
+        }
+    ]
+}

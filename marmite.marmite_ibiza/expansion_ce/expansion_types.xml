@@ -170,7 +170,7 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="vehiclesparts" />
+        <category name="tools"/>
         <usage name="Industrial" />
     </type>
     <type name="Hatchback_02_Door_1_2_BanditKitty">
@@ -182,7 +182,7 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="vehiclesparts" />
+        <category name="tools"/>
         <usage name="Industrial" />
     </type>
     <type name="Hatchback_02_Door_2_1_BanditKitty">
@@ -194,7 +194,7 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="vehiclesparts" />
+        <category name="tools"/>
         <usage name="Industrial" />
     </type>
     <type name="Hatchback_02_Door_2_2_BanditKitty">
@@ -206,7 +206,7 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="vehiclesparts" />
+        <category name="tools"/>
         <usage name="Industrial" />
     </type>
     <type name="Hatchback_02_Hood_BanditKitty">
@@ -218,7 +218,7 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="vehiclesparts" />
+        <category name="tools"/>
         <usage name="Industrial" />
     </type>
     <type name="Hatchback_02_Trunk_BanditKitty">
@@ -230,7 +230,7 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="vehiclesparts" />
+        <category name="tools"/>
         <usage name="Industrial" />
     </type>
     <type name="Sedan_02_GreyRust">
@@ -292,7 +292,7 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="vehiclesparts" />
+        <category name="tools"/>
         <usage name="Industrial" />
     </type>
     <type name="Sedan_02_Door_1_2_YellowBright">
@@ -304,7 +304,7 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="vehiclesparts" />
+        <category name="tools"/>
         <usage name="Industrial" />
     </type>
     <type name="Sedan_02_Door_2_1_YellowBright">
@@ -316,7 +316,7 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="vehiclesparts" />
+        <category name="tools"/>
         <usage name="Industrial" />
     </type>
     <type name="Sedan_02_Door_2_2_YellowBright">
@@ -328,7 +328,7 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="vehiclesparts" />
+        <category name="tools"/>
         <usage name="Industrial" />
     </type>
     <type name="Sedan_02_Hood_YellowBright">
@@ -340,7 +340,7 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="vehiclesparts" />
+        <category name="tools"/>
         <usage name="Industrial" />
     </type>
     <type name="Sedan_02_Trunk_YellowBright">
@@ -352,7 +352,7 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="vehiclesparts" />
+        <category name="tools"/>
         <usage name="Industrial" />
     </type>
     <type name="Sedan_02_Blue">
@@ -374,7 +374,7 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="vehiclesparts" />
+        <category name="tools"/>
         <usage name="Industrial" />
     </type>
     <type name="Sedan_02_Door_1_2_Blue">
@@ -386,7 +386,7 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="vehiclesparts" />
+        <category name="tools"/>
         <usage name="Industrial" />
     </type>
     <type name="Sedan_02_Door_2_1_Blue">
@@ -398,7 +398,7 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="vehiclesparts" />
+        <category name="tools"/>
         <usage name="Industrial" />
     </type>
     <type name="Sedan_02_Door_2_2_Blue">
@@ -410,7 +410,7 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="vehiclesparts" />
+        <category name="tools"/>
         <usage name="Industrial" />
     </type>
     <type name="Sedan_02_Hood_Blue">
@@ -422,7 +422,7 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="vehiclesparts" />
+        <category name="tools"/>
         <usage name="Industrial" />
     </type>
     <type name="Sedan_02_Trunk_Blue">
@@ -434,7 +434,7 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="vehiclesparts" />
+        <category name="tools"/>
         <usage name="Industrial" />
     </type>
     <type name="Sedan_02_BlueRust">
@@ -456,7 +456,7 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="vehiclesparts" />
+        <category name="tools"/>
         <usage name="Industrial" />
     </type>
     <type name="Sedan_02_Door_1_2_BlueRust">
@@ -468,7 +468,7 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="vehiclesparts" />
+        <category name="tools"/>
         <usage name="Industrial" />
     </type>
     <type name="Sedan_02_Door_2_1_BlueRust">
@@ -480,7 +480,7 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="vehiclesparts" />
+        <category name="tools"/>
         <usage name="Industrial" />
     </type>
     <type name="Sedan_02_Door_2_2_BlueRust">
@@ -492,7 +492,7 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="vehiclesparts" />
+        <category name="tools"/>
         <usage name="Industrial" />
     </type>
     <type name="Sedan_02_Hood_BlueRust">
@@ -504,7 +504,7 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="vehiclesparts" />
+        <category name="tools"/>
         <usage name="Industrial" />
     </type>
     <type name="Sedan_02_Trunk_BlueRust">
@@ -516,7 +516,7 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="vehiclesparts" />
+        <category name="tools"/>
         <usage name="Industrial" />
     </type>
     <type name="Truck_01_Covered_Red">
@@ -538,7 +538,7 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="vehiclesparts" />
+        <category name="tools"/>
         <usage name="Industrial" />
     </type>
     <type name="Truck_01_Door_1_1_Red">
@@ -550,7 +550,7 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="vehiclesparts" />
+        <category name="tools"/>
         <usage name="Industrial" />
     </type>
     <type name="Truck_01_Door_2_1_Red">
@@ -562,7 +562,7 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="vehiclesparts" />
+        <category name="tools"/>
         <usage name="Industrial" />
     </type>
     <type name="Truck_01_Covered_White">
@@ -584,7 +584,7 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="vehiclesparts" />
+        <category name="tools"/>
         <usage name="Industrial" />
     </type>
     <type name="Truck_01_Door_1_1_White">
@@ -596,7 +596,7 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="vehiclesparts" />
+        <category name="tools"/>
         <usage name="Industrial" />
     </type>
     <type name="Truck_01_Door_2_1_White">
@@ -608,7 +608,7 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="vehiclesparts" />
+        <category name="tools"/>
         <usage name="Industrial" />
     </type>
     <type name="Truck_01_Covered_Black">
@@ -630,7 +630,7 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="vehiclesparts" />
+        <category name="tools"/>
         <usage name="Industrial" />
     </type>
     <type name="Truck_01_Door_1_1_Black">
@@ -642,7 +642,7 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="vehiclesparts" />
+        <category name="tools"/>
         <usage name="Industrial" />
     </type>
     <type name="Truck_01_Door_2_1_Black">
@@ -654,7 +654,7 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="vehiclesparts" />
+        <category name="tools"/>
         <usage name="Industrial" />
     </type>
     <type name="Truck_01_Covered_Wine">
@@ -676,7 +676,7 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="vehiclesparts" />
+        <category name="tools"/>
         <usage name="Industrial" />
     </type>
     <type name="Truck_01_Door_1_1_Wine">
@@ -688,7 +688,7 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="vehiclesparts" />
+        <category name="tools"/>
         <usage name="Industrial" />
     </type>
     <type name="Truck_01_Door_2_1_Wine">
@@ -700,7 +700,7 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="vehiclesparts" />
+        <category name="tools"/>
         <usage name="Industrial" />
     </type>
     <type name="Truck_01_Covered_Lime">
@@ -722,7 +722,7 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="vehiclesparts" />
+        <category name="tools"/>
         <usage name="Industrial" />
     </type>
     <type name="Truck_01_Door_1_1_Lime">
@@ -734,7 +734,7 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="vehiclesparts" />
+        <category name="tools"/>
         <usage name="Industrial" />
     </type>
     <type name="Truck_01_Door_2_1_Lime">
@@ -746,7 +746,7 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="vehiclesparts" />
+        <category name="tools"/>
         <usage name="Industrial" />
     </type>
     <type name="Truck_01_Covered_Yellow">
@@ -768,7 +768,7 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="vehiclesparts" />
+        <category name="tools"/>
         <usage name="Industrial" />
     </type>
     <type name="Truck_01_Door_1_1_Yellow">
@@ -780,7 +780,7 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="vehiclesparts" />
+        <category name="tools"/>
         <usage name="Industrial" />
     </type>
     <type name="Truck_01_Door_2_1_Yellow">
@@ -792,7 +792,7 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="vehiclesparts" />
+        <category name="tools"/>
         <usage name="Industrial" />
     </type>
     <type name="Truck_01_Covered_YellowBright">
@@ -814,7 +814,7 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="vehiclesparts" />
+        <category name="tools"/>
         <usage name="Industrial" />
     </type>
     <type name="Truck_01_Door_1_1_YellowBright">
@@ -826,7 +826,7 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="vehiclesparts" />
+        <category name="tools"/>
         <usage name="Industrial" />
     </type>
     <type name="Truck_01_Door_2_1_YellowBright">
@@ -838,7 +838,7 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="vehiclesparts" />
+        <category name="tools"/>
         <usage name="Industrial" />
     </type>
     <type name="ExpansionMh6">
@@ -1577,7 +1577,7 @@
         <nominal>0</nominal>
         <lifetime>2700</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>0</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1589,7 +1589,7 @@
         <nominal>0</nominal>
         <lifetime>2700</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>0</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1601,7 +1601,7 @@
         <nominal>0</nominal>
         <lifetime>2700</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>0</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1613,7 +1613,7 @@
         <nominal>0</nominal>
         <lifetime>2700</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>0</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1625,7 +1625,7 @@
         <nominal>0</nominal>
         <lifetime>2700</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>0</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1637,7 +1637,7 @@
         <nominal>0</nominal>
         <lifetime>2700</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>0</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1661,7 +1661,7 @@
         <nominal>0</nominal>
         <lifetime>2700</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>0</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1673,7 +1673,7 @@
         <nominal>0</nominal>
         <lifetime>2700</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>0</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1685,7 +1685,7 @@
         <nominal>0</nominal>
         <lifetime>2700</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>0</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1697,7 +1697,7 @@
         <nominal>0</nominal>
         <lifetime>2700</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>0</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1709,7 +1709,7 @@
         <nominal>0</nominal>
         <lifetime>2700</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>0</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1721,7 +1721,7 @@
         <nominal>0</nominal>
         <lifetime>2700</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>0</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1745,7 +1745,7 @@
         <nominal>0</nominal>
         <lifetime>2700</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>0</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1757,7 +1757,7 @@
         <nominal>0</nominal>
         <lifetime>2700</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>0</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1769,7 +1769,7 @@
         <nominal>0</nominal>
         <lifetime>2700</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>0</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1781,7 +1781,7 @@
         <nominal>0</nominal>
         <lifetime>2700</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>0</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1793,7 +1793,7 @@
         <nominal>0</nominal>
         <lifetime>2700</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>0</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1805,7 +1805,7 @@
         <nominal>0</nominal>
         <lifetime>2700</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>0</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1829,7 +1829,7 @@
         <nominal>0</nominal>
         <lifetime>2700</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>0</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1841,7 +1841,7 @@
         <nominal>0</nominal>
         <lifetime>2700</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>0</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1853,7 +1853,7 @@
         <nominal>0</nominal>
         <lifetime>2700</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>0</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1865,7 +1865,7 @@
         <nominal>0</nominal>
         <lifetime>2700</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>0</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1877,7 +1877,7 @@
         <nominal>0</nominal>
         <lifetime>2700</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>0</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1889,7 +1889,7 @@
         <nominal>0</nominal>
         <lifetime>2700</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>0</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1913,7 +1913,7 @@
         <nominal>0</nominal>
         <lifetime>2700</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>0</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1925,7 +1925,7 @@
         <nominal>0</nominal>
         <lifetime>2700</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>0</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1937,7 +1937,7 @@
         <nominal>0</nominal>
         <lifetime>2700</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>0</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1949,7 +1949,7 @@
         <nominal>0</nominal>
         <lifetime>2700</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>0</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1961,7 +1961,7 @@
         <nominal>0</nominal>
         <lifetime>2700</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>0</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1973,7 +1973,7 @@
         <nominal>0</nominal>
         <lifetime>2700</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>0</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1997,7 +1997,7 @@
         <nominal>0</nominal>
         <lifetime>2700</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>0</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2009,7 +2009,7 @@
         <nominal>0</nominal>
         <lifetime>2700</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>0</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2021,7 +2021,7 @@
         <nominal>0</nominal>
         <lifetime>2700</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>0</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2033,7 +2033,7 @@
         <nominal>0</nominal>
         <lifetime>2700</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>0</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2045,7 +2045,7 @@
         <nominal>0</nominal>
         <lifetime>2700</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>0</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2057,7 +2057,7 @@
         <nominal>0</nominal>
         <lifetime>2700</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>0</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2069,7 +2069,7 @@
         <nominal>0</nominal>
         <lifetime>43200</lifetime>
         <restock>0</restock>
-        <min>10</min>
+        <min>0</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2094,7 +2094,7 @@
         <nominal>0</nominal>
         <lifetime>43200</lifetime>
         <restock>0</restock>
-        <min>10</min>
+        <min>0</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2106,7 +2106,7 @@
         <nominal>0</nominal>
         <lifetime>43200</lifetime>
         <restock>0</restock>
-        <min>10</min>
+        <min>0</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2333,7 +2333,7 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="vehiclesparts" />
+        <category name="tools"/>
         <usage name="Industrial" />
     </type>
     <type name="ExpansionUAZDoorDriver_Black">
@@ -2393,7 +2393,7 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="vehiclesparts" />
+        <category name="tools"/>
         <usage name="Industrial" />
     </type>
     <type name="ExpansionUAZDoorDriver_LightGreen">

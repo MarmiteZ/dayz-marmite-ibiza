@@ -14,7 +14,7 @@
         <text>MARMITE IBIZA ALPHA BUILD: This map is actively developed and changes every day over the coming weeks. Expect bugs! Spotted something broken? Please post screenshots on Discord: www.metamarmite.com/discord</text>
     </message>
 
-    <!-- 4-hour restart countdown (matches Chernarus & Nasdara) -->
+    <!-- 4-hour restart countdown -->
     <message>
         <deadline>240</deadline>
         <shutdown>1</shutdown>
@@ -30,6 +30,6 @@
         <delay>2</delay>
         <onconnect>1</onconnect>
         <repeat>30</repeat>
-        <text>Try MarmiteZ — our free DayZ launcher: metamarmite.com/marmitez</text>
+        <text>Try MarmiteZ - our free DayZ launcher: metamarmite.com/marmitez</text>
     </message>
 </messages>

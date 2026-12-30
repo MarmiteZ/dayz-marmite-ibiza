@@ -55,8 +55,8 @@
 	{
 		"lightingConfig": 0,
 		"objectSpawnersArr": [],
-		"environmentMinTemps": [2, 2, 4, 6, 9, 13, 16, 17, 14, 10, 6, 4],
-		"environmentMaxTemps": [9, 9, 11, 13, 16, 20, 23, 24, 21, 17, 13, 10],
+		"environmentMinTemps": [8, 8, 9, 11, 14, 18, 21, 22, 19, 16, 12, 9],
+		"environmentMaxTemps": [16, 16, 18, 20, 23, 27, 30, 31, 28, 24, 19, 16],
 		"wetnessWeightModifiers": [1.0, 1.0, 1.33, 1.66, 2.0]
 	},
 	"BaseBuildingData":

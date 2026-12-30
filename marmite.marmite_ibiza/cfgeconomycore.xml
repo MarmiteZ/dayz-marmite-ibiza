@@ -38,7 +38,7 @@ Do not forget to add attribute act="car", if root class represents moveable vehi
 		<default name="save_types_startup" value="true"/>
 	</defaults>
 
-	<!-- Marmite Ibiza mod CE (loot audit 2026-12-18): same mod loot files as the Marmite Chernarus mission -->
+	<!-- Marmite Ibiza mod CE -->
 	<!-- dayz expansion: loot types only (vehicle events need Ibiza cfgeventspawns positions, not added) -->
 	<ce folder="expansion_ce">
 		<file name="expansion_types.xml" type="types"/>
@@ -47,13 +47,9 @@ Do not forget to add attribute act="car", if root class represents moveable vehi
 
 	<!-- terje (Core / Medicine / Skills) -->
 	<ce folder="db/terje">
-		<file name="Types_Required_items.xml" type="spawnabletypes"/>
 		<file name="Types_Required_items.xml" type="types"/>
-		<file name="Types_Optional_items.xml" type="spawnabletypes"/>
 		<file name="Types_Optional_items.xml" type="types"/>
-		<file name="Types_Skills.xml" type="spawnabletypes"/>
 		<file name="Types_Skills.xml" type="types"/>
-		<file name="Types_TerjeSkills_compatible_items.xml" type="spawnabletypes"/>
 		<file name="Types_TerjeSkills_compatible_items.xml" type="types"/>
 	</ce>
 

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<messages>
+
+  <message>
+    <onconnect>1</onconnect>
+    <delay>1</delay>
+    <text>Welcome to #name! This is PVE so be nice to other players and you might make a friend!</text>
+  </message>
+
+  <message>
+    <onconnect>1</onconnect>
+    <delay>2</delay>
+    <text>Roaming AI patrols may look like players, but they are not. AI are NOT friendly!</text>
+  </message>
+
+  <message>
+    <deadline>600</deadline>
+    <shutdown>1</shutdown>
+    <text>Server restart in #tmin minutes.</text>
+  </message>
+
+</messages>

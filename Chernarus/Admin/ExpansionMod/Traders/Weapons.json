@@ -1,0 +1,32 @@
+{
+    "m_Version": 13,
+    "DisplayName": "CHERNARUS - WEAPONS",
+    "MinRequiredReputation": 0,
+    "MaxRequiredReputation": 2147483647,
+    "RequiredFaction": "",
+    "RequiredCompletedQuestID": -1,
+    "TraderIcon": "Gun",
+    "Currencies": [
+        "expansionbanknotehryvnia"
+    ],
+    "DisplayCurrencyValue": 1,
+    "DisplayCurrencyName": "",
+    "UseCategoryOrder": 0,
+    "Categories": [
+        "Pistols:1",
+        "Rifles:1",
+        "Assault_Rifles:1",
+        "Shotguns:1",
+        "Submachine_Guns:1",
+        "Ammo:1",
+        "Ammo_Boxes:1",
+        "Magazines:1",
+        "Optics:1",
+        "Muzzles:1",
+        "Buttstocks:1",
+        "Handguards:1",
+        "Bayonets:1",
+        "Crossbows:1"
+    ],
+    "Items": {}
+}

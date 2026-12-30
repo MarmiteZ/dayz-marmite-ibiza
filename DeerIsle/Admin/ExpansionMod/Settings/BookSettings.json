@@ -1,0 +1,378 @@
+{
+    "m_Version": 5,
+    "EnableStatusTab": 1,
+    "EnablePartyTab": 1,
+    "EnableServerInfoTab": 1,
+    "EnableServerRulesTab": 1,
+    "EnableTerritoryTab": 1,
+    "EnableBookMenu": 1,
+    "CreateBookmarks": 0,
+    "ShowHaBStats": 1,
+    "ShowPlayerFaction": 0,
+    "RuleCategories": [
+        {
+            "CategoryName": "General",
+            "Rules": [
+                {
+                    "RuleParagraph": "1.1.",
+                    "RuleText": "Insults, discrimination, extremist and racist statements or texts are taboo (unless they are very very funny)."
+                },
+                {
+                    "RuleParagraph": "1.2.",
+                    "RuleText": "We support Free Speech, but also reserve the right to exclude people from the server who share extremist or racist ideas or who clearly disturb the server harmony."
+                },
+                {
+                    "RuleParagraph": "1.3.",
+                    "RuleText": "Decisions of the team members, both the supporter and the admin are to be accepted without discussion."
+                },
+                {
+                    "RuleParagraph": "1.4.",
+                    "RuleText": "Provocations and toxic behavior will not be tolerated and punished! Be friendly to fellow players and your team, both in chat and in voice!"
+                },
+                {
+                    "RuleParagraph": "1.5.",
+                    "RuleText": "The use of external programs, scripts and cheats is not tolerated and is punished with a permanent exclusion."
+                }
+            ]
+        }
+    ],
+    "DisplayServerSettingsInServerInfoTab": 1,
+    "SettingCategories": [
+        {
+            "CategoryName": "Base-Building Settings",
+            "Settings": [
+                {
+                    "SettingTitle": "Expansion.Settings.BaseBuilding.CanCraftVanillaBasebuilding",
+                    "SettingText": "",
+                    "SettingValue": ""
+                },
+                {
+                    "SettingTitle": "Expansion.Settings.BaseBuilding.CanCraftExpansionBasebuilding",
+                    "SettingText": "",
+                    "SettingValue": ""
+                }
+            ]
+        },
+        {
+            "CategoryName": "Raid Settings",
+            "Settings": [
+                {
+                    "SettingTitle": "Expansion.Settings.Raid.CanRaidSafes",
+                    "SettingText": "",
+                    "SettingValue": ""
+                },
+                {
+                    "SettingTitle": "Expansion.Settings.Raid.SafeExplosionDamageMultiplier",
+                    "SettingText": "",
+                    "SettingValue": ""
+                },
+                {
+                    "SettingTitle": "Expansion.Settings.Raid.SafeProjectileDamageMultiplier",
+                    "SettingText": "",
+                    "SettingValue": ""
+                },
+                {
+                    "SettingTitle": "Expansion.Settings.Raid.ExplosionTime",
+                    "SettingText": "",
+                    "SettingValue": ""
+                },
+                {
+                    "SettingTitle": "Expansion.Settings.Raid.ExplosionDamageMultiplier",
+                    "SettingText": "",
+                    "SettingValue": ""
+                },
+                {
+                    "SettingTitle": "Expansion.Settings.Raid.ProjectileDamageMultiplier",
+                    "SettingText": "",
+                    "SettingValue": ""
+                }
+            ]
+        },
+        {
+            "CategoryName": "Territory Settings",
+            "Settings": [
+                {
+                    "SettingTitle": "Expansion.Settings.Territory.TerritorySize",
+                    "SettingText": "",
+                    "SettingValue": ""
+                },
+                {
+                    "SettingTitle": "Expansion.Settings.Territory.UseWholeMapForInviteList",
+                    "SettingText": "",
+                    "SettingValue": ""
+                }
+            ]
+        },
+        {
+            "CategoryName": "Map Settings",
+            "Settings": [
+                {
+                    "SettingTitle": "Expansion.Settings.Map.NeedGPSItemForKeyBinding",
+                    "SettingText": "",
+                    "SettingValue": ""
+                },
+                {
+                    "SettingTitle": "Expansion.Settings.Map.NeedMapItemForKeyBinding",
+                    "SettingText": "",
+                    "SettingValue": ""
+                }
+            ]
+        },
+        {
+            "CategoryName": "Party Settings",
+            "Settings": [
+                {
+                    "SettingTitle": "Expansion.Settings.Party.MaxMembersInParty",
+                    "SettingText": "",
+                    "SettingValue": ""
+                },
+                {
+                    "SettingTitle": "Expansion.Settings.Party.UseWholeMapForInviteList",
+                    "SettingText": "",
+                    "SettingValue": ""
+                }
+            ]
+        }
+    ],
+    "Links": [
+        {
+            "Name": "Homepage",
+            "URL": "https://www.metamarmite.com/",
+            "IconName": "Homepage",
+            "IconColor": -14473430
+        },
+        {
+            "Name": "Feedback",
+            "URL": "https://www.metamarmite.com/",
+            "IconName": "Forums",
+            "IconColor": -14473430
+        },
+        {
+            "Name": "Discord",
+            "URL": "https://discord.gg/metamarmite/",
+            "IconName": "Discord",
+            "IconColor": -9270822
+        },
+        {
+            "Name": "Patreon",
+            "URL": "https://www.patreon.com/metamarmite",
+            "IconName": "Patreon",
+            "IconColor": -432044
+        },
+        {
+            "Name": "Steam",
+            "URL": "https://steamcommunity.com/sharedfiles/filedetails/?id=2116151222",
+            "IconName": "Steam",
+            "IconColor": -14006434
+        },
+        {
+            "Name": "Reddit",
+            "URL": "https://www.reddit.com/r/ExpansionProject/",
+            "IconName": "Reddit",
+            "IconColor": -12386303
+        },
+        {
+            "Name": "GitHub",
+            "URL": "https://github.com/salutesh/DayZ-Expansion-Scripts/wiki",
+            "IconName": "GitHub",
+            "IconColor": -16777216
+        },
+        {
+            "Name": "YouTube",
+            "URL": "https://www.youtube.com/@MetaMarmite",
+            "IconName": "YouTube",
+            "IconColor": -65536
+        },
+        {
+            "Name": "Twitter",
+            "URL": "https://twitter.com/metamarmite",
+            "IconName": "Twitter",
+            "IconColor": -14835214
+        }
+    ],
+    "Descriptions": [
+        {
+            "CategoryName": "General Info",
+            "Descriptions": [
+                {
+                    "DescriptionText": "Explore the whole DayZ WORLD. Meet people and make new friends, or maybe new enemies. It's PVE with friendly players, but in the RED PVP zones it's suddenly Player vs Player! Survive!"
+                },
+                {
+                    "DescriptionText": "Build anywhere, but watch for baddies. Baddies raid bases to steal things. Baddies might snipe at you while you are on the toilet. Poop Quick and Survive!"
+                },
+                {
+                    "DescriptionText": "The whole map is ​mostly friendly, but that is only a suggestion. I expect to treat people nice, and be treated nicely in return. ​But watch for hostile players, avoid if they act dodgu, it's high risk and high reward. Expect to be shot at!"
+                }
+            ]
+        },
+        {
+            "CategoryName": "Welcome to [UK] Deer Isle – Keep Calm & Kill the Bastards | PVE PVPZones AI",
+            "Descriptions": [
+                {
+                    "DescriptionText": "​DayZ Deer Isle | Mostly Friendly | High Risk, High Reward | Trust Nobody Completely! This is a DayZ survival server where adventure, exploration, teamwork and a healthy dose of paranoia are all part of the experience! Our server is set on the incredible Deer Isle map, offering a challenging survival experience packed with dangerous encounters, hidden opportunities, unpredictable AI threats and plenty of reasons to keep your weapon close."
+                },
+                {
+                    "DescriptionText": "​Mostly Friendly… But Don't Get Too Comfortable! The whole map is considered mostly friendly, but here's the catch: that's a suggestion, not a guarantee! We encourage players to treat one another with respect, help fellow survivors when possible and generally behave like decent human beings. If you're friendly towards others, you should expect the same treatment in return. However, this is still DayZ, and not everybody you meet will have good intentions! If another survivor starts acting suspiciously, trust your instincts. Keep your distance, watch their movements and be prepared to defend yourself. Expect to be shot at! Hostile players are part of the experience, and there's always a chance that a seemingly friendly encounter could turn nasty."
+                },
+                {
+                    "DescriptionText": "We've installed a selection of mods to make the survival experience deeper, more challenging and more enjoyable. DayZ Expansion Enhances the core DayZ experience with additional gameplay features and possibilities. DayZ Dog – Adds canine companions to the survival experience. Dynamic AI Missions – Brings unpredictable AI encounters and missions, creating dangerous opportunities for valuable rewards. Deer Isle Map – A huge, atmospheric map packed with interesting locations, secrets and challenging terrain. Terje Skills – Adds character skill progression, rewarding players who survive, practise and develop their abilities. PvEZ Reloaded – Supports the servers PvE/PvP gameplay configuration, helping shape the balance between cooperative survival and player conflict."
+                }
+            ]
+        }
+    ],
+    "CraftingCategories": [
+        {
+            "CategoryName": "Accessories",
+            "Results": [
+                "armband_",
+                "armband_white",
+                "eyepatch_improvised"
+            ]
+        },
+        {
+            "CategoryName": "Backpacks",
+            "Results": [
+                "courierbag",
+                "furcourierbag",
+                "furimprovisedbag",
+                "improvisedbag",
+                "leathersack_brown"
+            ]
+        },
+        {
+            "CategoryName": "Base-Building",
+            "Results": [
+                "expansionbarbedwirekit",
+                "fencekit",
+                "expansionfloorkit",
+                "expansionhelipadkit",
+                "expansionhescokit",
+                "expansionrampkit",
+                "shelterkit",
+                "expansionstairkit",
+                "territoryflagkit",
+                "expansionwallkit",
+                "watchtowerkit"
+            ]
+        },
+        {
+            "CategoryName": "Camouflage",
+            "Results": [
+                "camonet",
+                "ghillieatt_tan",
+                "ghillieatt_mossy",
+                "ghillieatt_woodland",
+                "ghilliebushrag_tan",
+                "ghilliebushrag_mossy",
+                "ghilliebushrag_woodland",
+                "ghilliehood_tan",
+                "ghilliehood_mossy",
+                "ghilliehood_woodland",
+                "ghilliesuit_tan",
+                "ghilliesuit_mossy",
+                "ghilliesuit_woodland",
+                "ghillietop_tan",
+                "ghillietop_mossy",
+                "ghillietop_woodland"
+            ]
+        },
+        {
+            "CategoryName": "Cooking",
+            "Results": [
+                "fireplace",
+                "firewood",
+                "handdrillkit"
+            ]
+        },
+        {
+            "CategoryName": "Fishing",
+            "Results": [
+                "bait",
+                "bonebait",
+                "bonehook",
+                "improvisedfishingrod"
+            ]
+        },
+        {
+            "CategoryName": "Food",
+            "Results": [
+                "carpfilletmeat",
+                "mackerelfilletmeat",
+                "expansionmilkbottle",
+                "potato",
+                "slicedpumpkin"
+            ]
+        },
+        {
+            "CategoryName": "Horticulture",
+            "Results": [
+                "pepperseeds",
+                "pumpkinseeds",
+                "tomatoseeds",
+                "zucchiniseeds"
+            ]
+        },
+        {
+            "CategoryName": "Lights",
+            "Results": [
+                "longtorch",
+                "torch"
+            ]
+        },
+        {
+            "CategoryName": "Medical Supplies",
+            "Results": [
+                "bloodbagiv",
+                "salinebagiv",
+                "splint"
+            ]
+        },
+        {
+            "CategoryName": "Melee Weapons",
+            "Results": [
+                "nailedbaseballbat",
+                "stoneknife"
+            ]
+        },
+        {
+            "CategoryName": "Storage",
+            "Results": [
+                "woodencrate"
+            ]
+        },
+        {
+            "CategoryName": "Supplies",
+            "Results": [
+                "boarpelt",
+                "burlapsack",
+                "burlapstrip",
+                "longwoodenstick",
+                "expansionlumber1",
+                "expansionlumber1_5",
+                "expansionlumber3",
+                "nails",
+                "netting",
+                "rag",
+                "rope",
+                "sharpwoodenstick",
+                "smallstone",
+                "tannedleather",
+                "woodenplank",
+                "woodenstick"
+            ]
+        },
+        {
+            "CategoryName": "Weapon Modifications",
+            "Results": [
+                "sawedoffizh18shotgun"
+            ]
+        },
+        {
+            "CategoryName": "Weapon Attachments",
+            "Results": [
+                "improvisedsuppressor"
+            ]
+        }
+    ],
+    "EnableCraftingRecipesTab": 1
+}

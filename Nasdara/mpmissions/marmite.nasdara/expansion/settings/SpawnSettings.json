@@ -1,0 +1,110 @@
+{
+    "m_Version": 7,
+    "SpawnLocations": [],
+    "StartingClothing": {
+        "EnableCustomClothing": 1,
+        "SetRandomHealth": 1,
+        "Headgear": [],
+        "Glasses": [],
+        "Masks": [],
+        "Tops": [
+            "KameezShirt_Beige",
+            "KameezShirt_Black",
+            "KameezShirt_BlueFlowers",
+            "KameezShirt_Brown",
+            "KameezShirt_Grey",
+            "KameezShirt_NavyBlue",
+            "KameezShirt_Olive",
+            "KameezShirt_Orange",
+            "KameezShirt_Pink",
+            "KameezShirt_Purple",
+            "KameezShirt_Red",
+            "KameezShirt_SkyBlue",
+            "KameezShirt_White",
+            "KameezShirt_Yellow"
+        ],
+        "Vests": [],
+        "Gloves": [],
+        "Pants": [
+            "MensShalwarPants_Beige",
+            "MensShalwarPants_Black",
+            "MensShalwarPants_Brown",
+            "MensShalwarPants_Grey",
+            "MensShalwarPants_NavyBlue",
+            "MensShalwarPants_SkyBlue",
+            "MensShalwarPants_White",
+            "WomensShalwarPants_NavyBlue",
+            "WomensShalwarPants_Olive",
+            "WomensShalwarPants_Orange",
+            "WomensShalwarPants_Pink",
+            "WomensShalwarPants_Purple",
+            "WomensShalwarPants_Red"
+        ],
+        "Belts": [],
+        "Shoes": [
+            "SandalsShoes_Black",
+            "SandalsShoes_BlueNavy",
+            "SandalsShoes_Brown",
+            "SandalsShoes_Grey",
+            "TraditionalSandalShoes_Black",
+            "TraditionalSandalShoes_Brown",
+            "TraditionalSandalShoes_LightBrown",
+            "TraditionalSandalShoes_NavyBlue"
+        ],
+        "Armbands": [],
+        "Backpacks": [
+            "TaloonBag_Blue",
+            "TaloonBag_Green",
+            "TaloonBag_Orange",
+            "TaloonBag_Violet"
+        ]
+    },
+    "EnableSpawnSelection": 0,
+    "SpawnOnTerritory": 0,
+    "StartingGear": {
+        "EnableStartingGear": 1,
+        "ApplyEnergySources": 1,
+        "SetRandomHealth": 1,
+        "UpperGear": [
+            {
+                "ClassName": "Rag",
+                "Quantity": 4,
+                "Attachments": []
+            },
+            {
+                "ClassName": "Apple",
+                "Quantity": -1,
+                "Attachments": []
+            }
+        ],
+        "PantsGear": [],
+        "BackpackGear": [],
+        "VestGear": [],
+        "PrimaryWeapon": {},
+        "SecondaryWeapon": {}
+    },
+    "UseLoadouts": 0,
+    "MaleLoadouts": [
+        {
+            "Loadout": "PlayerSurvivorLoadout",
+            "Chance": 1.0
+        }
+    ],
+    "FemaleLoadouts": [
+        {
+            "Loadout": "PlayerSurvivorLoadout",
+            "Chance": 1.0
+        }
+    ],
+    "SpawnHealthValue": 100.0,
+    "SpawnEnergyValue": 500.0,
+    "SpawnWaterValue": 500.0,
+    "EnableRespawnCooldowns": 1,
+    "RespawnCooldown": 120,
+    "TerritoryRespawnCooldown": 240,
+    "PunishMultispawn": 1,
+    "PunishCooldown": 120,
+    "PunishTimeframe": 300,
+    "CreateDeathMarker": 1,
+    "BackgroundImagePath": "DayZExpansion/SpawnSelection/GUI/textures/wood_background.edds"
+}

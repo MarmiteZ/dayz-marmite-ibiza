@@ -1,0 +1,23 @@
+{
+    "Version": 8,
+    "Enabled": 1,
+    "MinutesBetweenStormsMin": 30,
+    "MinutesBetweenStormsMax": 120,
+    "WarningSeconds": 20,
+    "VoiceWarning": 1,
+    "StormSecondsMin": 30,
+    "StormSecondsMax": 60,
+    "OutsideDamagePercent": 40,
+    "InsideDamageMinPercent": 0,
+    "InsideDamageMaxPercent": 10,
+    "MinimumHealthPercent": 10,
+    "KnockoutOnFinale": 1,
+    "KnockoutInside": 0,
+    "ProneInsideSafe": 1,
+    "PreFinaleEffects": 1,
+    "KnockoutSeconds": 20,
+    "BaseProtection": 1,
+    "BaseProtectionRadius": 60,
+    "SoundVolume": 1.0,
+    "DebugLogging": 0
+}

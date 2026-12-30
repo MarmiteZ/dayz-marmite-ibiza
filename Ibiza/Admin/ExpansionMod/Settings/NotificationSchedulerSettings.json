@@ -1,0 +1,62 @@
+{
+    "m_Version": 2,
+    "Enabled": 0,
+    "UTC": 0,
+    "UseMissionTime": 0,
+    "Notifications": [
+        {
+            "Hour": 9,
+            "Minute": 0,
+            "Second": 0,
+            "Title": "Welcome to Marmite Ibiza",
+            "Text": "Welcome to Marmite Ibiza, the sunny Mediterranean island where the music stopped. Explore the island and find the latest updates at www.metamarmite.com",
+            "Icon": "Info",
+            "Color": ""
+        },
+        {
+            "Hour": 12,
+            "Minute": 0,
+            "Second": 0,
+            "Title": "Marmite Ibiza Discord",
+            "Text": "Join our Discord to meet other survivors and report bugs with screenshots and map coordinates: www.metamarmite.com/discord",
+            "Icon": "Info",
+            "Color": ""
+        },
+        {
+            "Hour": 15,
+            "Minute": 0,
+            "Second": 0,
+            "Title": "MarmiteZ Launcher",
+            "Text": "Try MarmiteZ, our free DayZ launcher: metamarmite.com/marmitez",
+            "Icon": "Info",
+            "Color": ""
+        },
+        {
+            "Hour": 18,
+            "Minute": 0,
+            "Second": 0,
+            "Title": "Northern Starter Area",
+            "Text": "Tier 1 in the north of Marmite Ibiza is a PVE area. Every area outside Tier 1 is PVP.",
+            "Icon": "Info",
+            "Color": ""
+        },
+        {
+            "Hour": 21,
+            "Minute": 0,
+            "Second": 0,
+            "Title": "Coastal Survival Tip",
+            "Text": "Look along the coast and marinas for fishing gear, and check workshops in Sant Pisto and the Pegleg Grand Prix for vehicle parts.",
+            "Icon": "Info",
+            "Color": ""
+        },
+        {
+            "Hour": 23,
+            "Minute": 0,
+            "Second": 0,
+            "Title": "Bunker Tip",
+            "Text": "Take a torch or night vision goggles into the underground bunkers. The deepest chambers are dark.",
+            "Icon": "Info",
+            "Color": ""
+        }
+    ]
+}

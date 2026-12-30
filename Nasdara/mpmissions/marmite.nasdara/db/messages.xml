@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<messages>
+
+  <message>
+    <onconnect>1</onconnect>
+    <delay>1</delay>
+    <text>Welcome to #name! This is PVE so be nice to other players and you might make a friend</text>
+  </message>
+
+  <message>
+    <onconnect>1</onconnect>
+    <delay>2</delay>
+    <text>RED OPENFIRE zones are PVP! Trust nobody, and tread carefully :)</text>
+  </message>
+
+  <message>
+    <onconnect>1</onconnect>
+    <delay>3</delay>
+    <text>Roaming AI patrols may look like players, but they are not. AI are NOT friendly</text>
+  </message>
+
+  <message>
+    <onconnect>1</onconnect>
+    <delay>4</delay>
+    <text>Find a MAP to open the map pressing M</text>
+  </message>
+
+  <message>
+    <onconnect>1</onconnect>
+    <delay>4</delay>
+    <text>Press B to see the Book - all medicines listed</text>
+  </message>
+
+ <message>
+    <repeat>800</repeat>
+    <text>Join us at https://metamarmite.com/discord</text>
+ </message>
+
+ <message>
+    <repeat>1000</repeat>
+    <text>Understand the Medicine https://www.metamarmite.com/medicine</text>
+ </message>
+
+ <message>
+    <repeat>900</repeat>
+    <text>This is a PVE Server - be friendly, team up, fight infected together and explore the Badlands</text>
+ </message>
+
+  <message>
+    <deadline>240</deadline>
+    <shutdown>1</shutdown>
+    <text>Server restart in #tmin minutes</text>
+  </message>
+
+</messages>

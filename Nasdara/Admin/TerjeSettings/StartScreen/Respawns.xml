@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Respawns>
+    <Respawn id="nasdara_north_random" displayName="Random Northern Spawn">
+        <Options />
+        <Points>
+            <Point pos="1388, 15781" angle="285" />
+            <Point pos="3252, 15618" angle="159" />
+            <Point pos="11587, 15715" angle="51" />
+            <Point pos="5148, 16083" angle="193" />
+            <Point pos="14019, 15075" angle="278" />
+            <Point pos="5009, 14890" angle="117" />
+            <Point pos="9315, 16038" angle="162" />
+            <Point pos="14898, 16051" angle="133" />
+            <Point pos="3821, 15439" angle="39" />
+            <Point pos="14984, 15892" angle="38" />
+            <Point pos="14094, 15843" angle="138" />
+            <Point pos="15342, 15074" angle="24" />
+            <Point pos="8472, 14999" angle="71" />
+            <Point pos="1694, 14802" angle="39" />
+            <Point pos="2490, 15352" angle="153" />
+            <Point pos="11439, 14854" angle="330" />
+            <Point pos="12279, 15761" angle="308" />
+            <Point pos="11363, 15460" angle="72" />
+            <Point pos="1972, 15707" angle="84" />
+            <Point pos="14697, 15964" angle="140" />
+            <Point pos="9535, 15975" angle="276" />
+            <Point pos="4915, 15927" angle="57" />
+            <Point pos="12286, 15358" angle="248" />
+            <Point pos="13585, 14901" angle="297" />
+            <Point pos="1996, 15890" angle="280" />
+            <Point pos="12832, 15673" angle="157" />
+            <Point pos="6957, 15893" angle="37" />
+            <Point pos="8812, 14897" angle="239" />
+            <Point pos="13194, 14858" angle="19" />
+            <Point pos="15304, 15305" angle="335" />
+            <Point pos="6440, 14888" angle="272" />
+            <Point pos="1447, 15888" angle="198" />
+            <Point pos="1355, 15959" angle="200" />
+            <Point pos="9107, 16060" angle="21" />
+            <Point pos="2495, 15024" angle="142" />
+            <Point pos="13178, 15941" angle="66" />
+            <Point pos="9599, 16073" angle="202" />
+            <Point pos="4922, 15329" angle="262" />
+            <Point pos="10259, 15070" angle="309" />
+            <Point pos="3735, 15231" angle="77" />
+        </Points>
+    </Respawn>
+</Respawns>

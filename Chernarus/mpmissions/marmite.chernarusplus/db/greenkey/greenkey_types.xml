@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<types>
+    <!-- ShippingContainerKeys_Green: Nasdara green armory container key.
+         Official types.xml: nominal 5, min 3, lifetime 1800, usage Military, no tags.
+         This override keeps the local 20/10 count, extends lifetime to 4 hours
+         (same as FieldShovel / GlowPlug / Morse leaflets), and adds floor + shelves
+         tags so the key can spawn on the usual military loot piles. -->
+    <type name="ShippingContainerKeys_Green">
+        <nominal>30</nominal>
+        <lifetime>14400</lifetime>
+        <restock>0</restock>
+        <min>20</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+        <category name="tools"/>
+        <tag name="floor"/>
+        <tag name="shelves"/>
+        <usage name="Military"/>
+    </type>
+</types>

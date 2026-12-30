@@ -1,0 +1,95 @@
+{
+    "Version": 2,
+    "Mode": 1,
+    "CheckSeconds": 2.0,
+    "ExitCountdownSeconds": 10.0,
+    "Force1stPersonInPvp": 0,
+    "WeekStartsOnSunday": 0,
+    "ShowNotifications": 1,
+    "ShowHudStatus": 1,
+    "ZoneNameInMessages": 1,
+    "PsionicWarning": 1,
+    "EnterMessage": "",
+    "ExitMessage": "",
+    "CountdownMessage": "",
+    "BlockPveDamage": 1,
+    "ProtectClothingAndCargo": 1,
+    "AllowDamageAcrossBorder": 0,
+    "ReflectWeaponDamage": 1,
+    "ReflectExplosiveDamage": 1,
+    "ReflectVehicleDamage": 1,
+    "ReflectFistDamage": 1,
+    "LawbreakersEnabled": 1,
+    "LawbreakerOnWeaponKill": 1,
+    "LawbreakerOnExplosiveKill": 1,
+    "LawbreakerOnVehicleKill": 0,
+    "LawbreakerOnFistKill": 0,
+    "AnnounceLawbreakers": 1,
+    "CrimeMessage": "",
+    "LawbreakerMessage": "",
+    "LawbreakerAutoClearDays": 0,
+    "LawbreakersAttackAnywhere": 0,
+    "PardonOnAnyDeath": 0,
+    "ShowZonesOnMap": 1,
+    "SmoothMapOutlines": 0,
+    "ShowPlayerMarker": 1,
+    "PlayerMarkerText": "You",
+    "PveColor": "40C040",
+    "PvpColor": "E03030",
+    "PsionicColor": "A040E0",
+    "ShowLawbreakerMarkers": 1,
+    "LawbreakerMarkerSeconds": 300.0,
+    "LawbreakerMarkerNames": 1,
+    "LawbreakersSeeOwnMarker": 0,
+    "LawbreakerMarkerOffset": 200,
+    "FlagZones": {
+        "ZoneType": -1,
+        "Name": "Base territory",
+        "Radius": 150.0,
+        "ShowBorderOnMap": 0,
+        "ShowNameOnMap": 0,
+        "Days": "1 2 3 4 5 6 7",
+        "StartHour": 0,
+        "EndHour": 24,
+        "OnlyWhenRaised": 1
+    },
+    "HeliCrashZones": {
+        "ZoneType": -1,
+        "Name": "Helicopter crash site",
+        "Radius": 150.0,
+        "ShowBorderOnMap": 1,
+        "ShowNameOnMap": 1,
+        "Days": "1 2 3 4 5 6 7",
+        "StartHour": 0,
+        "EndHour": 24
+    },
+    "AirdropZones": {
+        "ZoneType": -1,
+        "Name": "Airdrop",
+        "Radius": 150.0,
+        "ShowBorderOnMap": 1,
+        "ShowNameOnMap": 1,
+        "Days": "1 2 3 4 5 6 7",
+        "StartHour": 0,
+        "EndHour": 24
+    },
+    "BountiesEnabled": 1,
+    "Bounties": [
+        {
+            "ClassName": "ExpansionGoldBar",
+            "Amount": 1
+        },
+        {
+            "ClassName": "ExpansionGoldNugget",
+            "Amount": 1
+        },
+        {
+            "ClassName": "AKM_Gold",
+            "Amount": 1
+        },
+        {
+            "ClassName": "Mag_AKM_Drum75Rnd_Gold",
+            "Amount": 1
+        }
+    ]
+}

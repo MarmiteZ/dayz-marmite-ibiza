@@ -1,0 +1,42 @@
+{
+    "m_Version": 0,
+    "Enabled": 1,
+    "FrameRateCheckSafeZoneInMs": 0,
+    "CircleZones": [
+        {
+            "Center": [
+                8447.66,
+                268.045,
+                9008.87
+            ],
+            "Radius": 44.0
+        }
+    ],
+    "PolygonZones": [],
+    "CylinderZones": [],
+    "ActorsPerTick": 5,
+    "DisableVehicleDamageInSafeZone": 1,
+    "EnableForceSZCleanup": 1,
+    "ItemLifetimeInSafeZone": 900.0,
+    "EnableForceSZCleanupVehicles": 1,
+    "VehicleLifetimeInSafeZone": 7200.0,
+    "ForceSZCleanup_ExcludedItems": [
+        "ExpansionHelipad",
+        "Fireplace",
+        "AKM",
+        "Apple",
+        "BakedBeansCan",
+        "BandageDressing",
+        "CZ75",
+        "Canteen",
+        "Epinephrine",
+        "Mag_AKM_30Rnd",
+        "Morphine",
+        "Mosin9130",
+        "SKS",
+        "SalineBagIV",
+        "SardinesCan",
+        "TetracyclineAntibiotics",
+        "WaterBottle"
+    ]
+}

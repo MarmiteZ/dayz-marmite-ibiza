@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Respawns>
+    <Respawn id="chernarus_random" displayName="Random Chernarus Spawn">
+        <Options />
+        <Points>
+            <Point pos="6063.02, 1931.91" />
+            <Point pos="5933.96, 2171.07" />
+            <Point pos="6199.78, 2241.81" />
+            <Point pos="13552.57, 5955.89" />
+            <Point pos="8040.86, 3332.24" />
+            <Point pos="8207.12, 3115.65" />
+            <Point pos="7992.12, 3188.60" />
+            <Point pos="8380.12, 3034.18" />
+            <Point pos="8747.67, 2357.19" />
+            <Point pos="9363.65, 2017.95" />
+            <Point pos="9488.87, 1898.90" />
+            <Point pos="9675.22, 1817.32" />
+            <Point pos="9821.27, 2194.00" />
+            <Point pos="10576.98, 2050.91" />
+            <Point pos="10772.80, 2277.40" />
+            <Point pos="10797.14, 2538.31" />
+            <Point pos="10984.61, 2750.33" />
+            <Point pos="11830.74, 3400.43" />
+            <Point pos="11930.81, 3484.88" />
+            <Point pos="11961.21, 3419.87" />
+            <Point pos="12222.98, 3454.87" />
+            <Point pos="12336.77, 3503.85" />
+            <Point pos="13425.27, 5776.35" />
+            <Point pos="13437.82, 5914.03" />
+            <Point pos="13481.66, 6116.07" />
+            <Point pos="13461.27, 6486.88" />
+            <Point pos="13417.74, 6596.56" />
+            <Point pos="13043.56, 7886.44" />
+            <Point pos="13053.76, 8321.83" />
+            <Point pos="13032.47, 8110.52" />
+            <Point pos="12942.53, 8523.65" />
+            <Point pos="12640.78, 9450.76" />
+            <Point pos="12862.71, 9249.86" />
+            <Point pos="13005.95, 9568.70" />
+            <Point pos="14286.21, 13009.32" />
+            <Point pos="14287.55, 13336.37" />
+            <Point pos="15162.08, 13835.19" />
+            <Point pos="13229.57, 6980.33" />
+            <Point pos="13060.77, 6766.30" />
+            <Point pos="13185.86, 7229.54" />
+            <Point pos="13112.02, 7386.63" />
+            <Point pos="13161.29, 10329.47" />
+            <Point pos="12948.62, 10340.15" />
+            <Point pos="12592.17, 10401.32" />
+            <Point pos="13200.24, 10538.88" />
+            <Point pos="14409.65, 13367.87" />
+            <Point pos="14089.25, 13036.23" />
+            <Point pos="13886.41, 13056.76" />
+            <Point pos="13968.96, 13515.46" />
+        </Points>
+    </Respawn>
+</Respawns>

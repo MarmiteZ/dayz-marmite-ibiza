@@ -1,0 +1,27 @@
+{
+    "m_Version":  13,
+    "DisplayName":  "IBIZA TRADER - MILITARY",
+    "MinRequiredReputation":  0,
+    "MaxRequiredReputation":  2147483647,
+    "RequiredFaction":  "",
+    "RequiredCompletedQuestID":  -1,
+    "TraderIcon":  "Military",
+    "Currencies":  [
+                       "expansionbanknotehryvnia"
+                   ],
+    "DisplayCurrencyValue":  1,
+    "DisplayCurrencyName":  "",
+    "UseCategoryOrder":  0,
+    "Categories":  [
+                       "Vests:1",
+                       "Helmets:1",
+                       "Ghillies:1",
+                       "Holsters_And_Pouches:1",
+                       "Belts:1",
+                       "Armbands:1",
+                       "Eyewear:1"
+                   ],
+    "Items":  {
+
+              }
+}

@@ -1,0 +1,569 @@
+{
+    "m_Version": 5,
+    "EnableStatusTab": 1,
+    "EnablePartyTab": 1,
+    "EnableServerInfoTab": 1,
+    "EnableServerRulesTab": 1,
+    "EnableTerritoryTab": 1,
+    "EnableBookMenu": 1,
+    "CreateBookmarks": 0,
+    "ShowHaBStats": 1,
+    "ShowPlayerFaction": 0,
+    "RuleCategories": [
+        {
+            "CategoryName": "General",
+            "Rules": [
+                {
+                    "RuleParagraph": "1.1.",
+                    "RuleText": "Insults, discrimination, extremist and racist statements or texts are taboo (unless they are very very funny)."
+                },
+                {
+                    "RuleParagraph": "1.2.",
+                    "RuleText": "We support Free Speech, but also reserve the right to exclude people from the server who share extremist or racist ideas or who clearly disturb the server harmony."
+                },
+                {
+                    "RuleParagraph": "1.3.",
+                    "RuleText": "Decisions of the team members, both the supporter and the admin are to be accepted without discussion."
+                },
+                {
+                    "RuleParagraph": "1.4.",
+                    "RuleText": "Provocations and toxic behavior will not be tolerated and punished! Be friendly to fellow players and your team, both in chat and in voice!"
+                },
+                {
+                    "RuleParagraph": "1.5.",
+                    "RuleText": "The use of external programs, scripts and cheats is not tolerated and is punished with a permanent exclusion."
+                }
+            ]
+        }
+    ],
+    "DisplayServerSettingsInServerInfoTab": 1,
+    "SettingCategories": [
+        {
+            "CategoryName": "Base-Building Settings",
+            "Settings": [
+                {
+                    "SettingTitle": "Expansion.Settings.BaseBuilding.CanCraftVanillaBasebuilding",
+                    "SettingText": "",
+                    "SettingValue": ""
+                },
+                {
+                    "SettingTitle": "Expansion.Settings.BaseBuilding.CanCraftExpansionBasebuilding",
+                    "SettingText": "",
+                    "SettingValue": ""
+                }
+            ]
+        },
+        {
+            "CategoryName": "Raid Settings",
+            "Settings": [
+                {
+                    "SettingTitle": "Expansion.Settings.Raid.CanRaidSafes",
+                    "SettingText": "",
+                    "SettingValue": ""
+                },
+                {
+                    "SettingTitle": "Expansion.Settings.Raid.SafeExplosionDamageMultiplier",
+                    "SettingText": "",
+                    "SettingValue": ""
+                },
+                {
+                    "SettingTitle": "Expansion.Settings.Raid.SafeProjectileDamageMultiplier",
+                    "SettingText": "",
+                    "SettingValue": ""
+                },
+                {
+                    "SettingTitle": "Expansion.Settings.Raid.ExplosionTime",
+                    "SettingText": "",
+                    "SettingValue": ""
+                },
+                {
+                    "SettingTitle": "Expansion.Settings.Raid.ExplosionDamageMultiplier",
+                    "SettingText": "",
+                    "SettingValue": ""
+                },
+                {
+                    "SettingTitle": "Expansion.Settings.Raid.ProjectileDamageMultiplier",
+                    "SettingText": "",
+                    "SettingValue": ""
+                }
+            ]
+        },
+        {
+            "CategoryName": "Territory Settings",
+            "Settings": [
+                {
+                    "SettingTitle": "Expansion.Settings.Territory.TerritorySize",
+                    "SettingText": "",
+                    "SettingValue": ""
+                },
+                {
+                    "SettingTitle": "Expansion.Settings.Territory.UseWholeMapForInviteList",
+                    "SettingText": "",
+                    "SettingValue": ""
+                }
+            ]
+        },
+        {
+            "CategoryName": "Map Settings",
+            "Settings": [
+                {
+                    "SettingTitle": "Expansion.Settings.Map.NeedGPSItemForKeyBinding",
+                    "SettingText": "",
+                    "SettingValue": ""
+                },
+                {
+                    "SettingTitle": "Expansion.Settings.Map.NeedMapItemForKeyBinding",
+                    "SettingText": "",
+                    "SettingValue": ""
+                }
+            ]
+        },
+        {
+            "CategoryName": "Party Settings",
+            "Settings": [
+                {
+                    "SettingTitle": "Expansion.Settings.Party.MaxMembersInParty",
+                    "SettingText": "",
+                    "SettingValue": ""
+                },
+                {
+                    "SettingTitle": "Expansion.Settings.Party.UseWholeMapForInviteList",
+                    "SettingText": "",
+                    "SettingValue": ""
+                }
+            ]
+        }
+    ],
+    "Links": [
+        {
+            "Name": "Homepage",
+            "URL": "https://www.metamarmite.com/",
+            "IconName": "Homepage",
+            "IconColor": -14473430
+        },
+        {
+            "Name": "Discord",
+            "URL": "https://discord.com/channels/1119015413238485044/1301594610849808464",
+            "IconName": "Discord",
+            "IconColor": -9270822
+        },
+        {
+            "Name": "Patreon",
+            "URL": "https://www.patreon.com/metamarmite",
+            "IconName": "Patreon",
+            "IconColor": -432044
+        },
+        {
+            "Name": "YouTube",
+            "URL": "https://www.youtube.com/@MetaMarmite",
+            "IconName": "YouTube",
+            "IconColor": -65536
+        },
+        {
+            "Name": "Twitter",
+            "URL": "https://twitter.com/metamarmite",
+            "IconName": "Twitter",
+            "IconColor": -14835214
+        }
+    ],
+    "Descriptions": [
+        {
+            "CategoryName": "General Info",
+            "Descriptions": [
+                {
+                    "DescriptionText": "Explore the whole DayZ WORLD. Meet people and make new friends, or maybe new enemies. It's PVE with friendly players, but in the RED PVP zones it's suddenly Player vs Player! Survive!"
+                },
+                {
+                    "DescriptionText": "Build anywhere, but watch for baddies. Baddies raid bases to steal things. Baddies might snipe at you while you are on the toilet. Poop Quick and Survive!"
+                },
+                {
+                    "DescriptionText": "The whole map is ​mostly friendly, but that is only a suggestion. I expect to treat people nice, and be treated nicely in return. ​But watch for hostile players, avoid if they act dodgu, it's high risk and high reward. Expect to be shot at!"
+                }
+            ]
+        },
+        {
+            "CategoryName": "Welcome to [MARMITE] Keep Calm & Kill the Bastards | PVE PVPZones AI",
+            "Descriptions": [
+                {
+                    "DescriptionText": "​DayZ Nyheim| Mostly Friendly | High Risk, High Reward | Trust Nobody Completely! This is a DayZ survival server where adventure, exploration, teamwork and a healthy dose of paranoia are all part of the experience! This server is set on the incredible Nyheim map, offering a challenging survival experience packed with dangerous encounters, hidden opportunities, unpredictable AI threats and plenty of reasons to keep your weapon close."
+                },
+                {
+                    "DescriptionText": "​Mostly Friendly… But Don't Get Too Comfortable! The whole map is considered mostly friendly, but here's the catch: that's a suggestion, not a guarantee! We encourage players to treat one another with respect, help fellow survivors when possible and generally behave like decent human beings. If you're friendly towards others, you should expect the same treatment in return. However, this is still DayZ, and not everybody you meet will have good intentions! If another survivor starts acting suspiciously, trust your instincts. Keep your distance, watch their movements and be prepared to defend yourself. Expect to be shot at! Hostile players are part of the experience, and there's always a chance that a seemingly friendly encounter could turn nasty."
+                },
+                {
+                    "DescriptionText": "You will enjoy a selection of mods to make the survival experience deeper, more challenging and more enjoyable. DayZ Expansion Enhances the core DayZ experience with additional gameplay features and possibilities. Dynamic AI Missions – Brings unpredictable AI encounters and missions, creating dangerous opportunities for valuable rewards. Nyheim Map – A huge, atmospheric map packed with interesting locations, secrets and challenging terrain. PvEZ Reloaded – Supports the servers PvE/PvP gameplay configuration, helping shape the balance between cooperative survival and player conflict."
+                }
+            ],
+            "CraftingCategories": [
+                {
+                    "CategoryName": "Accessories",
+                    "Results": [
+                        "armband_",
+                        "armband_white",
+                        "eyepatch_improvised"
+                    ]
+                },
+                {
+                    "CategoryName": "Backpacks",
+                    "Results": [
+                        "courierbag",
+                        "furcourierbag",
+                        "furimprovisedbag",
+                        "improvisedbag",
+                        "leathersack_brown"
+                    ]
+                },
+                {
+                    "CategoryName": "Base-Building",
+                    "Results": [
+                        "expansionbarbedwirekit",
+                        "fencekit",
+                        "expansionfloorkit",
+                        "expansionhelipadkit",
+                        "expansionhescokit",
+                        "expansionrampkit",
+                        "shelterkit",
+                        "expansionstairkit",
+                        "territoryflagkit",
+                        "expansionwallkit",
+                        "watchtowerkit"
+                    ]
+                },
+                {
+                    "CategoryName": "Camouflage",
+                    "Results": [
+                        "camonet",
+                        "ghillieatt_tan",
+                        "ghillieatt_mossy",
+                        "ghillieatt_woodland",
+                        "ghilliebushrag_tan",
+                        "ghilliebushrag_mossy",
+                        "ghilliebushrag_woodland",
+                        "ghilliehood_tan",
+                        "ghilliehood_mossy",
+                        "ghilliehood_woodland",
+                        "ghilliesuit_tan",
+                        "ghilliesuit_mossy",
+                        "ghilliesuit_woodland",
+                        "ghillietop_tan",
+                        "ghillietop_mossy",
+                        "ghillietop_woodland"
+                    ]
+                },
+                {
+                    "CategoryName": "Cooking",
+                    "Results": [
+                        "fireplace",
+                        "firewood",
+                        "handdrillkit"
+                    ]
+                },
+                {
+                    "CategoryName": "Fishing",
+                    "Results": [
+                        "bait",
+                        "bonebait",
+                        "bonehook",
+                        "improvisedfishingrod"
+                    ]
+                },
+                {
+                    "CategoryName": "Food",
+                    "Results": [
+                        "carpfilletmeat",
+                        "mackerelfilletmeat",
+                        "expansionmilkbottle",
+                        "potato",
+                        "slicedpumpkin"
+                    ]
+                },
+                {
+                    "CategoryName": "Horticulture",
+                    "Results": [
+                        "pepperseeds",
+                        "pumpkinseeds",
+                        "tomatoseeds",
+                        "zucchiniseeds"
+                    ]
+                },
+                {
+                    "CategoryName": "Lights",
+                    "Results": [
+                        "longtorch",
+                        "torch"
+                    ]
+                },
+                {
+                    "CategoryName": "Medical Supplies",
+                    "Results": [
+                        "bloodbagiv",
+                        "salinebagiv",
+                        "splint"
+                    ]
+                },
+                {
+                    "CategoryName": "Melee Weapons",
+                    "Results": [
+                        "nailedbaseballbat",
+                        "stoneknife"
+                    ]
+                },
+                {
+                    "CategoryName": "Storage",
+                    "Results": [
+                        "woodencrate"
+                    ]
+                },
+                {
+                    "CategoryName": "Supplies",
+                    "Results": [
+                        "boarpelt",
+                        "burlapsack",
+                        "burlapstrip",
+                        "longwoodenstick",
+                        "expansionlumber1",
+                        "expansionlumber1_5",
+                        "expansionlumber3",
+                        "nails",
+                        "netting",
+                        "rag",
+                        "rope",
+                        "sharpwoodenstick",
+                        "smallstone",
+                        "tannedleather",
+                        "woodenplank",
+                        "woodenstick"
+                    ]
+                },
+                {
+                    "CategoryName": "Weapon Modifications",
+                    "Results": [
+                        "sawedoffizh18shotgun"
+                    ]
+                },
+                {
+                    "CategoryName": "Weapon Attachments",
+                    "Results": [
+                        "improvisedsuppressor"
+                    ]
+                }
+            ],
+            "EnableCraftingRecipesTab": 1
+        },
+        {
+            "CategoryName": "TERJE | How to Use Medicines",
+            "Descriptions": [
+                {
+                    "DescriptionText": "Tablets: Hold tablets and use Take Pill. Allow effects to work before taking more."
+                },
+                {
+                    "DescriptionText": "Ampoules: Draw medication into a clean syringe, then inject. Disinfect or boil reusable syringes after use."
+                },
+                {
+                    "DescriptionText": "Injectors: Hold the ready-to-use injector and use its injection action. Ointments: Apply directly to bruises."
+                },
+                {
+                    "DescriptionText": "Strength levels 1, 2 and 3 describe treatment strength in the supplied guide, not universal dosing instructions. Effects depend on server configuration."
+                }
+            ]
+        },
+        {
+            "CategoryName": "TERJE | Pain",
+            "Descriptions": [
+                {
+                    "DescriptionText": "Mild pain: Codeine, Analgin, Nimesulide, Paracetamol, Ibuprofen, Nurofen (tablets)."
+                },
+                {
+                    "DescriptionText": "Severe pain: Ketarol (ampoule, also described as antibiotic); Novacaine (ampoule, level 2); Morphinocin and Hexobarbital (ampoules, level 3); Morphine and Promidol (injectors, level 3)."
+                },
+                {
+                    "DescriptionText": "Reanimatal (injector): short-duration pain relief with significant overdose risk. Noopept (tablet): mild pain and concussion effects."
+                }
+            ]
+        },
+        {
+            "CategoryName": "TERJE | Concussion",
+            "Descriptions": [
+                {
+                    "DescriptionText": "Noopept (tablet): reduces concussion effects and mild pain."
+                },
+                {
+                    "DescriptionText": "Neirox (ampoule or injector): reduces concussion symptoms. Check for bleeding and other injuries after head trauma."
+                }
+            ]
+        },
+        {
+            "CategoryName": "TERJE | Cold and Influenza",
+            "Descriptions": [
+                {
+                    "DescriptionText": "Level 1: Tetracycline, Paracetamol, Amibaktam (tablets)."
+                },
+                {
+                    "DescriptionText": "Level 2: Ibuprofen, Nurofen, Amoxiclav, Piperacillin (tablets); Amoxivan, Ketarol (ampoules)."
+                },
+                {
+                    "DescriptionText": "Level 3: Imipenem, Flemoclav (ampoules); Topoisomerase, Amoxiclav (injectors)."
+                },
+                {
+                    "DescriptionText": "Vaxicam (ampoule): preventive cold/influenza vaccine, nominally approximately 4 hours in the supplied guide, not a cure."
+                }
+            ]
+        },
+        {
+            "CategoryName": "TERJE | Pneumonia",
+            "Descriptions": [
+                {
+                    "DescriptionText": "Level 1: Tetracycline, Paracetamol, Amibaktam (tablets)."
+                },
+                {
+                    "DescriptionText": "Level 2: Ibuprofen, Nurofen, Amoxiclav, Piperacillin (tablets); Amoxivan, Ketarol (ampoules)."
+                },
+                {
+                    "DescriptionText": "Level 3: Imipenem, Flemoclav (ampoules); Topoisomerase, Amoxiclav (injectors)."
+                }
+            ]
+        },
+        {
+            "CategoryName": "TERJE | Sepsis and Wound Infection",
+            "Descriptions": [
+                {
+                    "DescriptionText": "Imipenem, Flemoclav (ampoules): level 3 antibiotics for sepsis."
+                },
+                {
+                    "DescriptionText": "Topoisomerase, Amoxiclav (injectors): level 3 antibiotics for sepsis."
+                },
+                {
+                    "DescriptionText": "Clean and dress infected wounds; address embedded bullets and other injuries with suitable sterile equipment."
+                }
+            ]
+        },
+        {
+            "CategoryName": "TERJE | Food Poisoning",
+            "Descriptions": [
+                {
+                    "DescriptionText": "Level 1: Charcoal, Polysorb, Phthalazole (tablets)."
+                },
+                {
+                    "DescriptionText": "Level 2: Mesalazine, Chelating Tablets (tablets); Metoclopramid (ampoule)."
+                },
+                {
+                    "DescriptionText": "Level 3: Heptral (ampoule); Stomaproxidal (injector)."
+                }
+            ]
+        },
+        {
+            "CategoryName": "TERJE | Chemical Gas Poisoning",
+            "Descriptions": [
+                {
+                    "DescriptionText": "Rombiopental (tablet): level 1 chemical gas poisoning treatment."
+                },
+                {
+                    "DescriptionText": "Neirocetal (ampoule): level 2 chemical poisoning treatment."
+                },
+                {
+                    "DescriptionText": "AntiChem Injector: level 3 chemical poisoning treatment. Leave contaminated areas immediately."
+                }
+            ]
+        },
+        {
+            "CategoryName": "TERJE | Blood Loss and Bleeding",
+            "Descriptions": [
+                {
+                    "DescriptionText": "Vikasol (tablet): temporarily reduces bleeding rate; does not replace bandaging."
+                },
+                {
+                    "DescriptionText": "Erytromixelin (injector): reduces bleeding and supports blood regeneration."
+                },
+                {
+                    "DescriptionText": "Irovit, Magnesium Sulfate (tablets): accelerate blood regeneration after bleeding is controlled."
+                },
+                {
+                    "DescriptionText": "Erythropoetin (ampoule or injector): accelerates blood regeneration. Bandage active bleeding first."
+                }
+            ]
+        },
+        {
+            "CategoryName": "TERJE | Bruises and Hematomas",
+            "Descriptions": [
+                {
+                    "DescriptionText": "Viprosal, Capsicum, Finalgon (ointments): apply to bruises or hematomas to speed healing."
+                }
+            ]
+        },
+        {
+            "CategoryName": "TERJE | Bullet and Internal Wounds",
+            "Descriptions": [
+                {
+                    "DescriptionText": "Use sterile bandages, disinfected surgical tools, field surgical kits, IFAK or AFAK as appropriate to address bullet, stab or internal wounds."
+                },
+                {
+                    "DescriptionText": "Disinfect tools and sutures. Vikasol (tablet) and Erytromixelin (injector) may help bleeding but do not replace wound treatment."
+                }
+            ]
+        },
+        {
+            "CategoryName": "TERJE | Zombie Virus",
+            "Descriptions": [
+                {
+                    "DescriptionText": "Zivirol (ampoule or injector): zombie-virus treatment. Causes immediate health, blood and shock penalties; extreme overdose risk."
+                },
+                {
+                    "DescriptionText": "Zerivax (ampoule): preventive zombie-virus vaccine, nominally 2 hours in the supplied guide, not a treatment for established infection."
+                }
+            ]
+        },
+        {
+            "CategoryName": "TERJE | Rabies",
+            "Descriptions": [
+                {
+                    "DescriptionText": "Rabinoline (ampoule): level 2 rabies treatment."
+                },
+                {
+                    "DescriptionText": "Rifampicin (ampoule): level 3 rabies treatment."
+                },
+                {
+                    "DescriptionText": "Rabinucoline (injector): level 3 rabies treatment."
+                },
+                {
+                    "DescriptionText": "Rabivax (ampoule): preventive rabies vaccine, nominally 4 hours in the supplied guide, not a cure. Treat promptly after an infected animal bite."
+                }
+            ]
+        },
+        {
+            "CategoryName": "TERJE | Stress and Psi Effects",
+            "Descriptions": [
+                {
+                    "DescriptionText": "Level 1: Adepress, Agteminol, Venlafaxine (tablets)."
+                },
+                {
+                    "DescriptionText": "Level 2: Metralindole, Actaparoxetine (ampoules)."
+                },
+                {
+                    "DescriptionText": "Level 3: Amitriptyline (ampoule); Amfitalicyne (injector)."
+                }
+            ]
+        },
+        {
+            "CategoryName": "TERJE | Fatigue and Sleep",
+            "Descriptions": [
+                {
+                    "DescriptionText": "MadBull, Gang, Yaguar, PrayBoy, 6Energy (energy drinks): temporary recovery of the sleep/fatigue meter. Rest remains important."
+                }
+            ]
+        },
+        {
+            "CategoryName": "TERJE | Overdose and Toxic Substances",
+            "Descriptions": [
+                {
+                    "DescriptionText": "Medicine overdose: nausea and hallucinations may progress to unconsciousness and critical health loss. Stop dosing, get to safety and hydrate with clean water if able."
+                },
+                {
+                    "DescriptionText": "Potassium Cyanide, Arsenic, Beladonna, Strychnine, Konyin (toxic ampoules): poisons, NOT treatments. Do not inject."
+                },
+                {
+                    "DescriptionText": "Avoid blindly combining medicines or repeating doses."
+                }
+            ]
+        }
+    ]
+}

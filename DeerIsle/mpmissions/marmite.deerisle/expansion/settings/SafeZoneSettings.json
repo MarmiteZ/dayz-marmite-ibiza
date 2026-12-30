@@ -1,0 +1,55 @@
+{
+    "m_Version":  11,
+    "Enabled":  1,
+    "FrameRateCheckSafeZoneInMs":  0,
+    "CircleZones":  [
+                        {
+                            "Center":  [
+                                           5117.53369140625,
+                                           59.589271545410156,
+                                           7987.23974609375
+                                       ],
+                            "Radius":  300
+                        },
+                        {
+                            "Center":  [
+                                           7529.1357421875,
+                                           89.1981201171875,
+                                           4610.044921875
+                                       ],
+                            "Radius":  300
+                        },
+                        {
+                            "Center":  [
+                                           10511.400390625,
+                                           1.9471060037612915,
+                                           5723.33984375
+                                       ],
+                            "Radius":  150
+                        },
+                        {
+                            "Center":  [
+                                           10154.73828125,
+                                           26.983402252197266,
+                                           10010.2939453125
+                                       ],
+                            "Radius":  150
+                        }
+                    ],
+    "PolygonZones":  [
+
+                     ],
+    "CylinderZones":  [
+
+                      ],
+    "ActorsPerTick":  5,
+    "DisablePlayerCollision":  0,
+    "DisableVehicleDamageInSafeZone":  1,
+    "EnableForceSZCleanup":  1,
+    "ItemLifetimeInSafeZone":  900,
+    "EnableForceSZCleanupVehicles":  0,
+    "VehicleLifetimeInSafeZone":  3600,
+    "ForceSZCleanup_ExcludedItems":  [
+
+                                     ]
+}

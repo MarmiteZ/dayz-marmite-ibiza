@@ -1,0 +1,203 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<types>
+    <type name="SNAFU_NPKPBIPOD">
+        <nominal>5</nominal>
+        <restock>1800</restock>
+        <lifetime>7200</lifetime>
+        <min>3</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_hoarder="0" count_in_player="1" count_in_map="0" count_in_cargo="0" crafted="0" deloot="0" />
+        <category name="weapons" />
+        <usage name="Military" />
+        <value name="Tier4" />
+        <value name="Tier6" />
+        <value name="Tier7" />
+        <value name="Tier8" />
+        <value name="Tier9" />
+        </type>
+    <type name="Snafu_pkp_250RND_Mag">
+        <nominal>5</nominal>
+        <restock>1800</restock>
+        <lifetime>7200</lifetime>
+        <min>3</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_hoarder="0" count_in_player="1" count_in_map="0" count_in_cargo="0" crafted="0" deloot="0" />
+        <category name="weapons" />
+        <usage name="Military" />
+        <value name="Tier4" />
+        <value name="Tier6" />
+        <value name="Tier7" />
+        <value name="Tier8" />
+        <value name="Tier9" />
+        </type>
+    <type name="Snafu_pkp_Black_GUN">
+        <nominal>3</nominal>
+        <restock>1800</restock>
+        <lifetime>7200</lifetime>
+        <min>2</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_hoarder="0" count_in_player="1" count_in_map="0" count_in_cargo="0" crafted="0" deloot="0" />
+        <category name="weapons" />
+        <usage name="Military" />
+        <value name="Tier4" />
+        <value name="Tier6" />
+        <value name="Tier7" />
+        <value name="Tier8" />
+        <value name="Tier9" />
+    </type>
+    <type name="SNAFUKivaari_Tan_GUN">
+        <nominal>3</nominal>
+        <restock>1800</restock>
+        <lifetime>7200</lifetime>
+        <min>2</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_hoarder="0" count_in_player="1" count_in_map="0" count_in_cargo="0" crafted="0" deloot="1" />
+        <category name="weapons" />
+        <usage name="Military" />
+        <value name="Tier4" />
+        <value name="Tier6" />
+        <value name="Tier7" />
+        <value name="Tier8" />
+        <value name="Tier9" />
+    </type>
+    <type name="SNAFUKivaari_10rdMag">
+        <nominal>15</nominal>
+        <restock>1800</restock>
+        <lifetime>7200</lifetime>
+        <min>12</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_hoarder="0" count_in_player="1" count_in_map="0" count_in_cargo="0" crafted="0" deloot="0" />
+        <category name="weapons" />
+        <usage name="Military" />
+        <usage name="Police" />
+        <value name="Tier3" />
+        <value name="Tier4" />
+        <value name="Tier6" />
+        <value name="Tier7" />
+        <value name="Tier8" />
+        <value name="Tier9" />
+        </type>
+    <type name="SNAFUKivaari_25rdMag">
+        <nominal>5</nominal>
+        <restock>1800</restock>
+        <lifetime>7200</lifetime>
+        <min>3</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_hoarder="0" count_in_player="1" count_in_map="0" count_in_cargo="0" crafted="0" deloot="1" />
+        <category name="weapons" />
+        <usage name="Military" />
+        <usage name="Police" />
+        <value name="Tier4" />
+        <value name="Tier6" />
+        <value name="Tier7" />
+        <value name="Tier8" />
+        <value name="Tier9" />
+        </type>
+    <type name="SNAFUKivaari_Black_GUN">
+        <nominal>2</nominal>
+        <restock>1800</restock>
+        <lifetime>7200</lifetime>
+        <min>1</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_hoarder="0" count_in_player="1" count_in_map="0" count_in_cargo="0" crafted="0" deloot="0" />
+        <category name="weapons" />
+        <usage name="Military" />
+        <usage name="Police" />
+        <value name="Tier4" />
+        <value name="Tier6" />
+        <value name="Tier7" />
+        <value name="Tier8" />
+        <value name="Tier9" />
+        </type>
+    <type name="SNAFU_ModBipod">
+        <nominal>9</nominal>
+        <restock>1800</restock>
+        <lifetime>7200</lifetime>
+        <min>7</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_hoarder="0" count_in_player="1" count_in_map="0" count_in_cargo="0" crafted="0" deloot="0" />
+        <category name="weapons" />
+        <usage name="Military" />
+        <value name="Tier4" />
+        <value name="Tier6" />
+        <value name="Tier7" />
+        <value name="Tier8" />
+        <value name="Tier9" />
+    </type>
+    <type name="SNAFU_Tango6T_Black">
+        <nominal>12</nominal>
+        <restock>1800</restock>
+        <lifetime>7200</lifetime>
+        <min>9</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_hoarder="0" count_in_player="1" count_in_map="0" count_in_cargo="0" crafted="0" deloot="0" />
+        <category name="weapons" />
+        <usage name="Military" />
+        <usage name="Police" />
+        <value name="Tier3" />
+        <value name="Tier5" />
+        </type>
+    <type name="SNAFU_Tango6T_Tan">
+        <nominal>12</nominal>
+        <restock>1800</restock>
+        <lifetime>7200</lifetime>
+        <min>9</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_hoarder="0" count_in_player="1" count_in_map="0" count_in_cargo="0" crafted="0" deloot="0" />
+        <category name="weapons" />
+        <usage name="Military" />
+        <usage name="Police" />
+        <value name="Tier3" />
+        <value name="Tier5" />
+    </type>
+    <type name="SNAFU_Ammo_338">
+        <nominal>95</nominal>
+        <restock>1800</restock>
+        <lifetime>7200</lifetime>
+        <min>85</min>
+        <quantmin>40</quantmin>
+        <quantmax>70</quantmax>
+        <cost>100</cost>
+        <flags count_in_hoarder="0" count_in_player="1" count_in_map="0" count_in_cargo="0" crafted="0" deloot="0" />
+        <category name="weapons" />
+        <usage name="Military" />
+        <usage name="Hunting" />
+    </type>
+    <type name="SNAFUKivaari_338_Supp">
+        <nominal>6</nominal>
+        <restock>1800</restock>
+        <lifetime>7200</lifetime>
+        <min>4</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_hoarder="0" count_in_player="1" count_in_map="0" count_in_cargo="0" crafted="0" deloot="0" />
+        <category name="weapons" />
+        <usage name="Military" />
+        <value name="Tier4" />
+        <value name="Tier6" />
+        <value name="Tier7" />
+        <value name="Tier8" />
+        <value name="Tier9" />
+    </type>
+</types>

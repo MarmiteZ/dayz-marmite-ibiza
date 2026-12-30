@@ -1,0 +1,39 @@
+{
+    "m_Version": 13,
+    "DisplayName": "NYHEIM - GENERAL",
+    "MinRequiredReputation": 0,
+    "MaxRequiredReputation": 2147483647,
+    "RequiredFaction": "",
+    "RequiredCompletedQuestID": -1,
+    "TraderIcon": "Food",
+    "Currencies": [
+        "expansionbanknotehryvnia"
+    ],
+    "DisplayCurrencyValue": 1,
+    "DisplayCurrencyName": "",
+    "UseCategoryOrder": 0,
+    "Categories": [
+        "Food:1",
+        "Drinks:1",
+        "Fruit_And_Vegetables:1",
+        "Meat:1",
+        "Fish:1",
+        "Backpacks:1",
+        "Shirts_And_TShirts:1",
+        "Pants_And_Shorts:1",
+        "Coats_And_Jackets:1",
+        "Boots_And_Shoes:1",
+        "Gloves:1",
+        "Hats_And_Hoods:1",
+        "Masks:1",
+        "Tools:1",
+        "Supplies:1",
+        "Navigation:1",
+        "Lights:1",
+        "Fishing:1",
+        "Gardening:1",
+        "Tents:1",
+        "Containers:1"
+    ],
+    "Items": {}
+}

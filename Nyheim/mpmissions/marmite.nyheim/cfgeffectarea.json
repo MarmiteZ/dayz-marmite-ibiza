@@ -1,0 +1,84 @@
+{
+   "Areas":
+	[
+		{
+			"AreaName": "toxiczone",
+			"Type": "ContaminatedArea_Static",
+			"TriggerType": "ContaminatedTrigger",
+			"Data": {
+				"Pos": [ 4620.696777, 53.961220, 11360.883789 ],
+				"Radius": 250,
+				"PosHeight": 10,
+				"NegHeight": 0,
+				"InnerRingCount": 2,
+				"InnerPartDist": 35,
+				"OuterRingToggle": 1, 
+				"OuterPartDist": 20, 
+				"OuterOffset": 0, 
+				"VerticalLayers": 0,
+				"VerticalOffset": 0,
+				"ParticleName": "graphics/particles/contaminated_area_gas_bigass"
+			},
+			"PlayerData": {
+				"AroundPartName": "graphics/particles/contaminated_area_gas_around",
+				"TinyPartName": "graphics/particles/contaminated_area_gas_around_tiny",
+				"PPERequesterType": "PPERequester_ContaminatedAreaTint"
+						}
+		},
+		{
+				
+				"AreaName": "toxiczone",
+			"Type": "ContaminatedArea_Static",
+			"TriggerType": "ContaminatedTrigger",
+			"Data": {
+				"Pos": [ 4622.006348, 19.553261, 11375.326172 ],
+				"Radius": 100,
+				"PosHeight": 10,
+				"NegHeight": 0,
+				"InnerRingCount": 2,
+				"InnerPartDist": 35,
+				"OuterRingToggle": 1, 
+				"OuterPartDist": 20, 
+				"OuterOffset": 0, 
+				"VerticalLayers": 0,
+				"VerticalOffset": 0,
+				"ParticleName": "graphics/particles/contaminated_area_gas_bigass"
+			},
+			"PlayerData": {
+				"AroundPartName": "graphics/particles/contaminated_area_gas_around",
+				"TinyPartName": "graphics/particles/contaminated_area_gas_around_tiny",
+				"PPERequesterType": "PPERequester_ContaminatedAreaTint"
+				
+						}
+		},
+		{
+			
+			"AreaName": "toxiczone",
+			"Type": "ContaminatedArea_Static",
+			"TriggerType": "ContaminatedTrigger",
+			"Data": {
+				"Pos": [ 4564.157227, 4.424328, 11176.281250 ],
+				"Radius": 100,
+				"PosHeight": 10,
+				"NegHeight": 0,
+				"InnerRingCount": 2,
+				"InnerPartDist": 35,
+				"OuterRingToggle": 1, 
+				"OuterPartDist": 20, 
+				"OuterOffset": 0, 
+				"VerticalLayers": 0,
+				"VerticalOffset": 0,
+				"ParticleName": "graphics/particles/contaminated_area_gas_bigass"
+			},
+			"PlayerData": {
+				"AroundPartName": "graphics/particles/contaminated_area_gas_around",
+				"TinyPartName": "graphics/particles/contaminated_area_gas_around_tiny",
+				"PPERequesterType": "PPERequester_ContaminatedAreaTint"
+			
+				
+
+			}
+		}
+	]
+}
+

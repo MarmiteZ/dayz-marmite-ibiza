@@ -1,0 +1,32 @@
+{
+    "m_Version":  3,
+    "Enabled":  1,
+    "Weight":  100,
+    "MissionMaxTime":  1200,
+    "MissionName":  "Kucha Dar",
+    "Difficulty":  0,
+    "Objective":  0,
+    "Reward":  "",
+    "ShowNotification":  1,
+    "Height":  450,
+    "DropZoneHeight":  450,
+    "Speed":  25,
+    "DropZoneSpeed":  25,
+    "Container":  "Random",
+    "FallSpeed":  4.5,
+    "DropLocation":  {
+                         "x":  4702.15,
+                         "z":  10147.79,
+                         "Name":  "Kucha Dar",
+                         "Radius":  150
+                     },
+    "Infected":  [
+
+                 ],
+    "ItemCount":  -1,
+    "InfectedCount":  -1,
+    "AirdropPlaneClassName":  "",
+    "Loot":  [
+
+             ]
+}

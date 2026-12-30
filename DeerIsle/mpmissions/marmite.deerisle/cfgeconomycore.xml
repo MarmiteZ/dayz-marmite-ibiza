@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<economycore>
+	<classes>
+<!--
+These are rootclasses to be used by economy.
+Do not forget to add attribute act="character", if root class represents character (player, infected, animal)
+Do not forget to add attribute act="car", if root class represents moveable vehicles
+-->
+		<rootclass name="DefaultWeapon" /> <!-- weapons -->
+		<rootclass name="DefaultMagazine" /> <!-- magazines -->
+		<rootclass name="Inventory_Base" /> <!-- inventory items -->
+		<rootclass name="HouseNoDestruct" reportMemoryLOD="no" /> <!-- houses, wrecks -->
+		<rootclass name="SurvivorBase" act="character" reportMemoryLOD="no" /> <!-- player characters -->
+		<rootclass name="DZ_LightAI" act="character" reportMemoryLOD="no" /> <!-- infected, animals -->
+		<rootclass name="CarScript" act="car" reportMemoryLOD="no" /> <!-- cars (sedan, hatchback, transitBus, V3S, ...) -->
+		<rootclass name="BoatScript" act="car" reportMemoryLOD="no" /> <!-- boats -->
+	</classes>
+	<defaults>
+		<default name="dyn_radius" value="30" />
+		<default name="dyn_smin" value="0" />
+		<default name="dyn_smax" value="0" />
+		<default name="dyn_dmin" value="1" />
+		<default name="dyn_dmax" value="5" />
+		<default name="log_ce_loop" value="false"/>
+		<default name="log_ce_dynamicevent" value="false"/>
+		<default name="log_ce_vehicle" value="false"/>
+		<default name="log_ce_lootspawn" value="false"/>
+		<default name="log_ce_lootcleanup" value="false"/>
+		<default name="log_ce_lootrespawn" value="false"/>
+		<default name="log_ce_statistics" value="false"/>
+		<default name="log_ce_zombie" value="false"/>
+		<default name="log_ce_animal" value="false"/>
+		<default name="log_storageinfo" value="false"/>
+		<default name="log_hivewarning" value="true"/>
+		<default name="log_missionfilewarning" value="true"/>
+		<default name="save_events_startup" value="true"/>
+		<default name="save_types_startup" value="true"/>
+		<default name="randomloot_deloot_perevent" value="3" />
+	</defaults>
+	
+	
+	
+	<!-- Marmite -->
+	
+	<!-- dayz expansion -->
+	<ce folder="expansion_ce">
+		<file name="expansion_types.xml" type="types" />
+		<file name="expansion_spawnabletypes.xml" type="spawnabletypes" />
+		<file name="expansion_events.xml" type="events" />
+	</ce>
+
+	<!-- MMG military gear -->
+	<ce folder="db/mmg">
+		<file name="mmg_cfgspawnabletypes.xml" type="spawnabletypes" />
+		<file name="mmg_types_ADMINGEAR.xml" type="types" />
+		<file name="mmg_bare_types.xml" type="types" />
+	</ce>
+	<!-- MMG Civilian -->
+	<ce folder="db/mmg">
+		<file name="MMGCC_types.xml" type="types" />
+	</ce>
+	<!-- MMG Storage -->
+	<ce folder="db/mmg">
+		<file name="MMG_Storage_Types.xml" type="types" />
+	</ce>
+	<!-- End mmg material -->
+	
+	<!-- snafu guns -->
+	<ce folder="db/snafu">
+		<file name="snafuspawnabletypes25percent.xml" type="spawnabletypes" />
+		<file name="SNAFU_bare_types.xml" type="types" />
+	</ce>
+	<!-- end of snafu guns -->
+
+	<!-- terje -->
+	<ce folder="db/terje">
+		<file name="Types_Required_items.xml" type="spawnabletypes" />
+		<file name="Types_Required_items.xml" type="types" />
+		<file name="Types_Optional_items.xml" type="spawnabletypes" />
+		<file name="Types_Optional_items.xml" type="types" />
+		<file name="Types_Skills.xml" type="spawnabletypes" />
+		<file name="Types_Skills.xml" type="types" />
+		<file name="Types_TerjeSkills_compatible_items.xml" type="spawnabletypes" />
+		<file name="Types_TerjeSkills_compatible_items.xml" type="types" />
+	</ce>
+	<!-- end of terje -->
+
+	<!-- backpack -->
+	<ce folder="db/nomadbackpack">
+		<file name="types_nomadbackpack.xml" type="types" />
+		<file name="cfgSpawnAbleTypes.xml" type="spawnabletypes" />
+	</ce>
+	<!-- end of backpack -->
+
+	<ce folder="db/airborne_ai">
+		<file name="airborne_types.xml" type="types" />
+	</ce>
+
+
+    <!-- GraveCross -->
+    <type name="GraveCross">
+        <lifetime>1500</lifetime>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
+    </type>	
+	<type name="DiedOnCoastCross">
+        <lifetime>300</lifetime>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
+    </type>
+	
+</economycore>

@@ -1,0 +1,32 @@
+[
+    {
+        "Id": "bah_AaXjMu8qHHFVBXRHF8Gm2ozGCaVrSeVtyYubiXM=",
+        "Recent_Character_Names": [
+            "PegLeg"
+        ],
+        "Murder_Count": 1,
+        "Latest_Murder_Time": {
+            "Year": 2026,
+            "Month": 10,
+            "Day": 20,
+            "Hour": 14,
+            "Minute": 15
+        },
+        "Is_Currently_Outlaw": 0
+    },
+    {
+        "Id": "GxxZkOBGxI8BVYb3I-ef2gRRuhoHuM2m9eFGpinJq40=",
+        "Recent_Character_Names": [
+            "Marmite"
+        ],
+        "Murder_Count": 1,
+        "Latest_Murder_Time": {
+            "Year": 2026,
+            "Month": 10,
+            "Day": 20,
+            "Hour": 14,
+            "Minute": 16
+        },
+        "Is_Currently_Outlaw": 0
+    }
+]

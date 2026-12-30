@@ -1,0 +1,638 @@
+{
+    "m_Version": 5,
+    "EnableStatusTab": 1,
+    "EnablePartyTab": 1,
+    "EnableServerInfoTab": 1,
+    "EnableServerRulesTab": 1,
+    "EnableTerritoryTab": 1,
+    "EnableBookMenu": 1,
+    "CreateBookmarks": 0,
+    "ShowHaBStats": 1,
+    "ShowPlayerFaction": 0,
+    "RuleCategories": [
+        {
+            "CategoryName": "General",
+            "Rules": [
+                {
+                    "RuleParagraph": "1.1.",
+                    "RuleText": "Insults, discrimination, extremist and racist statements or texts are taboo (unless they are very very funny)."
+                },
+                {
+                    "RuleParagraph": "1.2.",
+                    "RuleText": "We support Free Speech, but also reserve the right to exclude people from the server who share extremist or racist ideas or who clearly disturb the server harmony."
+                },
+                {
+                    "RuleParagraph": "1.3.",
+                    "RuleText": "Decisions of the team members, both the supporter and the admin are to be accepted without discussion."
+                },
+                {
+                    "RuleParagraph": "1.4.",
+                    "RuleText": "Provocations and toxic behavior will not be tolerated and punished! Be friendly to fellow players and your team, both in chat and in voice!"
+                },
+                {
+                    "RuleParagraph": "1.5.",
+                    "RuleText": "The use of external programs, scripts and cheats is not tolerated and is punished with a permanent exclusion."
+                }
+            ]
+        }
+    ],
+    "DisplayServerSettingsInServerInfoTab": 1,
+    "SettingCategories": [
+        {
+            "CategoryName": "Base-Building Settings",
+            "Settings": [
+                {
+                    "SettingTitle": "Expansion.Settings.BaseBuilding.CanCraftVanillaBasebuilding",
+                    "SettingText": "",
+                    "SettingValue": ""
+                },
+                {
+                    "SettingTitle": "Expansion.Settings.BaseBuilding.CanCraftExpansionBasebuilding",
+                    "SettingText": "",
+                    "SettingValue": ""
+                }
+            ]
+        },
+        {
+            "CategoryName": "Raid Settings",
+            "Settings": [
+                {
+                    "SettingTitle": "Expansion.Settings.Raid.CanRaidSafes",
+                    "SettingText": "",
+                    "SettingValue": ""
+                },
+                {
+                    "SettingTitle": "Expansion.Settings.Raid.SafeExplosionDamageMultiplier",
+                    "SettingText": "",
+                    "SettingValue": ""
+                },
+                {
+                    "SettingTitle": "Expansion.Settings.Raid.SafeProjectileDamageMultiplier",
+                    "SettingText": "",
+                    "SettingValue": ""
+                },
+                {
+                    "SettingTitle": "Expansion.Settings.Raid.ExplosionTime",
+                    "SettingText": "",
+                    "SettingValue": ""
+                },
+                {
+                    "SettingTitle": "Expansion.Settings.Raid.ExplosionDamageMultiplier",
+                    "SettingText": "",
+                    "SettingValue": ""
+                },
+                {
+                    "SettingTitle": "Expansion.Settings.Raid.ProjectileDamageMultiplier",
+                    "SettingText": "",
+                    "SettingValue": ""
+                }
+            ]
+        },
+        {
+            "CategoryName": "Territory Settings",
+            "Settings": [
+                {
+                    "SettingTitle": "Expansion.Settings.Territory.TerritorySize",
+                    "SettingText": "",
+                    "SettingValue": ""
+                },
+                {
+                    "SettingTitle": "Expansion.Settings.Territory.UseWholeMapForInviteList",
+                    "SettingText": "",
+                    "SettingValue": ""
+                }
+            ]
+        },
+        {
+            "CategoryName": "Map Settings",
+            "Settings": [
+                {
+                    "SettingTitle": "Expansion.Settings.Map.NeedGPSItemForKeyBinding",
+                    "SettingText": "",
+                    "SettingValue": ""
+                },
+                {
+                    "SettingTitle": "Expansion.Settings.Map.NeedMapItemForKeyBinding",
+                    "SettingText": "",
+                    "SettingValue": ""
+                }
+            ]
+        },
+        {
+            "CategoryName": "Party Settings",
+            "Settings": [
+                {
+                    "SettingTitle": "Expansion.Settings.Party.MaxMembersInParty",
+                    "SettingText": "",
+                    "SettingValue": ""
+                },
+                {
+                    "SettingTitle": "Expansion.Settings.Party.UseWholeMapForInviteList",
+                    "SettingText": "",
+                    "SettingValue": ""
+                }
+            ]
+        }
+    ],
+    "Links": [
+        {
+            "Name": "Homepage",
+            "URL": "https://www.metamarmite.com/",
+            "IconName": "Homepage",
+            "IconColor": -14473430
+        },
+        {
+            "Name": "Discord",
+            "URL": "https://www.metamarmite.com/discord/",
+            "IconName": "Discord",
+            "IconColor": -9270822
+        },
+        {
+            "Name": "Patreon",
+            "URL": "https://www.patreon.com/metamarmite",
+            "IconName": "Patreon",
+            "IconColor": -432044
+        },
+        {
+            "Name": "YouTube",
+            "URL": "https://www.youtube.com/@MetaMarmite",
+            "IconName": "YouTube",
+            "IconColor": -65536
+        },
+        {
+            "Name": "Twitter",
+            "URL": "https://twitter.com/metamarmite",
+            "IconName": "Twitter",
+            "IconColor": -14835214
+        }
+    ],
+    "Descriptions": [
+        {
+            "CategoryName": "General Info",
+            "Descriptions": [
+                {
+                    "DescriptionText": "Explore the whole DayZ WORLD. Meet people and make new friends, or maybe new enemies. It's PVE with friendly players, but in the RED PVP zones it's suddenly Player vs Player! Survive!"
+                },
+                {
+                    "DescriptionText": "Build anywhere, but watch for baddies. Baddies raid bases to steal things. Baddies might snipe at you while you are on the toilet. Poop Quick and Survive!"
+                },
+                {
+                    "DescriptionText": "The whole map is mostly friendly, but that is only a suggestion. I expect to treat people nice, and be treated nicely in return. But watch for hostile players, avoid if they act dodgu, it's high risk and high reward. Expect to be shot at!"
+                }
+            ]
+        },
+        {
+            "CategoryName": "Welcome to [MARMITE] Keep Calm & Kill the Bastards | PVE PVPZones AI",
+            "Descriptions": [
+                {
+                    "DescriptionText": "Marmite Ibiza | Mostly Friendly | High Risk, High Reward | Trust Nobody Completely! This is a DayZ survival server where adventure, exploration, teamwork and a healthy dose of paranoia are all part of the experience! This server is set on the custom Marmite Ibiza Mediterranean island map, offering a challenging survival experience packed with dangerous encounters, hidden opportunities, unpredictable AI threats and plenty of reasons to keep your weapon close."
+                },
+                {
+                    "DescriptionText": "Mostly Friendly... But Don't Get Too Comfortable! The whole map is considered mostly friendly, but here's the catch: that's a suggestion, not a guarantee! We encourage players to treat one another with respect, help fellow survivors when possible and generally behave like decent human beings. If you're friendly towards others, you should expect the same treatment in return. However, this is still DayZ, and not everybody you meet will have good intentions! If another survivor starts acting suspiciously, trust your instincts. Keep your distance, watch their movements and be prepared to defend yourself. Expect to be shot at! Hostile players are part of the experience, and there's always a chance that a seemingly friendly encounter could turn nasty."
+                },
+                {
+                    "DescriptionText": "Marmite Ibiza | Mostly Friendly | High Risk, High Reward | Trust Nobody Completely! This is a DayZ survival server where adventure, exploration, teamwork and a healthy dose of paranoia are all part of the experience! This server is set on the custom Marmite Ibiza Mediterranean island map, offering a challenging survival experience packed with dangerous encounters, hidden opportunities, unpredictable AI threats and plenty of reasons to keep your weapon close."
+                }
+            ],
+            "CraftingCategories": [
+                {
+                    "CategoryName": "Accessories",
+                    "Results": [
+                        "armband_",
+                        "armband_white",
+                        "eyepatch_improvised"
+                    ]
+                },
+                {
+                    "CategoryName": "Backpacks",
+                    "Results": [
+                        "courierbag",
+                        "furcourierbag",
+                        "furimprovisedbag",
+                        "improvisedbag",
+                        "leathersack_brown"
+                    ]
+                },
+                {
+                    "CategoryName": "Base-Building",
+                    "Results": [
+                        "expansionbarbedwirekit",
+                        "fencekit",
+                        "expansionfloorkit",
+                        "expansionhelipadkit",
+                        "expansionhescokit",
+                        "expansionrampkit",
+                        "shelterkit",
+                        "expansionstairkit",
+                        "territoryflagkit",
+                        "expansionwallkit",
+                        "watchtowerkit"
+                    ]
+                },
+                {
+                    "CategoryName": "Camouflage",
+                    "Results": [
+                        "camonet",
+                        "ghillieatt_tan",
+                        "ghillieatt_mossy",
+                        "ghillieatt_woodland",
+                        "ghilliebushrag_tan",
+                        "ghilliebushrag_mossy",
+                        "ghilliebushrag_woodland",
+                        "ghilliehood_tan",
+                        "ghilliehood_mossy",
+                        "ghilliehood_woodland",
+                        "ghilliesuit_tan",
+                        "ghilliesuit_mossy",
+                        "ghilliesuit_woodland",
+                        "ghillietop_tan",
+                        "ghillietop_mossy",
+                        "ghillietop_woodland"
+                    ]
+                },
+                {
+                    "CategoryName": "Cooking",
+                    "Results": [
+                        "fireplace",
+                        "firewood",
+                        "handdrillkit"
+                    ]
+                },
+                {
+                    "CategoryName": "Fishing",
+                    "Results": [
+                        "bait",
+                        "bonebait",
+                        "bonehook",
+                        "improvisedfishingrod"
+                    ]
+                },
+                {
+                    "CategoryName": "Food",
+                    "Results": [
+                        "carpfilletmeat",
+                        "mackerelfilletmeat",
+                        "expansionmilkbottle",
+                        "potato",
+                        "slicedpumpkin"
+                    ]
+                },
+                {
+                    "CategoryName": "Horticulture",
+                    "Results": [
+                        "pepperseeds",
+                        "pumpkinseeds",
+                        "tomatoseeds",
+                        "zucchiniseeds"
+                    ]
+                },
+                {
+                    "CategoryName": "Lights",
+                    "Results": [
+                        "longtorch",
+                        "torch"
+                    ]
+                },
+                {
+                    "CategoryName": "Medical Supplies",
+                    "Results": [
+                        "bloodbagiv",
+                        "salinebagiv",
+                        "splint"
+                    ]
+                },
+                {
+                    "CategoryName": "Melee Weapons",
+                    "Results": [
+                        "nailedbaseballbat",
+                        "stoneknife"
+                    ]
+                },
+                {
+                    "CategoryName": "Storage",
+                    "Results": [
+                        "woodencrate"
+                    ]
+                },
+                {
+                    "CategoryName": "Supplies",
+                    "Results": [
+                        "boarpelt",
+                        "burlapsack",
+                        "burlapstrip",
+                        "longwoodenstick",
+                        "expansionlumber1",
+                        "expansionlumber1_5",
+                        "expansionlumber3",
+                        "nails",
+                        "netting",
+                        "rag",
+                        "rope",
+                        "sharpwoodenstick",
+                        "smallstone",
+                        "tannedleather",
+                        "woodenplank",
+                        "woodenstick"
+                    ]
+                },
+                {
+                    "CategoryName": "Weapon Modifications",
+                    "Results": [
+                        "sawedoffizh18shotgun"
+                    ]
+                },
+                {
+                    "CategoryName": "Weapon Attachments",
+                    "Results": [
+                        "improvisedsuppressor"
+                    ]
+                }
+            ],
+            "EnableCraftingRecipesTab": 1
+        },
+        {
+            "CategoryName": "IBIZA | The Apocalypse Lore",
+            "Descriptions": [
+                {
+                    "DescriptionText": "It started in peak summer season. The island was packed: superclubs pumping all night at Ushuaia-Spread, Pachamarmite and Privilegeless, beaches full from Cala Tarida Toast to Ses Salines, ferries and flights arriving every hour. Then the first 'party flu' cases reached the clinics in Ibiza City and Sant Antoast. Within days the hospitals were overwhelmed and the sick stopped acting sick and started biting."
+                },
+                {
+                    "DescriptionText": "The authorities tried to seal Ibiza. Roadblocks went up on the highways, the Las Ibizas Airport became a quarantine checkpoint and Camp Flight Delayed filled with stranded tourists who never flew home. Puerto Cala Negra and Yeast Quay were packed with crowds fighting for the last ferries. The quarantine failed. The evacuation failed. Somebody bombed the docks, and the Last Ferry Off Ibiza never came back."
+                },
+                {
+                    "DescriptionText": "The military dug in at Fort FKIT, Bunker Zero and Camp Rabia. Scientists hid in the ZOMBIE MEDICAL RESEARCH bunker and the beached Submarine S-47 on the east coast. The final emergency broadcasts from the island's communications sites repeated the same message: stay indoors, avoid the infected, wait for rescue. Then the radios went silent."
+                },
+                {
+                    "DescriptionText": "Today Ibiza is still sun-drenched, warm and beautiful, and almost completely dead. Disco domes still flash and thump with nobody left to dance except the infected. Strange cults like the Order of Lord Litten rule the hills, smugglers hide in the coves and the graveyards are not as quiet as they should be. Readable lore papers are scattered across the island at story locations. Find them, read them, and piece together what really happened to Ibiza."
+                }
+            ]
+        },
+        {
+            "CategoryName": "IBIZA | Notable Places and Landmarks",
+            "Descriptions": [
+                {
+                    "DescriptionText": "MAJOR CITIES: Ibiza City (Dalt Vila Bastions, Ibiza Cathedral, downtown towers and port), Sant Antoast, Santa Eularia, Las Ibizas and Las Ibizas Del Mar."
+                },
+                {
+                    "DescriptionText": "TOWNS AND VILLAGES: Sant Toastie, Sant Josep, Sant Jordi, Sant Miquel, Sant Rafel, Sant Mantequilla, Sant Joan de la Tostada, Santa Gertrudis de Marmite, Santa Jodienda, Es Pla Roig, Es Pa Torrat, Es Cubells Crumpet, Ses Tostades, Portinatx Marmite, Puig de Missa, Hi Marmite, Marmnesia, Valle de la Danza, Es Kettle and the Route 66 strip with Motel El Ultimo Km."
+                },
+                {
+                    "DescriptionText": "DISCOS AND NIGHTLIFE: Ushuaia-Spread, Pachamarmite, Privilegeless, Es Paradis of Toast, El Ultimo Baile, Cafe del Marmite and Club Arco Iris at Cala Desnuda. Beware the dance floor zombies."
+                },
+                {
+                    "DescriptionText": "BEACHES AND COVES: Cala Andrea (Dive and Charter), Cala Tarida Toast, Cala Toast South, Cala Marmite West, Cala Sardina fishing village, Cala Desnuda, Smuggler Cove, Ses Salines Salt Flats, Golden Sand Resort Bay and the offshore islands Alca-Toast and Isla del Silencio."
+                },
+                {
+                    "DescriptionText": "MILITARY AND BUNKERS: Fort FKIT, Fort Vegemite Peak, Bunker Zero, Camp Rabia, Camp Bovril Stronghold, Camp Marmite, Camp Pegleg 2RTR, the ZOMBIE MEDICAL RESEARCH bunker, Base Naval Oculta Cala Fantasma, Submarine S-47 and the East Coast military roadblock."
+                },
+                {
+                    "DescriptionText": "PORTS AND AIRPORTS: Las Ibizas Airport (Aerodrom), Camp Flight Delayed, Puerto Cala Negra, Yeast Quay and the bombed docks quarantine camp."
+                },
+                {
+                    "DescriptionText": "STORY SPOTS AND ODDITIES: Order of Lord Litten cult compound, Can Ombra dark forest, Cooter's Ridge, Cementerio de las Almas haunted graveyard, Time and Space (Stonehenge), Egg of Columbus, Villa Sin Retorno, Hotel Ultima Rebanada, Casa Sobremesa, Valle de Paz hippy commune, Las Dalias Market, Sports Center and Spa, Mountain Spring hunting center, Campamento del Jabali and Academia de Policia de Ibiza."
+                },
+                {
+                    "DescriptionText": "LANDMARKS AND INDUSTRY: Pegleg Grand Prix race circuit, Castell de Sa Crosta, Castell de sa Sardina, Torre des Savinar, Sa Talaia Toasty, Presa de Sa Marmita dam, Pedrera de Sa Sal and Cantera de sa Roca quarries, Ses Portes Industrial, Cova de Can Marca caves and the island lighthouses (Faro de Cap Marmite, Faro de Punta Vegemite, Far de Sa Torrada and more)."
+                },
+                {
+                    "DescriptionText": "HOSPITALS: Over 50 hospitals and medical clinics across the island, with ambulances parked outside. City hospitals are the best place for meds, but they are also where the infected gathered first."
+                }
+            ]
+        },
+        {
+            "CategoryName": "IBIZA | Survivor Guide and Tips",
+            "Descriptions": [
+                {
+                    "DescriptionText": "FLIPPING VEHICLES WITH A WRENCH: Rolled your car on an Ibiza hairpin? Hold a Wrench in your hands, walk up to the flipped or stuck vehicle and use the flip action to put it back on its wheels. No wrench, no flip, so keep one in your backpack."
+                },
+                {
+                    "DescriptionText": "MEDICAL: This server runs TERJE medical. Check the TERJE tabs in this book for every illness and its cure. Medical tents across the island only spawn medical supplies and TERJE items, so they are your best bet for meds."
+                },
+                {
+                    "DescriptionText": "CLIMATE: Ibiza is warm and dry with Mediterranean sunshine. Rain is rare, fog is light. You will not freeze, but stay hydrated and keep an eye on your food."
+                },
+                {
+                    "DescriptionText": "STORY PAPERS: Readable lore papers spawn at story locations around the island. Pick them up and read them to learn the history of the outbreak."
+                },
+                {
+                    "DescriptionText": "BUGS, SCREENSHOTS AND HELP: Marmite Ibiza is still in active testing. Found something floating, sunk or broken? Grab a screenshot and post it in our Discord: https://www.metamarmite.com/discord/"
+                }
+            ]
+        },
+        {
+            "CategoryName": "TERJE | How to Use Medicines",
+            "Descriptions": [
+                {
+                    "DescriptionText": "Tablets: Hold tablets and use Take Pill. Allow effects to work before taking more."
+                },
+                {
+                    "DescriptionText": "Ampoules: Draw medication into a clean syringe, then inject. Disinfect or boil reusable syringes after use."
+                },
+                {
+                    "DescriptionText": "Injectors: Hold the ready-to-use injector and use its injection action. Ointments: Apply directly to bruises."
+                },
+                {
+                    "DescriptionText": "Strength levels 1, 2 and 3 describe treatment strength in the supplied guide, not universal dosing instructions. Effects depend on server configuration."
+                }
+            ]
+        },
+        {
+            "CategoryName": "TERJE | Pain",
+            "Descriptions": [
+                {
+                    "DescriptionText": "Mild pain: Codeine, Analgin, Nimesulide, Paracetamol, Ibuprofen, Nurofen (tablets)."
+                },
+                {
+                    "DescriptionText": "Severe pain: Ketarol (ampoule, also described as antibiotic); Novacaine (ampoule, level 2); Morphinocin and Hexobarbital (ampoules, level 3); Morphine and Promidol (injectors, level 3)."
+                },
+                {
+                    "DescriptionText": "Reanimatal (injector): short-duration pain relief with significant overdose risk. Noopept (tablet): mild pain and concussion effects."
+                }
+            ]
+        },
+        {
+            "CategoryName": "TERJE | Concussion",
+            "Descriptions": [
+                {
+                    "DescriptionText": "Noopept (tablet): reduces concussion effects and mild pain."
+                },
+                {
+                    "DescriptionText": "Neirox (ampoule or injector): reduces concussion symptoms. Check for bleeding and other injuries after head trauma."
+                }
+            ]
+        },
+        {
+            "CategoryName": "TERJE | Cold and Influenza",
+            "Descriptions": [
+                {
+                    "DescriptionText": "Level 1: Tetracycline, Paracetamol, Amibaktam (tablets)."
+                },
+                {
+                    "DescriptionText": "Level 2: Ibuprofen, Nurofen, Amoxiclav, Piperacillin (tablets); Amoxivan, Ketarol (ampoules)."
+                },
+                {
+                    "DescriptionText": "Level 3: Imipenem, Flemoclav (ampoules); Topoisomerase, Amoxiclav (injectors)."
+                },
+                {
+                    "DescriptionText": "Vaxicam (ampoule): preventive cold/influenza vaccine, nominally approximately 4 hours in the supplied guide, not a cure."
+                }
+            ]
+        },
+        {
+            "CategoryName": "TERJE | Pneumonia",
+            "Descriptions": [
+                {
+                    "DescriptionText": "Level 1: Tetracycline, Paracetamol, Amibaktam (tablets)."
+                },
+                {
+                    "DescriptionText": "Level 2: Ibuprofen, Nurofen, Amoxiclav, Piperacillin (tablets); Amoxivan, Ketarol (ampoules)."
+                },
+                {
+                    "DescriptionText": "Level 3: Imipenem, Flemoclav (ampoules); Topoisomerase, Amoxiclav (injectors)."
+                }
+            ]
+        },
+        {
+            "CategoryName": "TERJE | Sepsis and Wound Infection",
+            "Descriptions": [
+                {
+                    "DescriptionText": "Imipenem, Flemoclav (ampoules): level 3 antibiotics for sepsis."
+                },
+                {
+                    "DescriptionText": "Topoisomerase, Amoxiclav (injectors): level 3 antibiotics for sepsis."
+                },
+                {
+                    "DescriptionText": "Clean and dress infected wounds; address embedded bullets and other injuries with suitable sterile equipment."
+                }
+            ]
+        },
+        {
+            "CategoryName": "TERJE | Food Poisoning",
+            "Descriptions": [
+                {
+                    "DescriptionText": "Level 1: Charcoal, Polysorb, Phthalazole (tablets)."
+                },
+                {
+                    "DescriptionText": "Level 2: Mesalazine, Chelating Tablets (tablets); Metoclopramid (ampoule)."
+                },
+                {
+                    "DescriptionText": "Level 3: Heptral (ampoule); Stomaproxidal (injector)."
+                }
+            ]
+        },
+        {
+            "CategoryName": "TERJE | Chemical Gas Poisoning",
+            "Descriptions": [
+                {
+                    "DescriptionText": "Rombiopental (tablet): level 1 chemical gas poisoning treatment."
+                },
+                {
+                    "DescriptionText": "Neirocetal (ampoule): level 2 chemical poisoning treatment."
+                },
+                {
+                    "DescriptionText": "AntiChem Injector: level 3 chemical poisoning treatment. Leave contaminated areas immediately."
+                }
+            ]
+        },
+        {
+            "CategoryName": "TERJE | Blood Loss and Bleeding",
+            "Descriptions": [
+                {
+                    "DescriptionText": "Vikasol (tablet): temporarily reduces bleeding rate; does not replace bandaging."
+                },
+                {
+                    "DescriptionText": "Erytromixelin (injector): reduces bleeding and supports blood regeneration."
+                },
+                {
+                    "DescriptionText": "Irovit, Magnesium Sulfate (tablets): accelerate blood regeneration after bleeding is controlled."
+                },
+                {
+                    "DescriptionText": "Erythropoetin (ampoule or injector): accelerates blood regeneration. Bandage active bleeding first."
+                }
+            ]
+        },
+        {
+            "CategoryName": "TERJE | Bruises and Hematomas",
+            "Descriptions": [
+                {
+                    "DescriptionText": "Viprosal, Capsicum, Finalgon (ointments): apply to bruises or hematomas to speed healing."
+                }
+            ]
+        },
+        {
+            "CategoryName": "TERJE | Bullet and Internal Wounds",
+            "Descriptions": [
+                {
+                    "DescriptionText": "Use sterile bandages, disinfected surgical tools, field surgical kits, IFAK or AFAK as appropriate to address bullet, stab or internal wounds."
+                },
+                {
+                    "DescriptionText": "Disinfect tools and sutures. Vikasol (tablet) and Erytromixelin (injector) may help bleeding but do not replace wound treatment."
+                }
+            ]
+        },
+        {
+            "CategoryName": "TERJE | Zombie Virus",
+            "Descriptions": [
+                {
+                    "DescriptionText": "Zivirol (ampoule or injector): zombie-virus treatment. Causes immediate health, blood and shock penalties; extreme overdose risk."
+                },
+                {
+                    "DescriptionText": "Zerivax (ampoule): preventive zombie-virus vaccine, nominally 2 hours in the supplied guide, not a treatment for established infection."
+                }
+            ]
+        },
+        {
+            "CategoryName": "TERJE | Rabies",
+            "Descriptions": [
+                {
+                    "DescriptionText": "Rabinoline (ampoule): level 2 rabies treatment."
+                },
+                {
+                    "DescriptionText": "Rifampicin (ampoule): level 3 rabies treatment."
+                },
+                {
+                    "DescriptionText": "Rabinucoline (injector): level 3 rabies treatment."
+                },
+                {
+                    "DescriptionText": "Rabivax (ampoule): preventive rabies vaccine, nominally 4 hours in the supplied guide, not a cure. Treat promptly after an infected animal bite."
+                }
+            ]
+        },
+        {
+            "CategoryName": "TERJE | Stress and Psi Effects",
+            "Descriptions": [
+                {
+                    "DescriptionText": "Level 1: Adepress, Agteminol, Venlafaxine (tablets)."
+                },
+                {
+                    "DescriptionText": "Level 2: Metralindole, Actaparoxetine (ampoules)."
+                },
+                {
+                    "DescriptionText": "Level 3: Amitriptyline (ampoule); Amfitalicyne (injector)."
+                }
+            ]
+        },
+        {
+            "CategoryName": "TERJE | Fatigue and Sleep",
+            "Descriptions": [
+                {
+                    "DescriptionText": "MadBull, Gang, Yaguar, PrayBoy, 6Energy (energy drinks): temporary recovery of the sleep/fatigue meter. Rest remains important."
+                }
+            ]
+        },
+        {
+            "CategoryName": "TERJE | Overdose and Toxic Substances",
+            "Descriptions": [
+                {
+                    "DescriptionText": "Medicine overdose: nausea and hallucinations may progress to unconsciousness and critical health loss. Stop dosing, get to safety and hydrate with clean water if able."
+                },
+                {
+                    "DescriptionText": "Potassium Cyanide, Arsenic, Beladonna, Strychnine, Konyin (toxic ampoules): poisons, NOT treatments. Do not inject."
+                },
+                {
+                    "DescriptionText": "Avoid blindly combining medicines or repeating doses."
+                }
+            ]
+        }
+    ]
+}

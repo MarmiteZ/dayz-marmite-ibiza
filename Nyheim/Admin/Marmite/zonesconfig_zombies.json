@@ -1,0 +1,784 @@
+{
+    "Version": 14,
+    "Enabled": 1,
+    "RandomHordes": 1,
+    "MaxHordes": 5,
+    "HordeSize": 20,
+    "NightMode": 0,
+    "NightStart": "20:30",
+    "NightEnd": "04:30",
+    "HealthRatio": {
+        "Day": 1.2000000476837159,
+        "Night": 1.2000000476837159
+    },
+    "StrengthRatio": {
+        "Day": 1.100000023841858,
+        "Night": 1.100000023841858
+    },
+    "SpeedRatio": {
+        "Day": 1.100000023841858,
+        "Night": 1.100000023841858
+    },
+    "SpeedClampMin": {
+        "Day": 0.0,
+        "Night": 0.0
+    },
+    "SpeedClampMax": {
+        "Day": 3.0,
+        "Night": 3.0
+    },
+    "HearingStanding": {
+        "Day": 1.0,
+        "Night": 1.0
+    },
+    "HearingCrouching": {
+        "Day": 1.0,
+        "Night": 1.0
+    },
+    "StunResistanceRatio": {
+        "Day": 1.0,
+        "Night": 1.0
+    },
+    "SpeedControl": 1,
+    "RunChancePercent": 80.0,
+    "SprintChancePercent": 35.0,
+    "CrawlControl": 1,
+    "VisionControl": 1,
+    "DamageControl": 1,
+    "StrengthControl": 1,
+    "DoorBreaking": 1,
+    "BreakLockedDoors": 0,
+    "BearTrapsMakeCrawl": 1,
+    "ShoeDamageFromCrawlers": 5.0,
+    "FistFighting": 1,
+    "FistBleedChance": 0.02500000037252903,
+    "FistDamage": 0.5,
+    "FistMinHealth": 80.0,
+    "MultiHitRadius": 1.5,
+    "MultiHitDamageRatio": 0.5,
+    "MultiHitMinDamage": 15.0,
+    "MultiHitStaminaBonus": 10.0,
+    "CrushDamagesRadiator": 1,
+    "VehicleResistance": "DefaultCars:100,ExpansionVodnik:200,ExpansionBus:200",
+    "RadiatorDamagePerImpact": 1.0,
+    "RadiatorImpactCooldown": 5.0,
+    "RadiatorSpeedMinimum": 5.0,
+    "RadiatorSpeedMultiplier": 0.009999999776482582,
+    "SpecialHeadshotWeapons": "Crossbow",
+    "HeadshotProtection": "BallisticHelmet,ConstructionHelmet,DarkMotoHelmet,DirtBikeHelmet,FirefightersHelmet,GorkaHelmet,HockeyHelmet,GreatHelm,Mich2001Helmet,MotoHelmet,PumpkinHelmet,SkateHelmet,Ssh68Helmet,TankerHelmet,ZSh3PilotHelmet,WeldingMask",
+    "AttackVehicles": 1,
+    "VehicleAttackMaxSpeed": 5.0,
+    "VehicleAttackReach": 4.5,
+    "VehicleAttackInterval": 2.5,
+    "VehicleStructureDamage": 2.0,
+    "VehicleAttachmentDamage": 5.0,
+    "VehicleHitsOccupants": 1,
+    "VehicleOccupantReach": 2.0,
+    "VehicleShake": 300.0,
+    "ThrowStones": 1,
+    "StonesOnlyAtPlayersOnObstacles": 1,
+    "StoneHealthDamage": {
+        "Day": 2.5,
+        "Night": 2.5
+    },
+    "StoneShockDamage": {
+        "Day": 15.0,
+        "Night": 15.0
+    },
+    "StoneKeepMinimumHealth": 30.0,
+    "StoneInterval": 5.0,
+    "StoneChance": 0.6000000238418579,
+    "StoneMinDistance": 2.5,
+    "StoneMaxDistance": 10.0,
+    "StoneForce": 90.0,
+    "StoneClass": "SmallStone",
+    "HitPlayersOnObstacles": 1,
+    "ObstacleReach": 2.5,
+    "ObstacleMinHeight": 0.800000011920929,
+    "SizeRatio": {
+        "Day": 1.0,
+        "Night": 1.0
+    },
+    "MaxSizeInBuildings": 1.100000023841858,
+    "SizeScalesHealth": 1,
+    "SizeScalesDamage": 1,
+    "MasksWearOut": 1,
+    "WearingMasks": "GasMask,AirborneMask,FaceMask,SurgicalMask",
+    "MaskLifetimeMinutes": 240.0,
+    "MaskDamagePerZombieHit": 2.0,
+    "SkeletonZombiesEnabled": 1,
+    "SkeletonChance": 3.0,
+    "SkeletonScale": 1.0,
+    "PegLegEnabled": 1,
+    "PegLegChance": 3.0,
+    "ParaZombieEnabled": 1,
+    "ParaZombieChancePercent": 5.0,
+    "ParaZombieHealthMultiplier": 5.0,
+    "ParaZombieDetectRange": 90.0,
+    "ParaZombieSearchPersistenceMult": 2.0,
+    "ParaZombieParachuteClass": "",
+    "StandardZombieHealthMultiplier": 1.2000000476837159,
+    "StandardZombieAwarenessMultiplier": 1.5,
+    "ParaZombieMilitaryClasses": "SoldierNormal,PatrolNormal,usSoldier,eastSoldier,ArmyOfficer,NBC_Grey",
+    "ParaBlueBeretChancePercent": 25.0,
+    "StuckCleanupEnabled": 1,
+    "StuckCleanupIntervalSeconds": 30,
+    "StuckCleanupMinutes": 10.0,
+    "ZombieAmountPercent": 100.0,
+    "Children": 1,
+    "ChildChance": 0.05000000074505806,
+    "ChildClasses": "ZmbM_Citizen,ZmbF_Citizen,Jogger,Skater,Hiker,Village,Farmer",
+    "ChildSizeMin": 0.550000011920929,
+    "ChildSizeMax": 0.6499999761581421,
+    "ChildHealth": 0.6000000238418579,
+    "ChildSpeed": 1.1500000953674317,
+    "ChildHordeShare": 0.25,
+    "ChildSchoolUniform": 1,
+    "ChildVoices": 1,
+    "ChildMuteAdultVoice": 1,
+    "ChildVoiceVolume": 1.0,
+    "ChildVoiceInterval": 12.0,
+    "ChildVoiceRadius": 40.0,
+    "Categories": [
+        {
+            "ClassName": "ZmbM_NBC_Yellow",
+            "Health": {
+                "Day": 100.0,
+                "Night": 100.0
+            },
+            "ResistBullets": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ResistMelee": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ResistHeavyMelee": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ResistHeadshots": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ResistMeleeHeadshots": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ResistExplosions": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ResistVehicles": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "StunResistance": {
+                "Day": 0.0,
+                "Night": 0.0
+            },
+            "SpeedMin": {
+                "Day": 0.0,
+                "Night": 0.0
+            },
+            "SpeedMax": {
+                "Day": 3.0,
+                "Night": 3.0
+            },
+            "AnimationType": -1,
+            "CrawlChance": 0.0,
+            "DamageToPlayers": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ShockToPlayers": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "BloodToPlayers": {
+                "Day": 0.0,
+                "Night": 0.0
+            },
+            "StaminaToPlayers": {
+                "Day": 0.0,
+                "Night": 0.0
+            },
+            "Vision": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "VisionBloodyHands": 1.0,
+            "VisionMinimum": 0.10000000149011612,
+            "CanBeBackstabbed": 1,
+            "SpecialHeadshotKill": 0,
+            "ResistContamination": 1,
+            "DoorHits": 0,
+            "ImmuneToMultiHit": 0,
+            "SizeMin": 0.9200000166893005,
+            "SizeMax": 1.0800000429153443,
+            "ThrowsStones": 1,
+            "AttacksVehicles": 1
+        },
+        {
+            "ClassName": "ZmbM_NBC_Grey",
+            "Health": {
+                "Day": 100.0,
+                "Night": 100.0
+            },
+            "ResistBullets": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ResistMelee": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ResistHeavyMelee": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ResistHeadshots": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ResistMeleeHeadshots": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ResistExplosions": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ResistVehicles": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "StunResistance": {
+                "Day": 0.0,
+                "Night": 0.0
+            },
+            "SpeedMin": {
+                "Day": 0.0,
+                "Night": 0.0
+            },
+            "SpeedMax": {
+                "Day": 3.0,
+                "Night": 3.0
+            },
+            "AnimationType": -1,
+            "CrawlChance": 0.0,
+            "DamageToPlayers": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ShockToPlayers": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "BloodToPlayers": {
+                "Day": 0.0,
+                "Night": 0.0
+            },
+            "StaminaToPlayers": {
+                "Day": 0.0,
+                "Night": 0.0
+            },
+            "Vision": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "VisionBloodyHands": 1.0,
+            "VisionMinimum": 0.10000000149011612,
+            "CanBeBackstabbed": 1,
+            "SpecialHeadshotKill": 0,
+            "ResistContamination": 1,
+            "DoorHits": 0,
+            "ImmuneToMultiHit": 0,
+            "SizeMin": 0.9200000166893005,
+            "SizeMax": 1.0800000429153443,
+            "ThrowsStones": 1,
+            "AttacksVehicles": 1
+        },
+        {
+            "ClassName": "ZmbM_NBC_White",
+            "Health": {
+                "Day": 100.0,
+                "Night": 100.0
+            },
+            "ResistBullets": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ResistMelee": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ResistHeavyMelee": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ResistHeadshots": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ResistMeleeHeadshots": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ResistExplosions": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ResistVehicles": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "StunResistance": {
+                "Day": 0.0,
+                "Night": 0.0
+            },
+            "SpeedMin": {
+                "Day": 0.0,
+                "Night": 0.0
+            },
+            "SpeedMax": {
+                "Day": 3.0,
+                "Night": 3.0
+            },
+            "AnimationType": -1,
+            "CrawlChance": 0.0,
+            "DamageToPlayers": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ShockToPlayers": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "BloodToPlayers": {
+                "Day": 0.0,
+                "Night": 0.0
+            },
+            "StaminaToPlayers": {
+                "Day": 0.0,
+                "Night": 0.0
+            },
+            "Vision": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "VisionBloodyHands": 1.0,
+            "VisionMinimum": 0.10000000149011612,
+            "CanBeBackstabbed": 1,
+            "SpecialHeadshotKill": 0,
+            "ResistContamination": 1,
+            "DoorHits": 0,
+            "ImmuneToMultiHit": 0,
+            "SizeMin": 0.9200000166893005,
+            "SizeMax": 1.0800000429153443,
+            "ThrowsStones": 1,
+            "AttacksVehicles": 1
+        },
+        {
+            "ClassName": "ZmbM_SoldierNormal_Base",
+            "Health": {
+                "Day": 150.0,
+                "Night": 150.0
+            },
+            "ResistBullets": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ResistMelee": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ResistHeavyMelee": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ResistHeadshots": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ResistMeleeHeadshots": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ResistExplosions": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ResistVehicles": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "StunResistance": {
+                "Day": 0.0,
+                "Night": 0.0
+            },
+            "SpeedMin": {
+                "Day": 0.0,
+                "Night": 0.0
+            },
+            "SpeedMax": {
+                "Day": 3.0,
+                "Night": 3.0
+            },
+            "AnimationType": -1,
+            "CrawlChance": 0.0,
+            "DamageToPlayers": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ShockToPlayers": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "BloodToPlayers": {
+                "Day": 0.0,
+                "Night": 0.0
+            },
+            "StaminaToPlayers": {
+                "Day": 0.0,
+                "Night": 0.0
+            },
+            "Vision": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "VisionBloodyHands": 1.0,
+            "VisionMinimum": 0.10000000149011612,
+            "CanBeBackstabbed": 1,
+            "SpecialHeadshotKill": 0,
+            "ResistContamination": 0,
+            "DoorHits": 3,
+            "ImmuneToMultiHit": 0,
+            "SizeMin": 0.9200000166893005,
+            "SizeMax": 1.0800000429153443,
+            "ThrowsStones": 1,
+            "AttacksVehicles": 1
+        },
+        {
+            "ClassName": "ZmbM_PolicemanSpecForce_Base",
+            "Health": {
+                "Day": 150.0,
+                "Night": 150.0
+            },
+            "ResistBullets": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ResistMelee": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ResistHeavyMelee": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ResistHeadshots": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ResistMeleeHeadshots": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ResistExplosions": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ResistVehicles": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "StunResistance": {
+                "Day": 0.0,
+                "Night": 0.0
+            },
+            "SpeedMin": {
+                "Day": 0.0,
+                "Night": 0.0
+            },
+            "SpeedMax": {
+                "Day": 3.0,
+                "Night": 3.0
+            },
+            "AnimationType": -1,
+            "CrawlChance": 0.0,
+            "DamageToPlayers": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ShockToPlayers": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "BloodToPlayers": {
+                "Day": 0.0,
+                "Night": 0.0
+            },
+            "StaminaToPlayers": {
+                "Day": 0.0,
+                "Night": 0.0
+            },
+            "Vision": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "VisionBloodyHands": 1.0,
+            "VisionMinimum": 0.10000000149011612,
+            "CanBeBackstabbed": 1,
+            "SpecialHeadshotKill": 0,
+            "ResistContamination": 0,
+            "DoorHits": 3,
+            "ImmuneToMultiHit": 0,
+            "SizeMin": 0.9200000166893005,
+            "SizeMax": 1.0800000429153443,
+            "ThrowsStones": 1,
+            "AttacksVehicles": 1
+        },
+        {
+            "ClassName": "ZmbF_Runner_Base",
+            "Health": {
+                "Day": 100.0,
+                "Night": 100.0
+            },
+            "ResistBullets": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ResistMelee": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ResistHeavyMelee": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ResistHeadshots": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ResistMeleeHeadshots": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ResistExplosions": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ResistVehicles": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "StunResistance": {
+                "Day": 0.0,
+                "Night": 0.0
+            },
+            "SpeedMin": {
+                "Day": 0.0,
+                "Night": 0.0
+            },
+            "SpeedMax": {
+                "Day": 3.0,
+                "Night": 3.0
+            },
+            "AnimationType": -1,
+            "CrawlChance": 0.0,
+            "DamageToPlayers": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ShockToPlayers": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "BloodToPlayers": {
+                "Day": 0.0,
+                "Night": 0.0
+            },
+            "StaminaToPlayers": {
+                "Day": 0.0,
+                "Night": 0.0
+            },
+            "Vision": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "VisionBloodyHands": 1.0,
+            "VisionMinimum": 0.10000000149011612,
+            "CanBeBackstabbed": 1,
+            "SpecialHeadshotKill": 0,
+            "ResistContamination": 0,
+            "DoorHits": 0,
+            "ImmuneToMultiHit": 0,
+            "SizeMin": 0.9200000166893005,
+            "SizeMax": 1.0800000429153443,
+            "ThrowsStones": 1,
+            "AttacksVehicles": 1
+        },
+        {
+            "ClassName": "ZmbM__Runner_Base",
+            "Health": {
+                "Day": 100.0,
+                "Night": 100.0
+            },
+            "ResistBullets": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ResistMelee": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ResistHeavyMelee": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ResistHeadshots": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ResistMeleeHeadshots": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ResistExplosions": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ResistVehicles": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "StunResistance": {
+                "Day": 0.0,
+                "Night": 0.0
+            },
+            "SpeedMin": {
+                "Day": 0.0,
+                "Night": 0.0
+            },
+            "SpeedMax": {
+                "Day": 3.0,
+                "Night": 3.0
+            },
+            "AnimationType": -1,
+            "CrawlChance": 0.0,
+            "DamageToPlayers": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ShockToPlayers": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "BloodToPlayers": {
+                "Day": 0.0,
+                "Night": 0.0
+            },
+            "StaminaToPlayers": {
+                "Day": 0.0,
+                "Night": 0.0
+            },
+            "Vision": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "VisionBloodyHands": 1.0,
+            "VisionMinimum": 0.10000000149011612,
+            "CanBeBackstabbed": 1,
+            "SpecialHeadshotKill": 0,
+            "ResistContamination": 0,
+            "DoorHits": 0,
+            "ImmuneToMultiHit": 0,
+            "SizeMin": 0.9200000166893005,
+            "SizeMax": 1.0800000429153443,
+            "ThrowsStones": 1,
+            "AttacksVehicles": 1
+        },
+        {
+            "ClassName": "ZombieBase",
+            "Health": {
+                "Day": 100.0,
+                "Night": 100.0
+            },
+            "ResistBullets": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ResistMelee": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ResistHeavyMelee": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ResistHeadshots": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ResistMeleeHeadshots": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ResistExplosions": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ResistVehicles": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "StunResistance": {
+                "Day": 0.0,
+                "Night": 0.0
+            },
+            "SpeedMin": {
+                "Day": 0.0,
+                "Night": 0.0
+            },
+            "SpeedMax": {
+                "Day": 3.0,
+                "Night": 3.0
+            },
+            "AnimationType": -1,
+            "CrawlChance": 0.0,
+            "DamageToPlayers": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "ShockToPlayers": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "BloodToPlayers": {
+                "Day": 0.0,
+                "Night": 0.0
+            },
+            "StaminaToPlayers": {
+                "Day": 0.0,
+                "Night": 0.0
+            },
+            "Vision": {
+                "Day": 1.0,
+                "Night": 1.0
+            },
+            "VisionBloodyHands": 1.0,
+            "VisionMinimum": 0.10000000149011612,
+            "CanBeBackstabbed": 1,
+            "SpecialHeadshotKill": 0,
+            "ResistContamination": 0,
+            "DoorHits": 5,
+            "ImmuneToMultiHit": 0,
+            "SizeMin": 0.9200000166893005,
+            "SizeMax": 1.0800000429153443,
+            "ThrowsStones": 1,
+            "AttacksVehicles": 1
+        }
+    ]
+}

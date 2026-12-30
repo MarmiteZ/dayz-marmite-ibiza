@@ -1,0 +1,20 @@
+{
+    "m_Version": 13,
+    "DisplayName": "CHERNARUS - MEDICAL",
+    "MinRequiredReputation": 0,
+    "MaxRequiredReputation": 2147483647,
+    "RequiredFaction": "",
+    "RequiredCompletedQuestID": -1,
+    "TraderIcon": "Medical",
+    "Currencies": [
+        "expansionbanknotehryvnia"
+    ],
+    "DisplayCurrencyValue": 1,
+    "DisplayCurrencyName": "",
+    "UseCategoryOrder": 0,
+    "Categories": [
+        "Medical:1",
+        "Terje_Medicine:1"
+    ],
+    "Items": {}
+}

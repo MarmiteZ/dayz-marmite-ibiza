@@ -1,0 +1,32 @@
+{
+    "m_Version":  3,
+    "Enabled":  1,
+    "Weight":  100,
+    "MissionMaxTime":  1200,
+    "MissionName":  "Ma\u0027bar Ardistan",
+    "Difficulty":  0,
+    "Objective":  0,
+    "Reward":  "",
+    "ShowNotification":  1,
+    "Height":  450,
+    "DropZoneHeight":  450,
+    "Speed":  25,
+    "DropZoneSpeed":  25,
+    "Container":  "Random",
+    "FallSpeed":  4.5,
+    "DropLocation":  {
+                         "x":  3114.91,
+                         "z":  4602.1,
+                         "Name":  "Ma\u0027bar Ardistan",
+                         "Radius":  150
+                     },
+    "Infected":  [
+
+                 ],
+    "ItemCount":  -1,
+    "InfectedCount":  -1,
+    "AirdropPlaneClassName":  "",
+    "Loot":  [
+
+             ]
+}

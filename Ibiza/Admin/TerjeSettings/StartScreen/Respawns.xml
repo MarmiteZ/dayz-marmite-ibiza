@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Respawns>
+    <Respawn id="ibiza_random_north_coast" displayName="Random North Coast">
+        <Options />
+        <Points>
+            <Point pos="10810, 13830" angle="165" />
+            <Point pos="11140, 14440" angle="164" />
+            <Point pos="11490, 14460" angle="178" />
+            <Point pos="12080, 14470" angle="257" />
+            <Point pos="12480, 13720" angle="127" />
+            <Point pos="12930, 13830" angle="177" />
+            <Point pos="13580, 12980" angle="5" />
+            <Point pos="13600, 12180" angle="329" />
+        <Point pos="13748, 13634" angle="220" />
+        </Points>
+    </Respawn>
+    <Respawn id="ibiza_es_pa_torrat_west" displayName="Es Pa Torrat West">
+        <Options />
+        <Points>
+            <Point pos="10810, 13830" angle="165" />
+        </Points>
+    </Respawn>
+    <Respawn id="ibiza_es_pa_torrat_cove" displayName="Es Pa Torrat Cove">
+        <Options />
+        <Points>
+            <Point pos="11140, 14440" angle="164" />
+        </Points>
+    </Respawn>
+    <Respawn id="ibiza_ses_tostades" displayName="Ses Tostades Beach">
+        <Options />
+        <Points>
+            <Point pos="11490, 14460" angle="178" />
+        </Points>
+    </Respawn>
+    <Respawn id="ibiza_north_cape" displayName="North Cape Coast">
+        <Options />
+        <Points>
+            <Point pos="12080, 14470" angle="257" />
+        </Points>
+    </Respawn>
+    <Respawn id="ibiza_smuggler_cove" displayName="Smuggler Cove">
+        <Options />
+        <Points>
+            <Point pos="12478, 13712" angle="127" />
+        </Points>
+    </Respawn>
+    <Respawn id="ibiza_northeast_cove" displayName="Northeast Cove">
+        <Options />
+        <Points>
+            <Point pos="12930, 13830" angle="177" />
+        </Points>
+    </Respawn>
+    <Respawn id="ibiza_far_de_sa_torrada_n" displayName="Far de Sa Torrada">
+        <Options />
+        <Points>
+            <Point pos="13580, 12980" angle="5" />
+        </Points>
+    </Respawn>
+    <Respawn id="ibiza_cala_torrada_south" displayName="Cala Torrada South">
+        <Options />
+        <Points>
+            <Point pos="13600, 12180" angle="329" />
+        </Points>
+    </Respawn>
+<Respawn id="ibiza_sant_freshie_del_mar" displayName="Sant Freshie del Mar">
+        <Options />
+        <Points>
+            <Point pos="13748, 13634" angle="220" />
+        </Points>
+    </Respawn>
+</Respawns>

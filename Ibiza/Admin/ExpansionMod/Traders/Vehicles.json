@@ -1,0 +1,21 @@
+{
+    "m_Version": 13,
+    "DisplayName": "Mirek - Vehicles",
+    "MinRequiredReputation": 0,
+    "MaxRequiredReputation": 2147483647,
+    "RequiredFaction": "",
+    "RequiredCompletedQuestID": -1,
+    "TraderIcon": "Car",
+    "Currencies": [
+        "expansionbanknotehryvnia"
+    ],
+    "DisplayCurrencyValue": 1,
+    "DisplayCurrencyName": "",
+    "UseCategoryOrder": 1,
+    "Categories": [
+        "Cars:1",
+        "Vehicle_Parts:3",
+        "Batteries:3"
+    ],
+    "Items": {}
+}

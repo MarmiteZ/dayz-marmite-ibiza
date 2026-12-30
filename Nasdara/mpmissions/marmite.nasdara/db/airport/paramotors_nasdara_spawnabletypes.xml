@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<spawnabletypes>
+    <type name="ADM_ParaMotor_Fabric">
+        <damage min="0.0" max="0.0" />
+        <attachments chance="1.00">
+            <item name="SparkPlug" chance="1.00" />
+        </attachments>
+    </type>
+    <type name="ADM_ParaMotor_RWB">
+        <damage min="0.0" max="0.0" />
+        <attachments chance="1.00">
+            <item name="SparkPlug" chance="1.00" />
+        </attachments>
+    </type>
+    <type name="ADM_ParaMotor_Target">
+        <damage min="0.0" max="0.0" />
+        <attachments chance="1.00">
+            <item name="SparkPlug" chance="1.00" />
+        </attachments>
+    </type>
+    <type name="ADM_ParaMotor_Skull">
+        <damage min="0.0" max="0.0" />
+        <attachments chance="1.00">
+            <item name="SparkPlug" chance="1.00" />
+        </attachments>
+    </type>
+    <type name="ADM_ParaMotor_ADM">
+        <damage min="0.0" max="0.0" />
+        <attachments chance="1.00">
+            <item name="SparkPlug" chance="1.00" />
+        </attachments>
+    </type>
+</spawnabletypes>

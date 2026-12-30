@@ -1,0 +1,64 @@
+{
+    "Triggers":
+	[
+		{
+			"Name": "bunker",			
+			"Position": [ 4557, 4, 11234],
+			"Orientation": [ 0, 0, 0 ],
+			"Size": [ 20, 10, 20 ],
+			"EyeAccommodation": 0.6,
+			"Breadcrumbs": []
+		},
+		{ 	
+			"Position": [ 4557, 4, 11266],
+			"Orientation": [ 0, 0, 0 ],
+			"Size": [ 50, 20, 50 ],
+			"EyeAccommodation": 0,
+			"Breadcrumbs": []
+		},
+		{ 	
+			"Position": [ 4575, 4, 11326],
+			"Orientation": [ 0, 0, 0 ],
+			"Size": [ 120, 83, 120 ],
+			"EyeAccommodation": 0,
+			"Breadcrumbs": []
+		},
+		{ 	
+			"Position": [ 4685, 4, 11329],
+			"Orientation": [ 0, 0, 0 ],
+			"Size": [ 140, 83, 140 ],
+			"EyeAccommodation": 0,
+			"Breadcrumbs": []
+		},
+		{ 	
+			"Position": [ 4560, 4, 11444],
+			"Orientation": [ 0, 0, 0 ],
+			"Size": [ 140, 83, 140 ],
+			"EyeAccommodation": 0,
+			"Breadcrumbs": []
+		},
+		{
+			"Position": [ 4674, 4, 11436],
+			"Orientation": [ 0, 0, 0 ],
+			"Size": [ 140, 83, 140 ],
+			"EyeAccommodation": 0,
+			"Breadcrumbs": []
+		},
+		{
+			"Position": [ 4625, 4, 11382],
+			"Orientation": [ 0, 0, 0 ],
+			"Size": [ 200, 83, 200 ],
+			"EyeAccommodation": 0,
+			"Breadcrumbs": []
+		},
+		{
+			"Name": "undergraundCity",
+			"Position": [ 1888, 29, 3000],
+			"Orientation": [ 0, 0, 0 ],
+			"Size": [ 120, 15, 120 ],
+			"EyeAccommodation": 0,
+			"Breadcrumbs": []
+		}
+	]
+}
+

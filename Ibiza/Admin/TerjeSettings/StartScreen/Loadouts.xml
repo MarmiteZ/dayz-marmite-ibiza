@@ -1,0 +1,531 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Loadouts>
+  <Loadout id="survivor" displayName="Ibiza Beach Survivor">
+    <Items>
+      <Selector type="SINGLE" displayName="BODY">
+        <Item classname="TShirt_Beige" health="0.6:0.8" />
+        <Item classname="TShirt_Black" health="0.6:0.8" />
+        <Item classname="TShirt_Blue" health="0.6:0.8" />
+        <Item classname="TShirt_Green" health="0.6:0.8" />
+        <Item classname="TShirt_OrangeWhiteStripes" health="0.6:0.8" />
+        <Item classname="TShirt_Red" health="0.6:0.8" />
+        <Item classname="TShirt_White" health="0.6:0.8" />
+        <Item classname="TShirt_Grey" health="0.6:0.8" />
+        <Item classname="ShortSleeveShirt_Hawaiian_Black" health="0.6:0.8" />
+        <Item classname="ShortSleeveShirt_Hawaiian_Blue" health="0.6:0.8" />
+        <Item classname="ShortSleeveShirt_Hawaiian_White" health="0.6:0.8" />
+        <Item classname="ShortSleeveShirt_Waves" health="0.6:0.8" />
+        <Item classname="ShortSleeveShirt_BlueRectangles" health="0.6:0.8" />
+        <Item classname="ShortSleeveShirt_CreamSquares" health="0.6:0.8" />
+        <Item classname="ShortSleeveShirt_White" health="0.6:0.8" />
+        <Item classname="Shirt_BlueCheckBright" health="0.6:0.8" />
+        <Item classname="Shirt_WhiteCheck" health="0.6:0.8" />
+        <Item classname="MiniDress_Pink" health="0.6:0.8" />
+        <Item classname="MiniDress_BlueWithDots" health="0.6:0.8" />
+        <Item classname="MiniDress_WhiteChecker" health="0.6:0.8" />
+        <Item classname="MiniDress_RedChecker" health="0.6:0.8" />
+      </Selector>
+      <Selector type="SINGLE" displayName="LEGS">
+        <Item classname="ShortJeans_Black" health="0.6:0.8" />
+        <Item classname="ShortJeans_Blue" health="0.6:0.8" />
+        <Item classname="ShortJeans_Brown" health="0.6:0.8" />
+        <Item classname="ShortJeans_Darkblue" health="0.6:0.8" />
+        <Item classname="ShortJeans_Green" health="0.6:0.8" />
+        <Item classname="ShortJeans_Red" health="0.6:0.8" />
+        <Item classname="Skirt_Blue" health="0.6:0.8" />
+        <Item classname="Skirt_Red" health="0.6:0.8" />
+        <Item classname="Skirt_White" health="0.6:0.8" />
+        <Item classname="Skirt_Yellow" health="0.6:0.8" />
+        <Item classname="CanvasPantsMidi_Beige" health="0.6:0.8" />
+        <Item classname="Breeches_Beige" health="0.6:0.8" />
+        <Item classname="Breeches_White" health="0.6:0.8" />
+      </Selector>
+      <Selector type="SINGLE" displayName="SHOES">
+        <Item classname="SandalsShoes_Grey" />
+        <Item classname="SandalsShoes_Black" />
+        <Item classname="SandalsShoes_BlueNavy" />
+        <Item classname="SandalsShoes_Brown" />
+        <Item classname="Sneakers_White" />
+        <Item classname="Sneakers_Red" />
+        <Item classname="AthleticShoes_Blue" />
+        <Item classname="AthleticShoes_Grey" />
+        <Item classname="JoggingShoes_White" />
+        <Item classname="JoggingShoes_Blue" />
+      </Selector>
+      <Selector type="RANDOM">
+        <Item classname="Chemlight_Red" />
+        <Item classname="Chemlight_Green" />
+        <Item classname="Chemlight_Yellow" />
+        <Item classname="Chemlight_White" />
+      </Selector>
+      <Selector type="RANDOM">
+        <Item classname="Plum" />
+        <Item classname="Apple" />
+        <Item classname="Pear" />
+        <Item classname="Tomato" />
+      </Selector>
+      <Selector type="RANDOM">
+        <Item classname="BaseballCap_Beige" />
+        <Item classname="BaseballCap_Blue" />
+        <Item classname="BaseballCap_Red" />
+        <Item classname="BaseballCap_Black" />
+        <Item classname="BaseballCap_Pink" />
+        <Item classname="RadarCap_Blue" />
+        <Item classname="RadarCap_Red" />
+        <Item classname="BoonieHat_Tan" />
+        <Item classname="BoonieHat_Orange" />
+        <Item classname="BoonieHat_Blue" />
+      </Selector>
+      <Item classname="BandageDressing" disinfected="1" />
+      <Item classname="WaterBottle" quantity="1" />
+      <Item classname="SteakKnife" />
+      <Item classname="Fig" />
+      <Item classname="TerjeSalveFinalgon" />
+      <Item classname="TerjeInjectorAmoxiclav" />
+    </Items>
+  </Loadout>
+  <Loadout id="ibiza_holidaymaker_m" displayName="Beach Holidaymaker">
+    <Items>
+      <Item classname="BoonieHat_Tan" />
+      <Item classname="ShortSleeveShirt_Hawaiian_Blue" />
+      <Item classname="ShortJeans_Blue" />
+      <Item classname="TraditionalSandalShoes_Brown" />
+      <Item classname="Slingbag_Brown" />
+      <Item classname="WaterBottle" quantity="1" />
+      <Item classname="TacticalBaconCan" />
+      <Item classname="SteakKnife" />
+      <Item classname="BandageDressing" disinfected="1" />
+      <Item classname="TerjeSalveFinalgon" />
+      <Selector type="RANDOM">
+        <Item classname="Chemlight_Red" />
+        <Item classname="Chemlight_Green" />
+        <Item classname="Chemlight_Yellow" />
+        <Item classname="Chemlight_White" />
+      </Selector>
+      <Item classname="CivilianBelt">
+        <Item classname="PlateCarrierHolster">
+          <Item classname="MKII" ammoType="Ammo_22">
+            <Item classname="Mag_MKII_10Rnd" ammoType="Ammo_22" ammoCount="10" />
+          </Item>
+        </Item>
+      </Item>
+      <Item classname="AmmoBox_22_50Rnd" />
+    </Items>
+  </Loadout>
+  <Loadout id="ibiza_scavenger_m" displayName="Resort Scavenger">
+    <Items>
+      <Item classname="BaseballCap_Beige" />
+      <Item classname="ShortSleeveShirt_Waves" />
+      <Item classname="ShortJeans_Brown" />
+      <Item classname="Sneakers_White" />
+      <Item classname="TaloonBag_Blue" />
+      <Item classname="WaterBottle" quantity="1" />
+      <Item classname="SardinesCan" />
+      <Item classname="CanOpener" />
+      <Item classname="SteakKnife" />
+      <Item classname="Rag" count="4" disinfected="1" />
+      <Item classname="TerjeSalveFinalgon" />
+      <Selector type="RANDOM">
+        <Item classname="Chemlight_Red" />
+        <Item classname="Chemlight_Green" />
+        <Item classname="Chemlight_Yellow" />
+        <Item classname="Chemlight_White" />
+      </Selector>
+      <Item classname="CivilianBelt">
+        <Item classname="PlateCarrierHolster">
+          <Item classname="MKII" ammoType="Ammo_22">
+            <Item classname="Mag_MKII_10Rnd" ammoType="Ammo_22" ammoCount="10" />
+          </Item>
+        </Item>
+      </Item>
+      <Item classname="AmmoBox_22_50Rnd" />
+    </Items>
+  </Loadout>
+  <Loadout id="ibiza_pathfinder_f" displayName="Island Pathfinder">
+    <Items>
+      <Item classname="BoonieHat_Tan" />
+      <Item classname="TShirt_Beige" />
+      <Item classname="ShortJeans_Green" />
+      <Item classname="JoggingShoes_White" />
+      <Item classname="Slingbag_Gray" />
+      <Item classname="Canteen" quantity="1" />
+      <Item classname="Compass" />
+      <Item classname="PeachesCan" />
+      <Item classname="SteakKnife" />
+      <Item classname="BandageDressing" disinfected="1" />
+      <Item classname="TerjeSalveFinalgon" />
+      <Selector type="RANDOM">
+        <Item classname="Chemlight_Red" />
+        <Item classname="Chemlight_Green" />
+        <Item classname="Chemlight_Yellow" />
+        <Item classname="Chemlight_White" />
+      </Selector>
+      <Item classname="CivilianBelt">
+        <Item classname="PlateCarrierHolster">
+          <Item classname="MKII" ammoType="Ammo_22">
+            <Item classname="Mag_MKII_10Rnd" ammoType="Ammo_22" ammoCount="10" />
+          </Item>
+        </Item>
+      </Item>
+      <Item classname="AmmoBox_22_50Rnd" />
+    </Items>
+  </Loadout>
+  <Loadout id="ibiza_medic_f" displayName="Beach Medic">
+    <Items>
+      <Item classname="BaseballCap_Beige" />
+      <Item classname="MedicalScrubsShirt_Blue" />
+      <Item classname="MedicalScrubsPants_Blue" />
+      <Item classname="AthleticShoes_Blue" />
+      <Item classname="TaloonBag_Green" />
+      <Item classname="WaterBottle" quantity="1" />
+      <Item classname="TacticalBaconCan" />
+      <Item classname="SteakKnife" />
+      <Item classname="BandageDressing" disinfected="2" />
+      <Item classname="DisinfectantAlcohol" quantity="0.5" />
+      <Item classname="TerjeInjectorAmoxiclav" />
+      <Item classname="TerjeSalveFinalgon" />
+      <Item classname="TerjePillsPainkillerTablets" />
+      <Selector type="RANDOM">
+        <Item classname="Chemlight_Red" />
+        <Item classname="Chemlight_Green" />
+        <Item classname="Chemlight_Yellow" />
+        <Item classname="Chemlight_White" />
+      </Selector>
+      <Item classname="CivilianBelt">
+        <Item classname="PlateCarrierHolster">
+          <Item classname="MKII" ammoType="Ammo_22">
+            <Item classname="Mag_MKII_10Rnd" ammoType="Ammo_22" ammoCount="10" />
+          </Item>
+        </Item>
+      </Item>
+      <Item classname="AmmoBox_22_50Rnd" />
+    </Items>
+  </Loadout>
+  <Loadout id="ibiza_spoolie" displayName="Spoolie Tide Roller">
+    <Items>
+      <Item classname="BaseballCap_Red" />
+      <Item classname="DesignerGlasses" />
+      <Item classname="ShortSleeveShirt_Hawaiian_White" />
+      <Item classname="ShortJeans_Blue" />
+      <Item classname="Sneakers_White" />
+      <Item classname="TaloonBag_Blue" />
+      <Item classname="SodaCan_Kvass" />
+      <Item classname="TacticalBaconCan" />
+      <Item classname="SteakKnife" />
+      <Item classname="BarbedBaseballBat" />
+      <Item classname="BandageDressing" disinfected="1" />
+      <Item classname="TerjeSalveFinalgon" />
+      <Selector type="RANDOM">
+        <Item classname="Chemlight_Red" />
+        <Item classname="Chemlight_Green" />
+        <Item classname="Chemlight_Yellow" />
+        <Item classname="Chemlight_White" />
+      </Selector>
+      <Item classname="CivilianBelt">
+        <Item classname="PlateCarrierHolster">
+          <Item classname="MKII" ammoType="Ammo_22">
+            <Item classname="Mag_MKII_10Rnd" ammoType="Ammo_22" ammoCount="10" />
+          </Item>
+        </Item>
+      </Item>
+      <Item classname="AmmoBox_22_50Rnd" />
+    </Items>
+  </Loadout>
+  <Loadout id="ibiza_pegleg" displayName="Pegleg Beach Curser">
+    <Items>
+      <Item classname="MilitaryBeret_ChDKZ" />
+      <Item classname="AviatorGlasses" />
+      <Item classname="TacticalShirt_Olive" />
+      <Item classname="Skirt_Red" />
+      <Item classname="Sneakers_Red" />
+      <Item classname="SmershVest" />
+      <Item classname="CombatKnife" />
+      <Item classname="Canteen" quantity="1" />
+      <Item classname="TacticalBaconCan" />
+      <Item classname="BandageDressing" disinfected="1" />
+      <Item classname="TerjeSalveFinalgon" />
+      <Item classname="Compass" />
+      <Selector type="RANDOM">
+        <Item classname="Chemlight_Red" />
+        <Item classname="Chemlight_Green" />
+        <Item classname="Chemlight_Yellow" />
+        <Item classname="Chemlight_White" />
+      </Selector>
+      <Item classname="CivilianBelt">
+        <Item classname="PlateCarrierHolster">
+          <Item classname="MKII" ammoType="Ammo_22">
+            <Item classname="Mag_MKII_10Rnd" ammoType="Ammo_22" ammoCount="10" />
+          </Item>
+        </Item>
+      </Item>
+      <Item classname="AmmoBox_22_50Rnd" />
+    </Items>
+  </Loadout>
+  <Loadout id="multiselect" displayName="Escaped Prisoner">
+    <Items>
+      <Item classname="PrisonerCap" health="0.5" />
+      <Item classname="WorkingBoots_Grey" health="0.5" />
+      <Item classname="PrisonUniformJacket" health="0.5" />
+      <Item classname="PrisonUniformPants" health="0.5" />
+      <Item classname="Slingbag_Gray" health="0.5" />
+      <Item classname="SteakKnife" />
+      <Selector type="MULTIPLE" displayName="EQUIPMENT" pointsCount="20">
+        <Item classname="WaterBottle" liquid="Gasoline" quantity="0.1:0.5" cost="5" displayName="Brain fuel" />
+        <Item classname="HumanSteakMeat" foodStage="BOILED" agents="BRAIN" cost="5" displayName="Breakfast" />
+        <Item classname="MimeMask_Male" cost="5" />
+        <Item classname="MimeMask_Female" cost="5" />
+        <Item classname="SteakKnife" cost="10" />
+        <Item classname="Machete" cost="15" />
+        <Group cost="20">
+          <Item classname="Izh43Shotgun" position="@InHands" ammoType="Ammo_12gaPellets" health="0.25" />
+          <Item classname="Ammo_12gaPellets" ammoCount="4:8" />
+        </Group>
+      </Selector>
+      <Selector type="RANDOM">
+        <Item classname="Chemlight_Red" />
+        <Item classname="Chemlight_Green" />
+        <Item classname="Chemlight_Yellow" />
+        <Item classname="Chemlight_White" />
+      </Selector>
+    </Items>
+    <Conditions>
+      <Timeout id="myTimer1" minutes="15" />
+    </Conditions>
+  </Loadout>
+  <Loadout id="hunter" displayName="Hunter (skill required)">
+    <Items>
+      <Item classname="CowboyHat_Brown" />
+      <Item classname="MilitaryBoots_Black">
+        <Item classname="HuntingKnife" health="0.25" />
+      </Item>
+      <Item classname="MilitaryBelt">
+        <Item classname="Canteen" liquid="Vodka" quantity="0.5" />
+      </Item>
+      <Item classname="ShortSleeveShirt_Green">
+        <Item classname="GPSReceiver">
+          <Item classname="Battery9V" />
+        </Item>
+      </Item>
+      <Selector type="SINGLE" displayName="LEGS">
+        <Item classname="ShortJeans_Black" health="0.6:0.8">
+          <Item classname="TacticalBaconCan" />
+        </Item>
+        <Item classname="ShortJeans_Blue" health="0.6:0.8">
+          <Item classname="TacticalBaconCan" />
+        </Item>
+        <Item classname="ShortJeans_Darkblue" health="0.6:0.8">
+          <Item classname="TacticalBaconCan" />
+        </Item>
+        <Item classname="ShortJeans_Green" health="0.6:0.8">
+          <Item classname="TacticalBaconCan" />
+        </Item>
+        <Item classname="ShortJeans_Brown" health="0.6:0.8">
+          <Item classname="TacticalBaconCan" />
+        </Item>
+      </Selector>
+      <Selector type="SINGLE" displayName="WEAPON">
+        <Group>
+          <Item classname="Izh18" position="@InHands" ammoType="Ammo_762x39" health="0.25" />
+          <Item classname="Ammo_762x39" ammoCount="5:10" />
+        </Group>
+        <Group>
+          <Item classname="Izh18Shotgun" position="@InHands" ammoType="Ammo_12gaPellets" health="0.25" />
+          <Item classname="Ammo_12gaPellets" ammoCount="4:8" />
+        </Group>
+        <Group>
+          <Item classname="Izh43Shotgun" position="@InHands" ammoType="Ammo_12gaPellets" health="0.25" />
+          <Item classname="Ammo_12gaPellets" ammoCount="4:8" />
+        </Group>
+      </Selector>
+      <Selector type="RANDOM">
+        <Item classname="Chemlight_Red" />
+        <Item classname="Chemlight_Green" />
+        <Item classname="Chemlight_Yellow" />
+        <Item classname="Chemlight_White" />
+      </Selector>
+    </Items>
+    <Conditions>
+      <SkillLevel skillId="hunt" requiredLevel="25" />
+      <SkillPerk skillId="hunt" perkId="exphunter" requiredLevel="1" />
+      <Set name="myvar1" value="1" />
+    </Conditions>
+  </Loadout>
+  <Loadout id="admin" displayName="Admin loadout">
+    <Items>
+      <Item classname="ConstructionHelmet_Red" />
+      <Item classname="SantasBeard" />
+      <Item classname="TrackSuitJacket_Red" />
+      <Item classname="TrackSuitPants_Red" />
+      <Item classname="WoolGlovesFingerless_ChristmasRed" />
+      <Item classname="MilitaryBoots_Redpunk" />
+      <Item classname="MilitaryBelt">
+        <Item classname="PlateCarrierHolster">
+          <Item classname="Deagle_Gold" ammoType="Ammo_357">
+            <Item classname="PistolOptic" />
+            <Item classname="PistolSuppressor" />
+            <Item classname="Mag_Deagle_9rnd" ammoType="Ammo_357" ammoCount="9" />
+          </Item>
+        </Item>
+        <Item classname="NylonKnifeSheath">
+          <Item classname="CombatKnife" />
+        </Item>
+        <Item classname="Canteen" liquid="Water" quantity="1" />
+      </Item>
+      <Item classname="Marmite_AlienExoPack">
+        <Item classname="TerjeFirstAidKitLarge">
+          <Item classname="TerjePillsPainkillerTablets" />
+          <Item classname="TerjePillsCharcoalTablets" />
+          <Item classname="TerjePillsTetracyclineAntibiotics" />
+          <Item classname="TerjePillsAmoxiclav" />
+          <Item classname="TerjePillsParacetamol" />
+          <Item classname="TerjePillsIbuprofen" />
+          <Item classname="TerjePillsAnalgin" />
+          <Item classname="TerjePillsPolisorb" />
+          <Item classname="TerjePillsVikasol" />
+          <Item classname="TerjePillsIrovit" />
+          <Item classname="TerjePillsAgteminol" />
+          <Item classname="TerjePillsMagnesiumSulfate" />
+          <Item classname="TerjePillsAdepress" />
+          <Item classname="TerjePillsNoopept" />
+          <Item classname="TerjeAmpouleMorphine" />
+          <Item classname="TerjeAmpouleKetarol" />
+          <Item classname="TerjeAmpouleFlemoclav" />
+          <Item classname="TerjeAmpouleImipenem" />
+          <Item classname="TerjeAmpouleMetoclopramid" />
+          <Item classname="TerjeAmpouleRifampicyne" />
+          <Item classname="TerjeAmpouleZivirol" />
+          <Item classname="TerjeAmpouleAdrenalin" />
+          <Item classname="TerjeAmpouleNovacaine" />
+          <Item classname="TerjeAmpouleAmoxivan" />
+          <Item classname="TerjeAmpouleNeirox" />
+          <Item classname="TerjeAmpouleErythropoetin" />
+          <Item classname="TerjeAmpouleVaxicam" />
+          <Item classname="TerjeAmpouleZerivax" />
+          <Item classname="TerjeAmpouleRabivax" />
+          <Item classname="TerjeInjectorPromidol" />
+          <Item classname="TerjeInjectorTopoizomeraza" />
+          <Item classname="TerjeInjectorErytromixelin" />
+          <Item classname="TerjeInjectorStomaproxidal" />
+          <Item classname="TerjeInjectorAmfitalicyne" />
+          <Item classname="TerjeInjectorReanimatal" />
+          <Item classname="TerjeInjectorAmoxiclav" />
+          <Item classname="TerjeInjectorNovichek" />
+          <Item classname="TerjeInjectorPropital" />
+          <Item classname="BandageDressing" disinfected="1" count="4" />
+          <Item classname="TerjeBandageHemostatic" />
+          <Item classname="TerjePlaster" />
+          <Item classname="Morphine" />
+          <Item classname="Epinephrine" />
+          <Item classname="PainkillerTablets" />
+          <Item classname="TetracyclineAntibiotics" />
+          <Item classname="VitaminBottle" />
+          <Item classname="Splint" />
+          <Item classname="SalineBagIV" />
+          <Item classname="BloodTestKit" />
+          <Item classname="DisinfectantAlcohol" />
+          <Item classname="TerjeSyringeNew" />
+          <Item classname="TerjeSyringeNew" />
+          <Item classname="TerjeSyringeNew" />
+          <Item classname="TerjeSalveFinalgon" />
+          <Item classname="TerjeSalveViprosal" />
+          <Item classname="TerjeSalveCapsicum" />
+          <Item classname="TerjeExpressTestVirusZPack" />
+          <Item classname="TerjeExpressTestSepsisPack" />
+          <Item classname="TerjeExpressTestRabiesPack" />
+        </Item>
+        <Item classname="TerjeSurgicalKit" />
+        <Item classname="TerjeStethoscope" />
+        <Item classname="Mag_STANAG_60Rnd" ammoType="Ammo_556x45" ammoCount="60" />
+        <Item classname="Mag_STANAG_60Rnd" ammoType="Ammo_556x45" ammoCount="60" />
+        <Item classname="Mag_STANAG_60Rnd" ammoType="Ammo_556x45" ammoCount="60" />
+        <Item classname="Ammo_308WinTracer" ammoCount="20" />
+        <Item classname="Ammo_308WinTracer" ammoCount="20" />
+        <Item classname="Ammo_308WinTracer" ammoCount="20" />
+        <Item classname="Ammo_308WinTracer" ammoCount="20" />
+        <Item classname="Ammo_308WinTracer" ammoCount="20" />
+        <Item classname="Mag_Deagle_9rnd" ammoType="Ammo_357" ammoCount="9" />
+        <Item classname="Mag_Deagle_9rnd" ammoType="Ammo_357" ammoCount="9" />
+        <Item classname="Mag_Deagle_9rnd" ammoType="Ammo_357" ammoCount="9" />
+        <Item classname="Apple" />
+        <Item classname="Pear" />
+        <Item classname="Plum" />
+        <Item classname="Tomato" />
+        <Item classname="GreenBellPepper" />
+        <Item classname="WaterBottle" />
+        <Item classname="SodaCan_Cola" />
+        <Item classname="TacticalBaconCan" />
+        <Item classname="PeachesCan" />
+        <Item classname="GiftBox_Large_1">
+          <Item classname="BandageDressing" disinfected="1" count="4" />
+          <Item classname="TerjeFirstAidKitMedium" />
+          <Item classname="Morphine" />
+          <Item classname="Epinephrine" />
+          <Item classname="VitaminBottle" />
+          <Item classname="Heatpack" />
+        </Item>
+        <Item classname="GiftBox_Large_2">
+          <Item classname="ZagorkyChocolate" />
+          <Item classname="Candycane_Green" />
+          <Item classname="Candycane_Yellow" />
+          <Item classname="PeachesCan" />
+          <Item classname="TacticalBaconCan" />
+          <Item classname="SodaCan_Pipsi" />
+          <Item classname="ChristmasHeadband_Antlers" />
+        </Item>
+        <Item classname="GiftBox_Large_3">
+          <Item classname="Ammo_556x45" />
+          <Item classname="Ammo_762x54" />
+          <Item classname="Ammo_357" />
+          <Item classname="Compass" />
+          <Item classname="Binoculars" />
+          <Item classname="Battery9V" />
+          <Item classname="Matchbox" />
+        </Item>
+        <Item classname="HipPack_Medical">
+          <Item classname="BandageDressing" disinfected="1" count="4" />
+          <Item classname="TerjeBandageHemostatic" />
+          <Item classname="TerjePlaster" />
+          <Item classname="TerjeSyringeNew" />
+          <Item classname="TerjeAmpouleAdrenalin" />
+          <Item classname="TerjeAmpouleMorphine" />
+          <Item classname="TerjeInjectorPropital" />
+          <Item classname="TerjeInjectorReanimatal" />
+          <Item classname="TerjePillsPainkillerTablets" />
+          <Item classname="TerjePillsTetracyclineAntibiotics" />
+          <Item classname="TerjePillsCharcoalTablets" />
+          <Item classname="Morphine" />
+          <Item classname="Epinephrine" />
+          <Item classname="SalineBagIV" />
+        </Item>
+        <Item classname="PetrolLighter" />
+        <Item classname="FireworksLauncher" />
+        <Item classname="Candycane_Red" />
+        <Item classname="Candycane_RedGreen" />
+        <Item classname="Battery9V" />
+        <Item classname="Battery9V" />
+        <Item classname="Matchbox" />
+        <Item classname="Compass" />
+        <Item classname="SewingKit" />
+        <Item classname="WeaponCleaningKit" />
+        <Item classname="DuctTape" />
+        <Item classname="Heatpack" />
+      </Item>
+      <Item classname="M4A1" position="@InHands" ammoType="Ammo_556x45">
+        <Item classname="M4_MPBttstck" />
+        <Item classname="M4_RISHndgrd" />
+        <Item classname="M4_Suppressor" />
+        <Item classname="ACOGOptic" />
+        <Item classname="UniversalLight" />
+        <Item classname="Mag_STANAG_60Rnd" ammoType="Ammo_556x45" ammoCount="60" />
+      </Item>
+      <Item classname="B95" ammoType="Ammo_308WinTracer">
+        <Item classname="HuntingOptic" />
+      </Item>
+    </Items>
+    <Conditions>
+      <SpecificPlayers hideOwnerWhenFalse="1">
+        <SpecificPlayer steamGUID="76561197998574385" />
+      </SpecificPlayers>
+    </Conditions>
+  </Loadout>
+</Loadouts>

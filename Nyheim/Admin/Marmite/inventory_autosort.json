@@ -1,0 +1,41 @@
+{
+    "Version": 8,
+    "Enabled": 1,
+    "AmmoStackSize": 100,
+    "CooldownSeconds": 2.0,
+    "AutoSortOnInventoryOpen": 0,
+    "MedicalRouting": 1,
+    "HolsterPistols": 1,
+    "SortHandsItems": 1,
+    "HolsterKnives": 1,
+    "HolsterGrenades": 1,
+    "ToolsToBackpackSlot": 1,
+    "QuickMove": 1,
+    "QuickMoveMarking": 1,
+    "QuickMoveStackAmmo": 1,
+    "MergeAmmo": 1,
+    "RepackContainers": 1,
+    "MaxMovesPerSort": 400,
+    "NotifyPlayer": 1,
+    "DebugLogging": 0,
+    "ClassBlacklist": [],
+    "ExtraMedicalClasses": [],
+    "MedicalClassPrefixes": [
+        "TerjeAmpoule",
+        "TerjeInjector",
+        "TerjePills",
+        "TerjeSalve",
+        "TerjeBandage",
+        "TerjePlaster",
+        "TerjeExpressTest",
+        "TerjeSyringe",
+        "TerjeImprovisedSyringe",
+        "TerjeSurgical",
+        "TerjeStethoscope",
+        "TerjeFirstAidKit"
+    ],
+    "ExtraMedicalContainers": [],
+    "BackpackToolSkipClasses": [
+        "Rope"
+    ]
+}

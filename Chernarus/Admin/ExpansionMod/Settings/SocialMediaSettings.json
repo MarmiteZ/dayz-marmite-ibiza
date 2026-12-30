@@ -1,0 +1,21 @@
+{
+    "m_Version": 2,
+    "NewsFeedTexts": [
+        {
+            "m_Title": "Marmite Survival Server - DayZ Hardcore Survival",
+            "m_Text": "This is a pure PVE Hardcore experience. No random KOS, no base griefing, no toxic nonsense. The only things trying to kill you are the infected, AI, the weather, the map itself. Having said that, take care in the RED PVP Zones which are total kill zones so tread carefully!"
+        }
+    ],
+    "NewsFeedLinks": [
+        {
+            "m_Label": "Discord",
+            "m_Icon": "set:expansion_iconset image:icon_discord",
+            "m_URL": "http://discord.gg/metamarmite"
+        },
+        {
+            "m_Label": "Twitter",
+            "m_Icon": "set:brand image:x_twitter",
+            "m_URL": "https://www.metamarmite.com/"
+        }
+    ]
+}

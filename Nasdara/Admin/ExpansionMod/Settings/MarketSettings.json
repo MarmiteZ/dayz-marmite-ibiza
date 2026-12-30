@@ -1,0 +1,29 @@
+{
+    "m_Version": 2,
+    "MarketSystemEnabled": 1,
+    "MaxVehicleDistanceToTrader": 120.0,
+    "MaxLargeVehicleDistanceToTrader": 744.0,
+    "LargeVehicles": [],
+    "LandSpawnPositions": [
+        {
+            "Position": [11650.0,442.0,13193.0],
+            "Orientation": [90.0, 0.0, 0.0]
+        }
+    ],
+    "AirSpawnPositions": [],
+    "WaterSpawnPositions": [],
+    "CurrencyIcon": "DayZExpansion/Market/GUI/icons/coinstack2_64x64.edds",
+    "ATMSystemEnabled": 1,
+    "MaxDepositMoney": 100000,
+    "DefaultDepositMoney": 10000,
+    "ATMPlayerTransferEnabled": 1,
+    "ATMPartyLockerEnabled": 1,
+    "MaxPartyDepositMoney": 100000,
+    "SellPricePercent": 75.0,
+    "Currencies": [
+        "expansiongoldbar",
+        "expansiongoldnugget",
+        "expansionsilverbar",
+        "expansionsilvernugget"
+    ]
+}

@@ -1,0 +1,32 @@
+{
+    "m_Version":  3,
+    "Enabled":  1,
+    "Weight":  100,
+    "MissionMaxTime":  1200,
+    "MissionName":  "Dashtabad Airbase",
+    "Difficulty":  0,
+    "Objective":  0,
+    "Reward":  "",
+    "ShowNotification":  1,
+    "Height":  450,
+    "DropZoneHeight":  450,
+    "Speed":  25,
+    "DropZoneSpeed":  25,
+    "Container":  "Random",
+    "FallSpeed":  4.5,
+    "DropLocation":  {
+                         "x":  12003.29,
+                         "z":  10816.88,
+                         "Name":  "Dashtabad Airbase",
+                         "Radius":  150
+                     },
+    "Infected":  [
+
+                 ],
+    "ItemCount":  -1,
+    "InfectedCount":  -1,
+    "AirdropPlaneClassName":  "",
+    "Loot":  [
+
+             ]
+}

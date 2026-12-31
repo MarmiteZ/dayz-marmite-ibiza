@@ -22,4 +22,49 @@
             <Point pos="4524.29, 3637.14" angle="232" />
         </Points>
     </Respawn>
+    <Respawn id="nyheim_vestby" displayName="Vestby">
+        <Options />
+        <Points>
+            <Point pos="497.00, 513.00" angle="151" />
+            <Point pos="536.00, 489.00" angle="203" />
+            <Point pos="395.00, 567.00" angle="170" />
+            <Point pos="497.00, 435.00" angle="283" />
+        </Points>
+    </Respawn>
+    <Respawn id="nyheim_vikan" displayName="Vikan">
+        <Options />
+        <Points>
+            <Point pos="7822.00, 2965.00" angle="256" />
+            <Point pos="7879.00, 2905.00" angle="23" />
+            <Point pos="7822.00, 2920.00" angle="35" />
+            <Point pos="7924.00, 2896.00" angle="349" />
+        </Points>
+    </Respawn>
+    <Respawn id="nyheim_snohaug" displayName="Snohaug">
+        <Options />
+        <Points>
+            <Point pos="205.00, 4390.00" angle="26" />
+            <Point pos="187.00, 4432.00" angle="119" />
+            <Point pos="265.00, 4444.00" angle="215" />
+            <Point pos="178.00, 4408.00" angle="80" />
+        </Points>
+    </Respawn>
+    <Respawn id="nyheim_brorstad" displayName="Brorstad">
+        <Options />
+        <Points>
+            <Point pos="6561.00, 5314.00" angle="23" />
+            <Point pos="6591.00, 5368.00" angle="216" />
+            <Point pos="6543.00, 5362.00" angle="117" />
+            <Point pos="6627.00, 5329.00" angle="263" />
+        </Points>
+    </Respawn>
+    <Respawn id="nyheim_bangsund" displayName="Bangsund">
+        <Options />
+        <Points>
+            <Point pos="4457.00, 7350.00" angle="37" />
+            <Point pos="4529.00, 7347.00" angle="234" />
+            <Point pos="4475.00, 7308.00" angle="29" />
+            <Point pos="4442.00, 7410.00" angle="156" />
+        </Points>
+    </Respawn>
 </Respawns>

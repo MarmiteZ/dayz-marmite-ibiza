@@ -316,10 +316,11 @@
 		<quantmin>-1</quantmin>
 		<quantmax>-1</quantmax>
 		<cost>100</cost>
-		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="1"/>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
 		<category name="containers"/>
 		<tag name="shelves"/>
 		<usage name="Military"/>
+		<usage name="Medic"/>
 	</type>
 	<type name="TerjeFirstAidKitAdvance_Brown">
 		<nominal>4</nominal>
@@ -329,10 +330,11 @@
 		<quantmin>-1</quantmin>
 		<quantmax>-1</quantmax>
 		<cost>100</cost>
-		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="1"/>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
 		<category name="containers"/>
 		<tag name="shelves"/>
 		<usage name="Military"/>
+		<usage name="Medic"/>
 	</type>
 	<type name="TerjeFirstAidKitAdvance_Green">
 		<nominal>4</nominal>
@@ -342,10 +344,11 @@
 		<quantmin>-1</quantmin>
 		<quantmax>-1</quantmax>
 		<cost>100</cost>
-		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="1"/>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
 		<category name="containers"/>
 		<tag name="shelves"/>
 		<usage name="Military"/>
+		<usage name="Medic"/>
 	</type>
 	<type name="TerjeFirstAidKitAdvance_Camo">
 		<nominal>4</nominal>
@@ -355,10 +358,11 @@
 		<quantmin>-1</quantmin>
 		<quantmax>-1</quantmax>
 		<cost>100</cost>
-		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="1"/>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
 		<category name="containers"/>
 		<tag name="shelves"/>
 		<usage name="Military"/>
+		<usage name="Medic"/>
 	</type>
 	<type name="TerjeFirstAidKitIndividual_Black">
 		<nominal>16</nominal>
@@ -368,10 +372,11 @@
 		<quantmin>-1</quantmin>
 		<quantmax>-1</quantmax>
 		<cost>100</cost>
-		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="1"/>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
 		<category name="containers"/>
 		<tag name="shelves"/>
 		<usage name="Military"/>
+		<usage name="Medic"/>
 	</type>
 	<type name="TerjeFirstAidKitIndividual_Brown">
 		<nominal>8</nominal>
@@ -381,10 +386,11 @@
 		<quantmin>-1</quantmin>
 		<quantmax>-1</quantmax>
 		<cost>100</cost>
-		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="1"/>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
 		<category name="containers"/>
 		<tag name="shelves"/>
 		<usage name="Military"/>
+		<usage name="Medic"/>
 	</type>
 	<type name="TerjeFirstAidKitIndividual_Green">
 		<nominal>8</nominal>
@@ -394,10 +400,11 @@
 		<quantmin>-1</quantmin>
 		<quantmax>-1</quantmax>
 		<cost>100</cost>
-		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="1"/>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
 		<category name="containers"/>
 		<tag name="shelves"/>
 		<usage name="Military"/>
+		<usage name="Medic"/>
 	</type>
 	<type name="TerjeFirstAidKitIndividual_Camo">
 		<nominal>8</nominal>
@@ -407,10 +414,11 @@
 		<quantmin>-1</quantmin>
 		<quantmax>-1</quantmax>
 		<cost>100</cost>
-		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="1"/>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
 		<category name="containers"/>
 		<tag name="shelves"/>
 		<usage name="Military"/>
+		<usage name="Medic"/>
 	</type>
 	<type name="TerjeFirstAidKitMedium">
 		<nominal>20</nominal>
@@ -433,7 +441,7 @@
 		<quantmin>-1</quantmin>
 		<quantmax>-1</quantmax>
 		<cost>100</cost>
-		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="1"/>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
 		<category name="containers"/>
 		<tag name="shelves"/>
 		<usage name="Medic"/>

@@ -102,7 +102,7 @@
 	},
 	"MapData":
 	{
-		"ignoreMapOwnership": false,
+		"ignoreMapOwnership": true,
 		"ignoreNavItemsOwnership": false,
 		"displayPlayerPosition": true,
 		"displayNavInfo": true

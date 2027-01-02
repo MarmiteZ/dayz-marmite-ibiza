@@ -1,5 +1,5 @@
 {
-    "Version": 14,
+    "Version": 16,
     "Enabled": 1,
     "RandomHordes": 1,
     "MaxHordes": 5,
@@ -8,12 +8,12 @@
     "NightStart": "20:30",
     "NightEnd": "04:30",
     "HealthRatio": {
-        "Day": 1.2000000476837159,
-        "Night": 1.2000000476837159
+        "Day": 1.0,
+        "Night": 1.0
     },
     "StrengthRatio": {
-        "Day": 1.100000023841858,
-        "Night": 1.100000023841858
+        "Day": 1.0,
+        "Night": 1.0
     },
     "SpeedRatio": {
         "Day": 1.100000023841858,
@@ -111,13 +111,14 @@
     "SkeletonScale": 1.0,
     "PegLegEnabled": 1,
     "PegLegChance": 3.0,
+    "SantaZombiesEnabled": 0,
     "ParaZombieEnabled": 1,
     "ParaZombieChancePercent": 5.0,
     "ParaZombieHealthMultiplier": 5.0,
     "ParaZombieDetectRange": 90.0,
     "ParaZombieSearchPersistenceMult": 2.0,
     "ParaZombieParachuteClass": "",
-    "StandardZombieHealthMultiplier": 1.2000000476837159,
+    "StandardZombieHealthMultiplier": 0.8999999761581421,
     "StandardZombieAwarenessMultiplier": 1.5,
     "ParaZombieMilitaryClasses": "SoldierNormal,PatrolNormal,usSoldier,eastSoldier,ArmyOfficer,NBC_Grey",
     "ParaBlueBeretChancePercent": 25.0,
@@ -131,7 +132,7 @@
     "ChildSizeMin": 0.550000011920929,
     "ChildSizeMax": 0.6499999761581421,
     "ChildHealth": 0.6000000238418579,
-    "ChildSpeed": 1.1500000953674317,
+    "ChildSpeed": 1.149999976158142,
     "ChildHordeShare": 0.25,
     "ChildSchoolUniform": 1,
     "ChildVoices": 1,

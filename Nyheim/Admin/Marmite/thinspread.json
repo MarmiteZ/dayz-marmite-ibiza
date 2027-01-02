@@ -1,4 +1,13 @@
 {
-    "settingsVersion": 1,
-    "Enabled": 1
+    "settingsVersion": 2,
+    "Enabled": 0,
+    "tempOverrideEnabled": 1,
+    "tempDayBase": 13.0,
+    "tempNightBase": 5.0,
+    "tempNightChill": -1.0,
+    "tempRainChill": -3.0,
+    "tempSnowChill": -3.0,
+    "tempWindChill": -3.0,
+    "tempMinClamp": -5.0,
+    "tempMaxClamp": 20.0
 }

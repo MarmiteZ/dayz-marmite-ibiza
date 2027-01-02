@@ -19,5 +19,5 @@
     "BaseProtection": 1,
     "BaseProtectionRadius": 60,
     "SoundVolume": 1.0,
-    "DebugLogging": 0
+    "DebugLogging": 1
 }

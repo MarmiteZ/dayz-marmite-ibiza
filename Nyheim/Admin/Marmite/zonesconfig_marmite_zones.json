@@ -31,7 +31,7 @@
     "LawbreakersAttackAnywhere": 0,
     "PardonOnAnyDeath": 0,
     "ShowZonesOnMap": 1,
-    "SmoothMapOutlines": 0,
+    "SmoothMapOutlines": 1,
     "ShowPlayerMarker": 1,
     "PlayerMarkerText": "You",
     "PveColor": "40C040",

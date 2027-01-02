@@ -1,0 +1,11 @@
+{
+    "SettingsVersion": 1,
+    "ImageMode": "Both",
+    "CycleSeconds": 3.0,
+    "RandomStart": 1,
+    "AutoLoadProfileFolder": 1,
+    "AllowServerSync": 1,
+    "CustomLoadingImages": [],
+    "ShowExitLogo": 1,
+    "CustomExitLogo": ""
+}

@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <types>
     <type name="MarmiteCC_RidgeJacket_PineOlive">
-        <nominal>10</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -15,10 +15,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_RidgeJacket_MarmiteAmber">
-        <nominal>10</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -29,10 +29,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_RidgeJacket_AlpineSlate">
-        <nominal>10</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -43,10 +43,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_RidgeJacket_GraniteCharcoal">
-        <nominal>10</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -57,10 +57,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_AlpineDownJacket_PineOlive">
-        <nominal>8</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>4</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -71,10 +71,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_AlpineDownJacket_MarmiteAmber">
-        <nominal>8</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>4</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -85,10 +85,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_AlpineDownJacket_AlpineSlate">
-        <nominal>8</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>4</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -99,10 +99,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_AlpineDownJacket_GraniteCharcoal">
-        <nominal>8</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>4</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -113,10 +113,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailHoodie_PineOlive">
-        <nominal>12</nominal>
+        <nominal>8</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>6</min>
+        <min>4</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -126,10 +126,10 @@
         <usage name="Village"/>
     </type>
     <type name="MarmiteCC_TrailHoodie_MarmiteAmber">
-        <nominal>12</nominal>
+        <nominal>8</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>6</min>
+        <min>4</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -139,10 +139,10 @@
         <usage name="Village"/>
     </type>
     <type name="MarmiteCC_TrailHoodie_AlpineSlate">
-        <nominal>12</nominal>
+        <nominal>8</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>6</min>
+        <min>4</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -152,10 +152,10 @@
         <usage name="Village"/>
     </type>
     <type name="MarmiteCC_TrailHoodie_GraniteCharcoal">
-        <nominal>12</nominal>
+        <nominal>8</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>6</min>
+        <min>4</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -165,10 +165,10 @@
         <usage name="Village"/>
     </type>
     <type name="MarmiteCC_MerinoFleece_PineOlive">
-        <nominal>12</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>6</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -178,10 +178,10 @@
         <usage name="Village"/>
     </type>
     <type name="MarmiteCC_MerinoFleece_MarmiteAmber">
-        <nominal>12</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>6</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -191,10 +191,10 @@
         <usage name="Village"/>
     </type>
     <type name="MarmiteCC_MerinoFleece_AlpineSlate">
-        <nominal>12</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>6</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -204,10 +204,10 @@
         <usage name="Village"/>
     </type>
     <type name="MarmiteCC_MerinoFleece_GraniteCharcoal">
-        <nominal>12</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>6</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -217,10 +217,10 @@
         <usage name="Village"/>
     </type>
     <type name="MarmiteCC_TrekkingPants_PineOlive">
-        <nominal>12</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>6</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -231,10 +231,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrekkingPants_MarmiteAmber">
-        <nominal>12</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>6</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -245,10 +245,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrekkingPants_AlpineSlate">
-        <nominal>12</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>6</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -259,10 +259,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrekkingPants_GraniteCharcoal">
-        <nominal>12</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>6</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -273,10 +273,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailJeans_PineOlive">
-        <nominal>12</nominal>
+        <nominal>8</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>6</min>
+        <min>4</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -286,10 +286,10 @@
         <usage name="Village"/>
     </type>
     <type name="MarmiteCC_TrailJeans_MarmiteAmber">
-        <nominal>12</nominal>
+        <nominal>8</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>6</min>
+        <min>4</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -299,10 +299,10 @@
         <usage name="Village"/>
     </type>
     <type name="MarmiteCC_TrailJeans_AlpineSlate">
-        <nominal>12</nominal>
+        <nominal>8</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>6</min>
+        <min>4</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -312,10 +312,10 @@
         <usage name="Village"/>
     </type>
     <type name="MarmiteCC_TrailJeans_GraniteCharcoal">
-        <nominal>12</nominal>
+        <nominal>8</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>6</min>
+        <min>4</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -325,10 +325,10 @@
         <usage name="Village"/>
     </type>
     <type name="MarmiteCC_TrailUtilityVest_PineOlive">
-        <nominal>10</nominal>
+        <nominal>6</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>3</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -339,10 +339,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailUtilityVest_MarmiteAmber">
-        <nominal>10</nominal>
+        <nominal>6</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>3</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -353,10 +353,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailUtilityVest_AlpineSlate">
-        <nominal>10</nominal>
+        <nominal>6</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>3</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -367,10 +367,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailUtilityVest_GraniteCharcoal">
-        <nominal>10</nominal>
+        <nominal>6</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>3</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -381,10 +381,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailBoonie_PineOlive">
-        <nominal>10</nominal>
+        <nominal>8</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>4</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -395,10 +395,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailBoonie_MarmiteAmber">
-        <nominal>10</nominal>
+        <nominal>8</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>4</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -409,10 +409,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailBoonie_AlpineSlate">
-        <nominal>10</nominal>
+        <nominal>8</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>4</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -423,10 +423,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailBoonie_GraniteCharcoal">
-        <nominal>10</nominal>
+        <nominal>8</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>4</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -437,10 +437,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_SummitBeanie_PineOlive">
-        <nominal>12</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>6</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -450,10 +450,10 @@
         <usage name="Village"/>
     </type>
     <type name="MarmiteCC_SummitBeanie_MarmiteAmber">
-        <nominal>12</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>6</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -463,10 +463,10 @@
         <usage name="Village"/>
     </type>
     <type name="MarmiteCC_SummitBeanie_AlpineSlate">
-        <nominal>12</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>6</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -476,10 +476,10 @@
         <usage name="Village"/>
     </type>
     <type name="MarmiteCC_SummitBeanie_GraniteCharcoal">
-        <nominal>12</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>6</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -489,10 +489,10 @@
         <usage name="Village"/>
     </type>
     <type name="MarmiteCC_NeckBuff_PineOlive">
-        <nominal>10</nominal>
+        <nominal>7</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>4</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -502,10 +502,10 @@
         <usage name="Village"/>
     </type>
     <type name="MarmiteCC_NeckBuff_MarmiteAmber">
-        <nominal>10</nominal>
+        <nominal>7</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>4</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -515,10 +515,10 @@
         <usage name="Village"/>
     </type>
     <type name="MarmiteCC_NeckBuff_AlpineSlate">
-        <nominal>10</nominal>
+        <nominal>7</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>4</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -528,10 +528,10 @@
         <usage name="Village"/>
     </type>
     <type name="MarmiteCC_NeckBuff_GraniteCharcoal">
-        <nominal>10</nominal>
+        <nominal>7</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>4</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -541,10 +541,10 @@
         <usage name="Village"/>
     </type>
     <type name="MarmiteCC_TrailScarf_PineOlive">
-        <nominal>8</nominal>
+        <nominal>3</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>4</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -554,10 +554,10 @@
         <usage name="Village"/>
     </type>
     <type name="MarmiteCC_TrailScarf_MarmiteAmber">
-        <nominal>8</nominal>
+        <nominal>3</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>4</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -567,10 +567,10 @@
         <usage name="Village"/>
     </type>
     <type name="MarmiteCC_TrailScarf_AlpineSlate">
-        <nominal>8</nominal>
+        <nominal>3</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>4</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -580,6 +580,71 @@
         <usage name="Village"/>
     </type>
     <type name="MarmiteCC_TrailScarf_GraniteCharcoal">
+        <nominal>3</nominal>
+        <lifetime>14400</lifetime>
+        <restock>0</restock>
+        <min>2</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+        <category name="clothes"/>
+        <usage name="Town"/>
+        <usage name="Village"/>
+    </type>
+    <type name="MarmiteCC_ThermalBuff_PineOlive">
+        <nominal>1</nominal>
+        <lifetime>14400</lifetime>
+        <restock>0</restock>
+        <min>1</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+        <category name="clothes"/>
+        <usage name="Town"/>
+        <usage name="Village"/>
+    </type>
+    <type name="MarmiteCC_ThermalBuff_MarmiteAmber">
+        <nominal>1</nominal>
+        <lifetime>14400</lifetime>
+        <restock>0</restock>
+        <min>1</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+        <category name="clothes"/>
+        <usage name="Town"/>
+        <usage name="Village"/>
+    </type>
+    <type name="MarmiteCC_ThermalBuff_AlpineSlate">
+        <nominal>1</nominal>
+        <lifetime>14400</lifetime>
+        <restock>0</restock>
+        <min>1</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+        <category name="clothes"/>
+        <usage name="Town"/>
+        <usage name="Village"/>
+    </type>
+    <type name="MarmiteCC_ThermalBuff_GraniteCharcoal">
+        <nominal>1</nominal>
+        <lifetime>14400</lifetime>
+        <restock>0</restock>
+        <min>1</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+        <category name="clothes"/>
+        <usage name="Town"/>
+        <usage name="Village"/>
+    </type>
+    <type name="MarmiteCC_FingerlessGloves_PineOlive">
         <nominal>8</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
@@ -592,76 +657,11 @@
         <usage name="Town"/>
         <usage name="Village"/>
     </type>
-    <type name="MarmiteCC_ThermalBuff_PineOlive">
-        <nominal>6</nominal>
-        <lifetime>14400</lifetime>
-        <restock>0</restock>
-        <min>3</min>
-        <quantmin>-1</quantmin>
-        <quantmax>-1</quantmax>
-        <cost>100</cost>
-        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
-        <category name="clothes"/>
-        <usage name="Town"/>
-        <usage name="Village"/>
-    </type>
-    <type name="MarmiteCC_ThermalBuff_MarmiteAmber">
-        <nominal>6</nominal>
-        <lifetime>14400</lifetime>
-        <restock>0</restock>
-        <min>3</min>
-        <quantmin>-1</quantmin>
-        <quantmax>-1</quantmax>
-        <cost>100</cost>
-        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
-        <category name="clothes"/>
-        <usage name="Town"/>
-        <usage name="Village"/>
-    </type>
-    <type name="MarmiteCC_ThermalBuff_AlpineSlate">
-        <nominal>6</nominal>
-        <lifetime>14400</lifetime>
-        <restock>0</restock>
-        <min>3</min>
-        <quantmin>-1</quantmin>
-        <quantmax>-1</quantmax>
-        <cost>100</cost>
-        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
-        <category name="clothes"/>
-        <usage name="Town"/>
-        <usage name="Village"/>
-    </type>
-    <type name="MarmiteCC_ThermalBuff_GraniteCharcoal">
-        <nominal>6</nominal>
-        <lifetime>14400</lifetime>
-        <restock>0</restock>
-        <min>3</min>
-        <quantmin>-1</quantmin>
-        <quantmax>-1</quantmax>
-        <cost>100</cost>
-        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
-        <category name="clothes"/>
-        <usage name="Town"/>
-        <usage name="Village"/>
-    </type>
-    <type name="MarmiteCC_FingerlessGloves_PineOlive">
-        <nominal>10</nominal>
-        <lifetime>14400</lifetime>
-        <restock>0</restock>
-        <min>5</min>
-        <quantmin>-1</quantmin>
-        <quantmax>-1</quantmax>
-        <cost>100</cost>
-        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
-        <category name="clothes"/>
-        <usage name="Town"/>
-        <usage name="Village"/>
-    </type>
     <type name="MarmiteCC_FingerlessGloves_MarmiteAmber">
-        <nominal>10</nominal>
+        <nominal>8</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>4</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -671,10 +671,10 @@
         <usage name="Village"/>
     </type>
     <type name="MarmiteCC_FingerlessGloves_AlpineSlate">
-        <nominal>10</nominal>
+        <nominal>8</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>4</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -684,10 +684,10 @@
         <usage name="Village"/>
     </type>
     <type name="MarmiteCC_FingerlessGloves_GraniteCharcoal">
-        <nominal>10</nominal>
+        <nominal>8</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>4</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -697,10 +697,10 @@
         <usage name="Village"/>
     </type>
     <type name="MarmiteCC_HikingBoots_PineOlive">
-        <nominal>10</nominal>
+        <nominal>7</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>4</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -711,10 +711,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_HikingBoots_MarmiteAmber">
-        <nominal>10</nominal>
+        <nominal>7</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>4</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -725,10 +725,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_HikingBoots_AlpineSlate">
-        <nominal>10</nominal>
+        <nominal>7</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>4</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -739,10 +739,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_HikingBoots_GraniteCharcoal">
-        <nominal>10</nominal>
+        <nominal>7</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>4</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -753,10 +753,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_HikingBelt_PineOlive">
-        <nominal>10</nominal>
+        <nominal>6</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>3</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -767,10 +767,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_HikingBelt_MarmiteAmber">
-        <nominal>10</nominal>
+        <nominal>6</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>3</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -781,10 +781,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_HikingBelt_AlpineSlate">
-        <nominal>10</nominal>
+        <nominal>6</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>3</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -795,10 +795,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_HikingBelt_GraniteCharcoal">
-        <nominal>10</nominal>
+        <nominal>6</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>3</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -809,10 +809,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailHipPouch_PineOlive">
-        <nominal>10</nominal>
+        <nominal>6</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>3</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -823,10 +823,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailHipPouch_MarmiteAmber">
-        <nominal>10</nominal>
+        <nominal>6</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>3</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -837,10 +837,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailHipPouch_AlpineSlate">
-        <nominal>10</nominal>
+        <nominal>6</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>3</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -851,10 +851,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailHipPouch_GraniteCharcoal">
-        <nominal>10</nominal>
+        <nominal>6</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>3</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -865,10 +865,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_HikingChestRig_PineOlive">
-        <nominal>8</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>4</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -879,10 +879,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_HikingChestRig_MarmiteAmber">
-        <nominal>8</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>4</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -893,10 +893,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_HikingChestRig_AlpineSlate">
-        <nominal>8</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>4</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -907,10 +907,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_HikingChestRig_GraniteCharcoal">
-        <nominal>8</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>4</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -921,10 +921,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_DayhikeSling_PineOlive">
-        <nominal>10</nominal>
+        <nominal>7</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>4</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -935,10 +935,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_DayhikeSling_MarmiteAmber">
-        <nominal>10</nominal>
+        <nominal>7</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>4</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -949,10 +949,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_DayhikeSling_AlpineSlate">
-        <nominal>10</nominal>
+        <nominal>7</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>4</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -963,10 +963,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_DayhikeSling_GraniteCharcoal">
-        <nominal>10</nominal>
+        <nominal>7</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>4</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -977,10 +977,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailPack_PineOlive">
-        <nominal>8</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>4</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -991,10 +991,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailPack_MarmiteAmber">
-        <nominal>8</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>4</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1005,10 +1005,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailPack_AlpineSlate">
-        <nominal>8</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>4</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1019,10 +1019,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailPack_GraniteCharcoal">
-        <nominal>8</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>4</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1033,10 +1033,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_ExpeditionPack_PineOlive">
-        <nominal>6</nominal>
+        <nominal>3</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>3</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1047,10 +1047,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_ExpeditionPack_MarmiteAmber">
-        <nominal>6</nominal>
+        <nominal>3</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>3</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1061,10 +1061,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_ExpeditionPack_AlpineSlate">
-        <nominal>6</nominal>
+        <nominal>3</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>3</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1075,10 +1075,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_ExpeditionPack_GraniteCharcoal">
-        <nominal>6</nominal>
+        <nominal>3</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>3</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1089,10 +1089,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_DiagonalCrosspack_PineOlive">
-        <nominal>5</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>2</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1103,10 +1103,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_DiagonalCrosspack_MarmiteAmber">
-        <nominal>5</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>2</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1117,10 +1117,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_DiagonalCrosspack_AlpineSlate">
-        <nominal>5</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>2</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1131,10 +1131,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_DiagonalCrosspack_GraniteCharcoal">
-        <nominal>5</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>2</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1145,10 +1145,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailHarness_PineOlive">
-        <nominal>8</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>4</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1159,10 +1159,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailHarness_MarmiteAmber">
-        <nominal>8</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>4</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1173,10 +1173,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailHarness_AlpineSlate">
-        <nominal>8</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>4</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1187,10 +1187,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailHarness_GraniteCharcoal">
-        <nominal>8</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>4</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1201,10 +1201,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_RidgeCarrier_PineOlive">
-        <nominal>6</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>3</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1215,10 +1215,10 @@
         <usage name="Military"/>
     </type>
     <type name="MarmiteCC_RidgeCarrier_MarmiteAmber">
-        <nominal>6</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>3</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1229,10 +1229,10 @@
         <usage name="Military"/>
     </type>
     <type name="MarmiteCC_RidgeCarrier_AlpineSlate">
-        <nominal>6</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>3</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1243,10 +1243,10 @@
         <usage name="Military"/>
     </type>
     <type name="MarmiteCC_RidgeCarrier_GraniteCharcoal">
-        <nominal>6</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>3</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1257,10 +1257,10 @@
         <usage name="Military"/>
     </type>
     <type name="MarmiteCC_SummitCarrier_PineOlive">
-        <nominal>6</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>3</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1271,10 +1271,10 @@
         <usage name="Military"/>
     </type>
     <type name="MarmiteCC_SummitCarrier_MarmiteAmber">
-        <nominal>6</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>3</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1285,10 +1285,10 @@
         <usage name="Military"/>
     </type>
     <type name="MarmiteCC_SummitCarrier_AlpineSlate">
-        <nominal>6</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>3</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1299,10 +1299,10 @@
         <usage name="Military"/>
     </type>
     <type name="MarmiteCC_SummitCarrier_GraniteCharcoal">
-        <nominal>6</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>3</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1313,10 +1313,10 @@
         <usage name="Military"/>
     </type>
     <type name="MarmiteCC_AlpinePaddedVest_PineOlive">
-        <nominal>4</nominal>
+        <nominal>1</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>2</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1327,10 +1327,10 @@
         <usage name="Military"/>
     </type>
     <type name="MarmiteCC_AlpinePaddedVest_MarmiteAmber">
-        <nominal>4</nominal>
+        <nominal>1</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>2</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1341,10 +1341,10 @@
         <usage name="Military"/>
     </type>
     <type name="MarmiteCC_AlpinePaddedVest_AlpineSlate">
-        <nominal>4</nominal>
+        <nominal>1</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>2</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1355,10 +1355,10 @@
         <usage name="Military"/>
     </type>
     <type name="MarmiteCC_AlpinePaddedVest_GraniteCharcoal">
-        <nominal>4</nominal>
+        <nominal>1</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>2</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1369,10 +1369,10 @@
         <usage name="Military"/>
     </type>
     <type name="MarmiteCC_ExpeditionPaddedVest_PineOlive">
-        <nominal>2</nominal>
+        <nominal>1</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>2</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1383,10 +1383,10 @@
         <usage name="Military"/>
     </type>
     <type name="MarmiteCC_ExpeditionPaddedVest_MarmiteAmber">
-        <nominal>2</nominal>
+        <nominal>1</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>2</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1397,10 +1397,10 @@
         <usage name="Military"/>
     </type>
     <type name="MarmiteCC_ExpeditionPaddedVest_AlpineSlate">
-        <nominal>2</nominal>
+        <nominal>1</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>2</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1411,10 +1411,10 @@
         <usage name="Military"/>
     </type>
     <type name="MarmiteCC_ExpeditionPaddedVest_GraniteCharcoal">
-        <nominal>2</nominal>
+        <nominal>1</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>2</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1425,10 +1425,10 @@
         <usage name="Military"/>
     </type>
     <type name="MarmiteCC_AmmoSleeve_PineOlive">
-        <nominal>8</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>4</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1439,10 +1439,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_AmmoSleeve_MarmiteAmber">
-        <nominal>8</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>4</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1453,10 +1453,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_AmmoSleeve_AlpineSlate">
-        <nominal>8</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>4</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1467,10 +1467,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_AmmoSleeve_GraniteCharcoal">
-        <nominal>8</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>4</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1481,10 +1481,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_MultiSleevePouch_PineOlive">
-        <nominal>6</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>3</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1494,10 +1494,10 @@
         <usage name="Police"/>
     </type>
     <type name="MarmiteCC_MultiSleevePouch_MarmiteAmber">
-        <nominal>6</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>3</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1507,10 +1507,10 @@
         <usage name="Police"/>
     </type>
     <type name="MarmiteCC_MultiSleevePouch_AlpineSlate">
-        <nominal>6</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>3</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1520,10 +1520,10 @@
         <usage name="Police"/>
     </type>
     <type name="MarmiteCC_MultiSleevePouch_GraniteCharcoal">
-        <nominal>6</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>3</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1533,10 +1533,10 @@
         <usage name="Police"/>
     </type>
     <type name="MarmiteCC_TrailMedPouch_PineOlive">
-        <nominal>8</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>4</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1548,10 +1548,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailMedPouch_MarmiteAmber">
-        <nominal>8</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>4</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1563,10 +1563,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailMedPouch_AlpineSlate">
-        <nominal>8</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>4</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1578,10 +1578,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailMedPouch_GraniteCharcoal">
-        <nominal>8</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>4</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1593,10 +1593,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_ExpeditionGearPouch_PineOlive">
-        <nominal>6</nominal>
+        <nominal>3</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>3</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1606,10 +1606,10 @@
         <usage name="Village"/>
     </type>
     <type name="MarmiteCC_ExpeditionGearPouch_MarmiteAmber">
-        <nominal>6</nominal>
+        <nominal>3</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>3</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1619,10 +1619,10 @@
         <usage name="Village"/>
     </type>
     <type name="MarmiteCC_ExpeditionGearPouch_AlpineSlate">
-        <nominal>6</nominal>
+        <nominal>3</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>3</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1632,10 +1632,10 @@
         <usage name="Village"/>
     </type>
     <type name="MarmiteCC_ExpeditionGearPouch_GraniteCharcoal">
-        <nominal>6</nominal>
+        <nominal>3</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>3</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1645,10 +1645,10 @@
         <usage name="Village"/>
     </type>
     <type name="MarmiteCC_CanvasUtilityPouch_PineOlive">
-        <nominal>8</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>4</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1659,10 +1659,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_CanvasUtilityPouch_MarmiteAmber">
-        <nominal>8</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>4</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1673,10 +1673,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_CanvasUtilityPouch_AlpineSlate">
-        <nominal>8</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>4</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1687,10 +1687,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_CanvasUtilityPouch_GraniteCharcoal">
-        <nominal>8</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>4</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1701,10 +1701,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailHolster_PineOlive">
-        <nominal>8</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>4</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1715,10 +1715,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailHolster_MarmiteAmber">
-        <nominal>8</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>4</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1729,10 +1729,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailHolster_AlpineSlate">
-        <nominal>8</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>4</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1743,10 +1743,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailHolster_GraniteCharcoal">
-        <nominal>8</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>4</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1757,10 +1757,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TripleSleeve_PineOlive">
-        <nominal>6</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>3</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1770,10 +1770,10 @@
         <usage name="Police"/>
     </type>
     <type name="MarmiteCC_TripleSleeve_MarmiteAmber">
-        <nominal>6</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>3</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1783,10 +1783,10 @@
         <usage name="Police"/>
     </type>
     <type name="MarmiteCC_TripleSleeve_AlpineSlate">
-        <nominal>6</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>3</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1796,10 +1796,10 @@
         <usage name="Police"/>
     </type>
     <type name="MarmiteCC_TripleSleeve_GraniteCharcoal">
-        <nominal>6</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>3</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1809,10 +1809,10 @@
         <usage name="Police"/>
     </type>
     <type name="MarmiteCC_DoubleSleeve_PineOlive">
-        <nominal>8</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>4</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1823,10 +1823,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_DoubleSleeve_MarmiteAmber">
-        <nominal>8</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>4</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1837,10 +1837,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_DoubleSleeve_AlpineSlate">
-        <nominal>8</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>4</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1851,10 +1851,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_DoubleSleeve_GraniteCharcoal">
-        <nominal>8</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>4</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1865,10 +1865,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_SignalPouch_PineOlive">
-        <nominal>8</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>4</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1879,10 +1879,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_SignalPouch_MarmiteAmber">
-        <nominal>8</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>4</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1893,10 +1893,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_SignalPouch_AlpineSlate">
-        <nominal>8</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>4</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1907,10 +1907,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_SignalPouch_GraniteCharcoal">
-        <nominal>8</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>4</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1921,10 +1921,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_RidgeUtilityPouch_PineOlive">
-        <nominal>4</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>2</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1934,10 +1934,10 @@
         <usage name="Military"/>
     </type>
     <type name="MarmiteCC_RidgeUtilityPouch_MarmiteAmber">
-        <nominal>4</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>2</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1947,10 +1947,10 @@
         <usage name="Military"/>
     </type>
     <type name="MarmiteCC_RidgeUtilityPouch_AlpineSlate">
-        <nominal>4</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>2</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1960,10 +1960,10 @@
         <usage name="Military"/>
     </type>
     <type name="MarmiteCC_RidgeUtilityPouch_GraniteCharcoal">
-        <nominal>4</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>2</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1973,10 +1973,10 @@
         <usage name="Military"/>
     </type>
     <type name="MarmiteCC_TrailTrousers_PineOlive">
-        <nominal>10</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -1987,10 +1987,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailTrousers_MarmiteAmber">
-        <nominal>10</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2001,10 +2001,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailTrousers_AlpineSlate">
-        <nominal>10</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2015,10 +2015,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailTrousers_GraniteCharcoal">
-        <nominal>10</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2029,10 +2029,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailFieldShirt_PineOlive">
-        <nominal>10</nominal>
+        <nominal>7</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>4</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2043,10 +2043,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailFieldShirt_MarmiteAmber">
-        <nominal>10</nominal>
+        <nominal>7</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>4</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2057,10 +2057,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailFieldShirt_AlpineSlate">
-        <nominal>10</nominal>
+        <nominal>7</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>4</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2071,10 +2071,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailFieldShirt_GraniteCharcoal">
-        <nominal>10</nominal>
+        <nominal>7</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>4</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2085,10 +2085,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_RidgeQuarterZip_PineOlive">
-        <nominal>10</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2099,10 +2099,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_RidgeQuarterZip_MarmiteAmber">
-        <nominal>10</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2113,10 +2113,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_RidgeQuarterZip_AlpineSlate">
-        <nominal>10</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2127,10 +2127,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_RidgeQuarterZip_GraniteCharcoal">
-        <nominal>10</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2141,10 +2141,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_UtilityTrailShirt_PineOlive">
-        <nominal>10</nominal>
+        <nominal>7</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>4</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2155,10 +2155,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_UtilityTrailShirt_MarmiteAmber">
-        <nominal>10</nominal>
+        <nominal>7</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>4</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2169,10 +2169,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_UtilityTrailShirt_AlpineSlate">
-        <nominal>10</nominal>
+        <nominal>7</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>4</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2183,10 +2183,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_UtilityTrailShirt_GraniteCharcoal">
-        <nominal>10</nominal>
+        <nominal>7</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>4</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2197,10 +2197,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailFaceMask_PineOlive">
-        <nominal>10</nominal>
+        <nominal>7</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>4</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2210,10 +2210,10 @@
         <usage name="Village"/>
     </type>
     <type name="MarmiteCC_TrailFaceMask_MarmiteAmber">
-        <nominal>10</nominal>
+        <nominal>7</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>4</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2223,10 +2223,10 @@
         <usage name="Village"/>
     </type>
     <type name="MarmiteCC_TrailFaceMask_AlpineSlate">
-        <nominal>10</nominal>
+        <nominal>7</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>4</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2236,10 +2236,10 @@
         <usage name="Village"/>
     </type>
     <type name="MarmiteCC_TrailFaceMask_GraniteCharcoal">
-        <nominal>10</nominal>
+        <nominal>7</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>4</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2249,10 +2249,10 @@
         <usage name="Village"/>
     </type>
     <type name="MarmiteCC_ThermalBalaclava_PineOlive">
-        <nominal>10</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2263,10 +2263,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_ThermalBalaclava_MarmiteAmber">
-        <nominal>10</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2277,10 +2277,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_ThermalBalaclava_AlpineSlate">
-        <nominal>10</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2291,10 +2291,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_ThermalBalaclava_GraniteCharcoal">
-        <nominal>10</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2305,10 +2305,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailBoots_PineOlive">
-        <nominal>10</nominal>
+        <nominal>6</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>3</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2319,10 +2319,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailBoots_MarmiteAmber">
-        <nominal>10</nominal>
+        <nominal>6</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>3</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2333,10 +2333,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailBoots_AlpineSlate">
-        <nominal>10</nominal>
+        <nominal>6</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>3</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2347,10 +2347,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailBoots_GraniteCharcoal">
-        <nominal>10</nominal>
+        <nominal>6</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>3</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2361,10 +2361,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailGloves_PineOlive">
-        <nominal>10</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2375,10 +2375,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailGloves_MarmiteAmber">
-        <nominal>10</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2389,10 +2389,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailGloves_AlpineSlate">
-        <nominal>10</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2403,10 +2403,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailGloves_GraniteCharcoal">
-        <nominal>10</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2417,10 +2417,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailCanteen_PineOlive">
-        <nominal>10</nominal>
+        <nominal>6</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>3</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2431,10 +2431,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailCanteen_MarmiteAmber">
-        <nominal>10</nominal>
+        <nominal>6</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>3</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2445,10 +2445,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailCanteen_AlpineSlate">
-        <nominal>10</nominal>
+        <nominal>6</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>3</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2459,10 +2459,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailCanteen_GraniteCharcoal">
-        <nominal>10</nominal>
+        <nominal>6</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>3</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2473,10 +2473,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_ClimbingCarabiner_PineOlive">
-        <nominal>10</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2487,10 +2487,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_ClimbingCarabiner_MarmiteAmber">
-        <nominal>10</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2501,10 +2501,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_ClimbingCarabiner_AlpineSlate">
-        <nominal>10</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2515,10 +2515,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_ClimbingCarabiner_GraniteCharcoal">
-        <nominal>10</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2529,10 +2529,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailSheath_PineOlive">
-        <nominal>10</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2543,10 +2543,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailSheath_MarmiteAmber">
-        <nominal>10</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2557,10 +2557,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailSheath_AlpineSlate">
-        <nominal>10</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2571,10 +2571,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailSheath_GraniteCharcoal">
-        <nominal>10</nominal>
+        <nominal>4</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>5</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2585,10 +2585,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailHeadphones_PineOlive">
-        <nominal>8</nominal>
+        <nominal>6</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>4</min>
+        <min>3</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2598,10 +2598,10 @@
         <usage name="Village"/>
     </type>
     <type name="MarmiteCC_TrailHeadphones_MarmiteAmber">
-        <nominal>8</nominal>
+        <nominal>6</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>4</min>
+        <min>3</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2611,10 +2611,10 @@
         <usage name="Village"/>
     </type>
     <type name="MarmiteCC_TrailHeadphones_AlpineSlate">
-        <nominal>8</nominal>
+        <nominal>6</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>4</min>
+        <min>3</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2624,10 +2624,10 @@
         <usage name="Village"/>
     </type>
     <type name="MarmiteCC_TrailHeadphones_GraniteCharcoal">
-        <nominal>8</nominal>
+        <nominal>6</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>4</min>
+        <min>3</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2693,10 +2693,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailGoggles_PineOlive">
-        <nominal>8</nominal>
+        <nominal>6</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>4</min>
+        <min>3</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2707,10 +2707,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailGoggles_MarmiteAmber">
-        <nominal>8</nominal>
+        <nominal>6</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>4</min>
+        <min>3</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2721,10 +2721,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailGoggles_AlpineSlate">
-        <nominal>8</nominal>
+        <nominal>6</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>4</min>
+        <min>3</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2735,10 +2735,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailGoggles_GraniteCharcoal">
-        <nominal>8</nominal>
+        <nominal>6</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>4</min>
+        <min>3</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2749,10 +2749,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_TrailNVG_PineOlive">
-        <nominal>3</nominal>
+        <nominal>1</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>2</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2762,10 +2762,10 @@
         <usage name="Military"/>
     </type>
     <type name="MarmiteCC_TrailNVG_MarmiteAmber">
-        <nominal>3</nominal>
+        <nominal>1</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>2</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2775,10 +2775,10 @@
         <usage name="Military"/>
     </type>
     <type name="MarmiteCC_TrailNVG_AlpineSlate">
-        <nominal>3</nominal>
+        <nominal>1</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>2</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2788,10 +2788,10 @@
         <usage name="Military"/>
     </type>
     <type name="MarmiteCC_TrailNVG_GraniteCharcoal">
-        <nominal>3</nominal>
+        <nominal>1</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>2</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2801,10 +2801,10 @@
         <usage name="Military"/>
     </type>
     <type name="MarmiteCC_AlpineTrailHelmet_PineOlive">
-        <nominal>6</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>3</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2816,10 +2816,10 @@
         <usage name="Police"/>
     </type>
     <type name="MarmiteCC_AlpineTrailHelmet_MarmiteAmber">
-        <nominal>6</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>3</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2831,10 +2831,10 @@
         <usage name="Police"/>
     </type>
     <type name="MarmiteCC_AlpineTrailHelmet_AlpineSlate">
-        <nominal>6</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>3</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2846,10 +2846,10 @@
         <usage name="Police"/>
     </type>
     <type name="MarmiteCC_AlpineTrailHelmet_GraniteCharcoal">
-        <nominal>6</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>3</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2861,10 +2861,10 @@
         <usage name="Police"/>
     </type>
     <type name="MarmiteCC_Patch_Ridge">
-        <nominal>6</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>2</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2875,10 +2875,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_Patch_MarmitePot">
-        <nominal>6</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>2</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2889,10 +2889,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_Patch_MedicCross">
-        <nominal>6</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>2</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2903,10 +2903,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_Patch_Compass">
-        <nominal>6</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>2</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2917,10 +2917,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_Patch_Pine">
-        <nominal>6</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>2</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2931,10 +2931,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_Patch_BootPrint">
-        <nominal>6</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>2</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2945,10 +2945,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_Patch_Campfire">
-        <nominal>6</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>2</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2959,10 +2959,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_Patch_MapPin">
-        <nominal>6</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>2</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2973,10 +2973,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_Patch_Duck">
-        <nominal>6</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>2</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -2987,10 +2987,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_Patch_MMMark">
-        <nominal>6</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>2</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -3001,10 +3001,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_Patch_Hiker">
-        <nominal>6</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>2</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -3015,10 +3015,10 @@
         <usage name="Hunting"/>
     </type>
     <type name="MarmiteCC_Patch_Tent">
-        <nominal>6</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>2</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>

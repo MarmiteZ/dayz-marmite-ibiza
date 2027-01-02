@@ -11,9 +11,6 @@
         <quantmax>80</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="tools" />
-        <tag name="shelves" />
-        <usage name="Medic" />
         <category name="tools"/>
         <tag name="shelves"/>
         <usage name="Medic"/>
@@ -27,9 +24,6 @@
         <quantmax>80</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="tools" />
-        <tag name="shelves" />
-        <usage name="Medic" />
         <category name="tools"/>
         <tag name="shelves"/>
         <usage name="Medic"/>
@@ -43,9 +37,6 @@
         <quantmax>80</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="tools" />
-        <tag name="shelves" />
-        <usage name="Medic" />
         <category name="tools"/>
         <tag name="shelves"/>
         <usage name="Medic"/>
@@ -59,9 +50,6 @@
         <quantmax>80</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="tools" />
-        <tag name="shelves" />
-        <usage name="Medic" />
         <category name="tools"/>
         <tag name="shelves"/>
         <usage name="Medic"/>
@@ -75,9 +63,6 @@
         <quantmax>90</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="tools" />
-        <tag name="shelves" />
-        <usage name="Medic" />
         <category name="tools"/>
         <tag name="shelves"/>
         <usage name="Medic"/>
@@ -91,9 +76,6 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="tools" />
-        <tag name="shelves" />
-        <usage name="Medic" />
         <category name="tools"/>
         <tag name="shelves"/>
         <usage name="Medic"/>
@@ -107,9 +89,6 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="tools" />
-        <usage name="Medic" />
-        <usage name="Military" />
         <category name="tools"/>
         <tag name="shelves"/>
         <usage name="Medic"/>
@@ -123,9 +102,6 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="tools" />
-        <tag name="shelves" />
-        <usage name="Medic" />
         <category name="tools"/>
         <tag name="shelves"/>
         <usage name="Medic"/>
@@ -139,9 +115,6 @@
         <quantmax>100</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="tools" />
-        <tag name="shelves" />
-        <usage name="Medic" />
         <category name="tools"/>
         <tag name="shelves"/>
         <usage name="Medic"/>
@@ -155,9 +128,6 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="tools" />
-        <tag name="shelves" />
-        <usage name="Medic" />
         <category name="tools"/>
         <tag name="shelves"/>
         <usage name="Medic"/>
@@ -171,9 +141,6 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="tools" />
-        <tag name="shelves" />
-        <usage name="Medic" />
         <category name="tools"/>
         <tag name="shelves"/>
         <usage name="Medic"/>
@@ -187,9 +154,6 @@
         <quantmax>100</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="tools" />
-        <tag name="shelves" />
-        <usage name="Medic" />
         <category name="tools"/>
         <tag name="shelves"/>
         <usage name="Medic"/>
@@ -203,9 +167,6 @@
         <quantmax>100</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="tools" />
-        <tag name="shelves" />
-        <usage name="Medic" />
         <category name="tools"/>
         <tag name="shelves"/>
         <usage name="Medic"/>
@@ -219,9 +180,6 @@
         <quantmax>100</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="tools" />
-        <tag name="shelves" />
-        <usage name="Medic" />
         <category name="tools"/>
         <tag name="shelves"/>
         <usage name="Medic"/>
@@ -235,9 +193,6 @@
         <quantmax>100</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="tools" />
-        <tag name="shelves" />
-        <usage name="Medic" />
         <category name="tools"/>
         <tag name="shelves"/>
         <usage name="Medic"/>
@@ -251,9 +206,6 @@
         <quantmax>100</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="tools" />
-        <tag name="shelves" />
-        <usage name="Medic" />
         <category name="tools"/>
         <tag name="shelves"/>
         <usage name="Medic"/>
@@ -267,9 +219,6 @@
         <quantmax>100</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="tools" />
-        <tag name="shelves" />
-        <usage name="Medic" />
         <category name="tools"/>
         <tag name="shelves"/>
         <usage name="Medic"/>
@@ -283,9 +232,6 @@
         <quantmax>100</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="tools" />
-        <tag name="shelves" />
-        <usage name="Medic" />
         <category name="tools"/>
         <tag name="shelves"/>
         <usage name="Medic"/>
@@ -299,9 +245,6 @@
         <quantmax>100</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="tools" />
-        <tag name="shelves" />
-        <usage name="Medic" />
         <category name="tools"/>
         <tag name="shelves"/>
         <usage name="Medic"/>
@@ -315,9 +258,6 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="tools" />
-        <tag name="shelves" />
-        <usage name="Medic" />
         <category name="tools"/>
         <tag name="shelves"/>
         <usage name="Medic"/>
@@ -331,9 +271,6 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="tools" />
-        <tag name="shelves" />
-        <usage name="Medic" />
         <category name="tools"/>
         <tag name="shelves"/>
         <usage name="Medic"/>
@@ -347,9 +284,6 @@
         <quantmax>100</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="tools" />
-        <tag name="shelves" />
-        <usage name="Medic" />
         <category name="tools"/>
         <tag name="shelves"/>
         <usage name="Medic"/>
@@ -363,9 +297,6 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="tools" />
-        <tag name="shelves" />
-        <usage name="Medic" />
         <category name="tools"/>
         <tag name="shelves"/>
         <usage name="Medic"/>

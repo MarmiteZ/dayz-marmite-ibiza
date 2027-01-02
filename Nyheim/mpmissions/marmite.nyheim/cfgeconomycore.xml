@@ -36,4 +36,14 @@ Do not forget to add attribute act="car", if root class represents moveable vehi
 		<default name="save_events_startup" value="true"/>
 		<default name="save_types_startup" value="true"/>
 	</defaults>
+	<!-- Marmite Larder - Base Storage -->
+	<ce folder="db/marmite_larder">
+		<file name="types_marmite_larder.xml" type="types"/>
+	</ce>
+
+	<!-- Marmite Clothing - Survivor Edition -->
+	<ce folder="db/marmite_clothing">
+		<file name="types_marmite_clothing.xml" type="types"/>
+	</ce>
+
 </economycore>

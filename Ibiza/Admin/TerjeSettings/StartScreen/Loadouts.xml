@@ -82,6 +82,7 @@
       <Item classname="Fig" />
       <Item classname="TerjeSalveFinalgon" />
       <Item classname="TerjeInjectorAmoxiclav" />
+    	<Item classname="TerjeSurgicalKit" />
     </Items>
   </Loadout>
   <Loadout id="ibiza_holidaymaker_m" displayName="Beach Holidaymaker">
@@ -110,6 +111,7 @@
         </Item>
       </Item>
       <Item classname="AmmoBox_22_50Rnd" />
+    	<Item classname="TerjeSurgicalKit" />
     </Items>
   </Loadout>
   <Loadout id="ibiza_scavenger_m" displayName="Resort Scavenger">
@@ -139,6 +141,7 @@
         </Item>
       </Item>
       <Item classname="AmmoBox_22_50Rnd" />
+    	<Item classname="TerjeSurgicalKit" />
     </Items>
   </Loadout>
   <Loadout id="ibiza_pathfinder_f" displayName="Island Pathfinder">
@@ -168,6 +171,7 @@
         </Item>
       </Item>
       <Item classname="AmmoBox_22_50Rnd" />
+    	<Item classname="TerjeSurgicalKit" />
     </Items>
   </Loadout>
   <Loadout id="ibiza_medic_f" displayName="Beach Medic">
@@ -199,6 +203,7 @@
         </Item>
       </Item>
       <Item classname="AmmoBox_22_50Rnd" />
+    	<Item classname="TerjeSurgicalKit" />
     </Items>
   </Loadout>
   <Loadout id="ibiza_spoolie" displayName="Spoolie Tide Roller">
@@ -229,6 +234,7 @@
         </Item>
       </Item>
       <Item classname="AmmoBox_22_50Rnd" />
+    	<Item classname="TerjeSurgicalKit" />
     </Items>
   </Loadout>
   <Loadout id="ibiza_pegleg" displayName="Pegleg Beach Curser">
@@ -259,6 +265,7 @@
         </Item>
       </Item>
       <Item classname="AmmoBox_22_50Rnd" />
+    	<Item classname="TerjeSurgicalKit" />
     </Items>
   </Loadout>
   <Loadout id="multiselect" displayName="Escaped Prisoner">
@@ -287,6 +294,7 @@
         <Item classname="Chemlight_Yellow" />
         <Item classname="Chemlight_White" />
       </Selector>
+    	<Item classname="TerjeSurgicalKit" />
     </Items>
     <Conditions>
       <Timeout id="myTimer1" minutes="15" />
@@ -343,6 +351,7 @@
         <Item classname="Chemlight_Yellow" />
         <Item classname="Chemlight_White" />
       </Selector>
+    	<Item classname="TerjeSurgicalKit" />
     </Items>
     <Conditions>
       <SkillLevel skillId="hunt" requiredLevel="25" />
@@ -352,7 +361,14 @@
   </Loadout>
   <Loadout id="admin" displayName="Admin loadout">
     <Items>
-      <Item classname="ConstructionHelmet_Red" />
+      <Item classname="Mich2001Helmet">
+        <Item classname="NVGoggles">
+          <Item classname="Battery9V" />
+        </Item>
+        <Item classname="UniversalLight">
+          <Item classname="Battery9V" />
+        </Item>
+      </Item>
       <Item classname="SantasBeard" />
       <Item classname="TrackSuitJacket_Red" />
       <Item classname="TrackSuitPants_Red" />

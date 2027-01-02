@@ -52,6 +52,7 @@
 			<Item classname="Figs" />
 			<Item classname="TerjeSalveFinalgon"/>
 			<Item classname="TerjeInjectorAmoxiclav" />
+			<Item classname="TerjeSurgicalKit" />
 		</Items>
 	</Loadout>
 	<Loadout id="chernarus_wanderer_m" displayName="CHERNARUS - Wanderer">
@@ -73,6 +74,7 @@
 				<Item classname="Chemlight_Yellow" />
 				<Item classname="Chemlight_White" />
 			</Selector>
+			<Item classname="TerjeSurgicalKit" />
 		</Items>
 	</Loadout>
 	<Loadout id="chernarus_scavenger_m" displayName="CHERNARUS - Scavenger">
@@ -94,6 +96,7 @@
 				<Item classname="Chemlight_Yellow" />
 				<Item classname="Chemlight_White" />
 			</Selector>
+			<Item classname="TerjeSurgicalKit" />
 		</Items>
 	</Loadout>
 	<Loadout id="chernarus_pathfinder_f" displayName="CHERNARUS - Pathfinder">
@@ -114,6 +117,7 @@
 				<Item classname="Chemlight_Yellow" />
 				<Item classname="Chemlight_White" />
 			</Selector>
+			<Item classname="TerjeSurgicalKit" />
 		</Items>
 	</Loadout>
 	<Loadout id="chernarus_medic_f" displayName="CHERNARUS - Field Medic">
@@ -136,6 +140,7 @@
 				<Item classname="Chemlight_Yellow" />
 				<Item classname="Chemlight_White" />
 			</Selector>
+			<Item classname="TerjeSurgicalKit" />
 		</Items>
 	</Loadout>
 	<Loadout id="multiselect" displayName="Escaped Prisoner">
@@ -163,6 +168,7 @@
 				<Item classname="Chemlight_Yellow" />
 				<Item classname="Chemlight_White" />
 			</Selector>
+			<Item classname="TerjeSurgicalKit" />
 		</Items>
 		<Conditions>
 			<Timeout id="myTimer1" minutes="15" />
@@ -221,6 +227,7 @@
 				<Item classname="Chemlight_Yellow" />
 				<Item classname="Chemlight_White" />
 			</Selector>
+			<Item classname="TerjeSurgicalKit" />
 		</Items>
 		<Conditions>
 			<SkillLevel skillId="hunt" requiredLevel="25" />
@@ -230,7 +237,14 @@
 	</Loadout>
 	<Loadout id="admin" displayName="Admin loadout">
 		<Items>
-			<Item classname="ConstructionHelmet_Red" />
+			<Item classname="Mich2001Helmet">
+			  <Item classname="NVGoggles">
+			    <Item classname="Battery9V" />
+			  </Item>
+			  <Item classname="UniversalLight">
+			    <Item classname="Battery9V" />
+			  </Item>
+			</Item>
 			<Item classname="ChildBag_Red" />
 			<Item classname="TrackSuitJacket_Red" />
 			<Item classname="TrackSuitPants_Red" />

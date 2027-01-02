@@ -132,6 +132,7 @@
 			<Item classname="BandageDressing" disinfected="1" />
 			<Item classname="SteakKnife" cost="10" />
 			<Item classname="WaterBottle" cost="5" />
+			<Item classname="TerjeSurgicalKit" />
 		</Items>
 	</Loadout>
 	<Loadout id="multiselect" displayName="Prisoner Life">
@@ -150,6 +151,7 @@
 					<Item classname="Ammo_12gaPellets" ammoCount="4:8" />
 				</Group>
 			</Selector>
+			<Item classname="TerjeSurgicalKit" />
 		</Items>
 		<Conditions>
 			<Timeout id="myTimer1" minutes="15" />
@@ -186,6 +188,7 @@
 					<Item classname="Ammo_12gaPellets" ammoCount="4:8" />
 				</Group>
 			</Selector>
+			<Item classname="TerjeSurgicalKit" />
 		</Items>
 		<Conditions>
 			<SkillLevel skillId="hunt" requiredLevel="25" />
@@ -195,7 +198,14 @@
 	</Loadout>
 	<Loadout id="admin" displayName="Admin Loadout">
 		<Items>
-			<Item classname="ConstructionHelmet_Red" />
+			<Item classname="Mich2001Helmet">
+			  <Item classname="NVGoggles">
+			    <Item classname="Battery9V" />
+			  </Item>
+			  <Item classname="UniversalLight">
+			    <Item classname="Battery9V" />
+			  </Item>
+			</Item>
 			<Item classname="ChildBag_Red" />
 			<Item classname="TrackSuitJacket_Red" />
 			<Item classname="TrackSuitPants_Red" />

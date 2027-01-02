@@ -575,10 +575,10 @@
         <value name="Tier4" />
     </type>
     <type name="TerjeSyringeNew">
-        <nominal>60</nominal>
+        <nominal>120</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>20</min>
+        <min>40</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>

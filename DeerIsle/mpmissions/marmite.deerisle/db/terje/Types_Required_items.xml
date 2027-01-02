@@ -449,10 +449,10 @@
 	
 	<!-- TERJE MEDICAL TOOLS -->
 	<type name="TerjeSyringeNew">
-		<nominal>15</nominal>
+		<nominal>30</nominal>
 		<lifetime>14400</lifetime>
 		<restock>0</restock>
-		<min>5</min>
+		<min>10</min>
 		<quantmin>-1</quantmin>
 		<quantmax>-1</quantmax>
 		<cost>100</cost>

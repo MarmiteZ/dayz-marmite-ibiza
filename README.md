@@ -61,3 +61,7 @@ Have a question, found a bug, or just want to say hello? [Join the MetaMarmite D
 If these files and mods are useful to you and you'd like to help keep the project going, you can [support MetaMarmite on Tipleo](https://tipleo.com/@metamarmite). Thank you!
 
 For changelogs and news, visit [metamarmite.com](https://www.metamarmite.com).
+
+## 🔒 Permissions
+
+This work is owned by Meta Marmite. You may use it as provided, but you may not modify, unpack, repack, reupload or redistribute it, or reuse any part of it in another mod or map, without my prior permission. Server owners may still change the settings provided for configuration. To request permission, contact Meta Marmite through Discord.

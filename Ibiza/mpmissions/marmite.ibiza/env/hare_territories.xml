@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<territory-type>
+    <!-- Ambient Hares in coastal scrub and countryside -->
+    <territory color="4289352960">
+        <!-- Central Meadows 1 -->
+        <zone name="Zone_Hare" smin="0" smax="0" dmin="0" dmax="2" x="7800.0" z="9200.0" r="60"/>
+        <!-- Central Meadows 2 -->
+        <zone name="Zone_Hare" smin="0" smax="0" dmin="0" dmax="2" x="7150.0" z="9650.0" r="60"/>
+        <!-- Central Meadows 3 -->
+        <zone name="Zone_Hare" smin="0" smax="0" dmin="0" dmax="2" x="8450.0" z="8950.0" r="60"/>
+        <!-- Santa Gertrudis Scrub -->
+        <zone name="Zone_Hare" smin="0" smax="0" dmin="0" dmax="2" x="6650.0" z="10350.0" r="60"/>
+        <!-- Sant Rafel Scrub -->
+        <zone name="Zone_Hare" smin="0" smax="0" dmin="0" dmax="2" x="7650.0" z="8150.0" r="60"/>
+        <!-- Sant Josep Scrub -->
+        <zone name="Zone_Hare" smin="0" smax="0" dmin="0" dmax="2" x="5250.0" z="7150.0" r="60"/>
+        <!-- Cala Tarida Coastal Scrub -->
+        <zone name="Zone_Hare" smin="0" smax="0" dmin="0" dmax="2" x="2950.0" z="6450.0" r="60"/>
+        <!-- West Coast Scrub -->
+        <zone name="Zone_Hare" smin="0" smax="0" dmin="0" dmax="2" x="2550.0" z="8550.0" r="60"/>
+        <!-- Alca-Toast Scrub -->
+        <zone name="Zone_Hare" smin="0" smax="0" dmin="0" dmax="2" x="2450.0" z="9374.0" r="60"/>
+        <!-- Portinatx Coastal Scrub -->
+        <zone name="Zone_Hare" smin="0" smax="0" dmin="0" dmax="2" x="5250.0" z="11350.0" r="60"/>
+        <!-- NW Ridge Scrub -->
+        <zone name="Zone_Hare" smin="0" smax="0" dmin="0" dmax="2" x="6350.0" z="12150.0" r="60"/>
+        <!-- Castell de Sa Crosta Scrub -->
+        <zone name="Zone_Hare" smin="0" smax="0" dmin="0" dmax="2" x="8350.0" z="11750.0" r="60"/>
+        <!-- Sant Miquel Scrub -->
+        <zone name="Zone_Hare" smin="0" smax="0" dmin="0" dmax="2" x="9450.0" z="12450.0" r="60"/>
+        <!-- Cooter's Ridge Scrub -->
+        <zone name="Zone_Hare" smin="0" smax="0" dmin="0" dmax="2" x="9850.0" z="13250.0" r="60"/>
+        <!-- Sant Joan Countryside -->
+        <zone name="Zone_Hare" smin="0" smax="0" dmin="0" dmax="2" x="10850.0" z="12950.0" r="60"/>
+        <!-- Es Pa Torrat Scrub -->
+        <zone name="Zone_Hare" smin="0" smax="0" dmin="0" dmax="2" x="11550.0" z="13862.0" r="60"/>
+        <!-- Smuggler Cove Scrub -->
+        <zone name="Zone_Hare" smin="0" smax="0" dmin="0" dmax="2" x="12344.0" z="13560.4" r="60"/>
+        <!-- Lord Litten Scrub -->
+        <zone name="Zone_Hare" smin="0" smax="0" dmin="0" dmax="2" x="12550.0" z="12650.0" r="60"/>
+        <!-- Las Dalias Scrub -->
+        <zone name="Zone_Hare" smin="0" smax="0" dmin="0" dmax="2" x="12250.0" z="11250.0" r="60"/>
+        <!-- Es Kettle Coastal Scrub -->
+        <zone name="Zone_Hare" smin="0" smax="0" dmin="0" dmax="2" x="12750.0" z="10350.0" r="60"/>
+        <!-- Santa Eularia Scrub -->
+        <zone name="Zone_Hare" smin="0" smax="0" dmin="0" dmax="2" x="11150.0" z="9850.0" r="60"/>
+        <!-- Es Pla Roig Scrub -->
+        <zone name="Zone_Hare" smin="0" smax="0" dmin="0" dmax="2" x="11050.0" z="8550.0" r="60"/>
+        <!-- Valle de la Danza Scrub -->
+        <zone name="Zone_Hare" smin="0" smax="0" dmin="0" dmax="2" x="10256.0" z="7860.4" r="60"/>
+        <!-- Bosque del Lodo Scrub -->
+        <zone name="Zone_Hare" smin="0" smax="0" dmin="0" dmax="2" x="9850.0" z="7250.0" r="60"/>
+        <!-- Sant Jordi Countryside -->
+        <zone name="Zone_Hare" smin="0" smax="0" dmin="0" dmax="2" x="7550.0" z="6350.0" r="60"/>
+        <!-- Casa Sobremesa Scrub -->
+        <zone name="Zone_Hare" smin="0" smax="0" dmin="0" dmax="2" x="5550.0" z="5650.0" r="60"/>
+        <!-- Es Cubells Coastal Scrub -->
+        <zone name="Zone_Hare" smin="0" smax="0" dmin="0" dmax="2" x="4350.0" z="5850.0" r="60"/>
+        <!-- Bosque Cabo Perdido Edge -->
+        <zone name="Zone_Hare" smin="0" smax="0" dmin="0" dmax="2" x="3650.0" z="5350.0" r="60"/>
+        <!-- Stonehenge Scrub -->
+        <zone name="Zone_Hare" smin="0" smax="0" dmin="0" dmax="2" x="2956.0" z="7960.4" r="60"/>
+        <!-- Sa Talaia Scrub -->
+        <zone name="Zone_Hare" smin="0" smax="0" dmin="0" dmax="2" x="4650.0" z="8150.0" r="60"/>
+        <!-- Villa Sin Retorno Scrub -->
+        <zone name="Zone_Hare" smin="0" smax="0" dmin="0" dmax="2" x="6339.6" z="7244.0" r="60"/>
+        <!-- Santa Jodienda Scrub -->
+        <zone name="Zone_Hare" smin="0" smax="0" dmin="0" dmax="2" x="9650.0" z="10550.0" r="60"/>
+        <!-- Sant Mantequilla Scrub -->
+        <zone name="Zone_Hare" smin="0" smax="0" dmin="0" dmax="2" x="8550.0" z="10250.0" r="60"/>
+        <!-- Presa de Sa Marmita Scrub -->
+        <zone name="Zone_Hare" smin="0" smax="0" dmin="0" dmax="2" x="7470.8" z="10762.0" r="60"/>
+        <!-- NE Headland Scrub -->
+        <zone name="Zone_Hare" smin="0" smax="0" dmin="0" dmax="2" x="13582.3" z="12874.6" r="60"/>
+        <!-- South Coast Scrub -->
+        <zone name="Zone_Hare" smin="0" smax="0" dmin="0" dmax="2" x="10169.3" z="2352.4" r="60"/>
+    </territory>
+</territory-type>

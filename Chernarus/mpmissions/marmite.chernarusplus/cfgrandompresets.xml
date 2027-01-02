@@ -101,6 +101,19 @@
 				<item name="VitaminBottle" chance="0.05" />
 				<item name="TetracyclineAntibiotics" chance="0.1" />
 				<item name="Thermometer" chance="0.05" />
+				<!-- MARMITE_MEDZ_SYNC START (managed by sync_medz_map_spawns.ps1 - do not edit inside) -->
+				<item name="MarmiteMedZ_Painkillers" chance="0.04" />
+				<item name="MarmiteMedZ_Painkillers" chance="0.03" />
+				<item name="MarmiteMedZ_Antidote" chance="0.03" />
+				<item name="MarmiteMedZ_DiagnosisKit" chance="0.02" />
+				<item name="MarmiteMedZ_SurgicalKit" chance="0.02" />
+				<item name="MarmiteMedZ_MedkitMedium" chance="0.02" />
+				<item name="MarmiteMedZ_DiagnosisKit" chance="0.01" />
+				<item name="MarmiteMedZ_TraumaInjector" chance="0.01" />
+				<item name="MarmiteMedZ_ZCure" chance="0.01" />
+				<item name="MarmiteMedZ_SurgicalKit" chance="0.01" />
+				<item name="MarmiteMedZ_MedkitLarge" chance="0.01" />
+				<!-- MARMITE_MEDZ_SYNC END -->
 		</cargo>
 		<cargo chance="0.25" name="toolsPolice">
 				<item name="Battery9V" chance="0.1" />

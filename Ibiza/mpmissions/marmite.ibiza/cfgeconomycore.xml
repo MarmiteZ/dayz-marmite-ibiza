@@ -62,4 +62,10 @@ Do not forget to add attribute act="car", if root class represents moveable vehi
 		<file name="types_marmite_clothing.xml" type="types"/>
 	</ce>
 
+	<!-- Marmite MedZ - medical loot -->
+	<ce folder="db/marmite_medz">
+		<file name="types_marmitemedz.xml" type="types"/>
+		<file name="cfgspawnabletypes_marmitemedz.xml" type="spawnabletypes"/>
+	</ce>
+
 </economycore>

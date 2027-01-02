@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Marmite MedZ kit cargo. Managed by Marmite_MedZ_source\tools\sync_medz_map_spawns.ps1 - do not edit by hand. -->
+<spawnabletypes>
+    <type name="MarmiteMedZ_IFAK_Black">
+            <cargo chance="0.45">
+                <item name="BandageDressing" chance="1.00" />
+            </cargo>
+        </type>
+    <type name="MarmiteMedZ_AFAK_Black">
+            <cargo chance="0.45">
+                <item name="BandageDressing" chance="1.00" />
+            </cargo>
+        </type>
+    <type name="MarmiteMedZ_IFAK_Brown">
+            <cargo chance="0.45">
+                <item name="BandageDressing" chance="1.00" />
+            </cargo>
+        </type>
+    <type name="MarmiteMedZ_AFAK_Brown">
+            <cargo chance="0.45">
+                <item name="BandageDressing" chance="1.00" />
+            </cargo>
+        </type>
+    <type name="MarmiteMedZ_IFAK_Green">
+            <cargo chance="0.45">
+                <item name="BandageDressing" chance="1.00" />
+            </cargo>
+        </type>
+    <type name="MarmiteMedZ_AFAK_Green">
+            <cargo chance="0.45">
+                <item name="BandageDressing" chance="1.00" />
+            </cargo>
+        </type>
+    <type name="MarmiteMedZ_IFAK_Yellow">
+            <cargo chance="0.45">
+                <item name="BandageDressing" chance="1.00" />
+            </cargo>
+        </type>
+    <type name="MarmiteMedZ_AFAK_Yellow">
+            <cargo chance="0.45">
+                <item name="BandageDressing" chance="1.00" />
+            </cargo>
+        </type>
+    <type name="MarmiteMedZ_MedkitSmall">
+            <cargo chance="0.35">
+                <item name="BandageDressing" chance="1.00" />
+            </cargo>
+        </type>
+    <type name="MarmiteMedZ_MedkitMedium">
+            <cargo chance="0.35">
+                <item name="BandageDressing" chance="1.00" />
+            </cargo>
+        </type>
+    <type name="MarmiteMedZ_MedkitLarge">
+            <cargo chance="0.35">
+                <item name="BandageDressing" chance="1.00" />
+            </cargo>
+        </type>
+</spawnabletypes>

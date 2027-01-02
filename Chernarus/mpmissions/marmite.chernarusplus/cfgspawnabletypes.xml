@@ -333,6 +333,11 @@
 		<cargo chance="0.2">
 			<item name="VitaminBottle" />
 		</cargo>
+		<!-- MARMITE_MEDZ_SYNC START (managed by sync_medz_map_spawns.ps1 - do not edit inside) -->
+		<cargo chance="0.08">
+			<item name="MarmiteMedZ_Painkillers" />
+		</cargo>
+		<!-- MARMITE_MEDZ_SYNC END -->
 	</type>
 	<type name="Slingbag_Black">
 		<cargo preset="foodVillage" />
@@ -369,6 +374,11 @@
 		<cargo chance="0.6">
 			<item name="VitaminBottle" />
 		</cargo>
+		<!-- MARMITE_MEDZ_SYNC START (managed by sync_medz_map_spawns.ps1 - do not edit inside) -->
+		<cargo chance="0.08">
+			<item name="MarmiteMedZ_Painkillers" />
+		</cargo>
+		<!-- MARMITE_MEDZ_SYNC END -->
 	</type>
 	<type name="HipPack_Party">
 		<cargo chance="0.02">
@@ -391,6 +401,14 @@
 		</cargo>
 		<cargo preset="foodArmy" />
 		<cargo preset="mixArmy" />
+		<!-- MARMITE_MEDZ_SYNC START (managed by sync_medz_map_spawns.ps1 - do not edit inside) -->
+		<cargo chance="0.06">
+			<item name="MarmiteMedZ_MedkitMedium" />
+		</cargo>
+		<cargo chance="0.04">
+			<item name="MarmiteMedZ_SurgicalKit" />
+		</cargo>
+		<!-- MARMITE_MEDZ_SYNC END -->
 	</type>
 	<type name="DuffelBagSmall_Green">
 		<cargo preset="foodArmy" />

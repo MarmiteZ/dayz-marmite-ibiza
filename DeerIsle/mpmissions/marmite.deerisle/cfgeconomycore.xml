@@ -72,15 +72,6 @@ Do not forget to add attribute act="car", if root class represents moveable vehi
 	</ce>
 	<!-- end of snafu guns -->
 
-	<!-- terje -->
-	<ce folder="db/terje">
-		<file name="Types_Required_items.xml" type="types" />
-		<file name="Types_Optional_items.xml" type="types" />
-		<file name="Types_Skills.xml" type="types" />
-		<file name="Types_TerjeSkills_compatible_items.xml" type="types" />
-	</ce>
-	<!-- end of terje -->
-
 	<!-- backpack -->
 	<ce folder="db/nomadbackpack">
 		<file name="types_nomadbackpack.xml" type="types" />

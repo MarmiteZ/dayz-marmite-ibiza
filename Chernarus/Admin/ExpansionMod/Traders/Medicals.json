@@ -13,8 +13,7 @@
     "DisplayCurrencyName": "",
     "UseCategoryOrder": 0,
     "Categories": [
-        "Medical",
-        "Terje_Medicine:1"
+        "Medical"
     ],
     "Items": {}
 }

@@ -12,19 +12,6 @@
     "DebugLogging": 0,
     "ClassBlacklist": [],
     "ExtraMedicalClasses": [],
-    "MedicalClassPrefixes": [
-        "TerjeAmpoule",
-        "TerjeInjector",
-        "TerjePills",
-        "TerjeSalve",
-        "TerjeBandage",
-        "TerjePlaster",
-        "TerjeExpressTest",
-        "TerjeSyringe",
-        "TerjeImprovisedSyringe",
-        "TerjeSurgical",
-        "TerjeStethoscope",
-        "TerjeFirstAidKit"
-    ],
+    "MedicalClassPrefixes": [    ],
     "ExtraMedicalContainers": []
 }

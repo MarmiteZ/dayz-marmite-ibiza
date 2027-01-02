@@ -58,16 +58,6 @@ Do not forget to add attribute act="car", if root class represents moveable vehi
 		<file name="expansion_spawnabletypes.xml" type="spawnabletypes"/>
 		<file name="expansion_events.xml" type="events"/>
 	</ce>
-	<ce folder="db/terje">
-		<file name="Types_Required_items.xml" type="spawnabletypes"/>
-		<file name="Types_Required_items.xml" type="types"/>
-		<file name="Types_Optional_items.xml" type="spawnabletypes"/>
-		<file name="Types_Optional_items.xml" type="types"/>
-		<file name="Types_Skills.xml" type="spawnabletypes"/>
-		<file name="Types_Skills.xml" type="types"/>
-		<file name="Types_TerjeSkills_compatible_items.xml" type="spawnabletypes"/>
-		<file name="Types_TerjeSkills_compatible_items.xml" type="types"/>
-	</ce>
 	<ce folder="db/nomadbackpack">
 		<file name="cfgSpawnAbleTypes.xml" type="spawnabletypes"/>
 		<file name="types_nomadbackpack.xml" type="types"/>

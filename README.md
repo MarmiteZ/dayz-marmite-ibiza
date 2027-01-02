@@ -16,13 +16,12 @@ Each map has its own folder. Pick the map you want to run and use both folders l
 
 ## What's in each folder
 
-- **`Admin/`**: Server profile configs, including a `serverDZ.cfg` template and the settings for DayZ Expansion (`ExpansionMod/`), TerjeMods (`TerjeSettings/`) and the Marmite mods (`Marmite/`), along with settings for other server features.
+- **`Admin/`**: Server profile configs, including a `serverDZ.cfg` template and the settings for DayZ Expansion (`ExpansionMod/`) and the Marmite mods (`Marmite/`), along with settings for other server features.
 - **`mpmissions/`**: The mission and Central Economy (CE) files for that map, such as loot types, events, spawn points, animal territories and the mission's `init.c`.
 
 ## Required mods
 
 - **[DayZ Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=2572331007)**: Use the DayZ Expansion Bundle together with [DayZ-Expansion-Licensed](https://steamcommunity.com/sharedfiles/filedetails/?id=2116157322) and the other dependencies listed on its Workshop page.
-- **TerjeMods (Terje)**: Install [Terje-Core](https://steamcommunity.com/sharedfiles/filedetails/?id=3649957186) along with the Terje modules, including [Terje-Medicine](https://steamcommunity.com/sharedfiles/filedetails/?id=3649957536), [Terje-Skills](https://steamcommunity.com/sharedfiles/filedetails/?id=3649958397), [Terje-StartScreen](https://steamcommunity.com/sharedfiles/filedetails/?id=3649959402) and [Terje-Radiation](https://steamcommunity.com/sharedfiles/filedetails/?id=3649958757).
 - **[Marmite Server Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=3859660511)**: The MetaMarmite mods bundled into one package. Load the pack instead of the individual mods included in it.
 
 Map mods are separate from the Server Pack. Install any map mod your chosen map needs from Steam Workshop.
@@ -52,7 +51,7 @@ This repository is public, so the files here have been cleaned up before sharing
 
 - Admin passwords are redacted. `passwordAdmin` in each `Admin/serverDZ.cfg` is set to `CHANGE_ME`.
 - VPP `credentials.txt`, BattlEye `BEServer*.cfg` files and BattlEye binaries are excluded.
-- Persistence (`storage_*`, `terje_storage`), logs, player data and backups are excluded.
+- Persistence (`storage_*`), logs, player data and backups are excluded.
 
 ## Join the community
 

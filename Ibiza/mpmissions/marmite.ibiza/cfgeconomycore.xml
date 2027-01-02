@@ -45,15 +45,7 @@ Do not forget to add attribute act="car", if root class represents moveable vehi
 		<file name="expansion_spawnabletypes.xml" type="spawnabletypes"/>
 	</ce>
 
-	<!-- terje (Core / Medicine / Skills) -->
-	<ce folder="db/terje">
-		<file name="Types_Required_items.xml" type="types"/>
-		<file name="Types_Optional_items.xml" type="types"/>
-		<file name="Types_Skills.xml" type="types"/>
-		<file name="Types_TerjeSkills_compatible_items.xml" type="types"/>
-	</ce>
-
-	<!-- terje (Core / Medicine / Skills) 
+	<!-- MMG (disabled) 
 	<ce folder="db/mmg">
 		<file name="MMG_Storage_Types.xml" type="types"/>
 		<file name="MMGCC_types.xml" type="types"/>

@@ -333,15 +333,6 @@
 		<cargo chance="0.2">
 			<item name="VitaminBottle" />
 		</cargo>
-		<cargo chance="0.15">
-			<item name="TerjeBandageHemostatic" />
-		</cargo>
-		<cargo chance="0.10">
-			<item name="TerjePlaster" />
-		</cargo>
-		<cargo chance="0.08">
-			<item name="TerjePillsPainkillerTablets" />
-		</cargo>
 	</type>
 	<type name="Slingbag_Black">
 		<cargo preset="foodVillage" />
@@ -378,12 +369,6 @@
 		<cargo chance="0.6">
 			<item name="VitaminBottle" />
 		</cargo>
-		<cargo chance="0.15">
-			<item name="TerjeBandageHemostatic" />
-		</cargo>
-		<cargo chance="0.08">
-			<item name="TerjePillsParacetamol" />
-		</cargo>
 	</type>
 	<type name="HipPack_Party">
 		<cargo chance="0.02">
@@ -406,15 +391,6 @@
 		</cargo>
 		<cargo preset="foodArmy" />
 		<cargo preset="mixArmy" />
-		<cargo chance="0.12">
-			<item name="TerjeBandageHemostatic" />
-		</cargo>
-		<cargo chance="0.06">
-			<item name="TerjeFirstAidKitMedium" />
-		</cargo>
-		<cargo chance="0.04">
-			<item name="TerjeSurgicalKit" />
-		</cargo>
 	</type>
 	<type name="DuffelBagSmall_Green">
 		<cargo preset="foodArmy" />

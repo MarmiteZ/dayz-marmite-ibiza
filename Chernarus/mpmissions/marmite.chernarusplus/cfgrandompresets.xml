@@ -101,24 +101,6 @@
 				<item name="VitaminBottle" chance="0.05" />
 				<item name="TetracyclineAntibiotics" chance="0.1" />
 				<item name="Thermometer" chance="0.05" />
-				<item name="TerjeBandageHemostatic" chance="0.05" />
-				<item name="TerjePlaster" chance="0.04" />
-				<item name="TerjePillsPainkillerTablets" chance="0.04" />
-				<item name="TerjePillsParacetamol" chance="0.03" />
-				<item name="TerjePillsCharcoalTablets" chance="0.03" />
-				<item name="TerjeSalveFinalgon" chance="0.03" />
-				<item name="TerjeSyringeEmpty" chance="0.03" />
-				<item name="TerjeExpressTestAgents" chance="0.02" />
-				<item name="TerjeAmpouleMorphine" chance="0.02" />
-				<item name="TerjeAmpouleAlcohol" chance="0.02" />
-				<item name="TerjeSurgicalKit" chance="0.02" />
-				<item name="TerjeFirstAidKitMedium" chance="0.02" />
-				<item name="TerjeStethoscope" chance="0.01" />
-				<item name="TerjeInjectorReanimatal" chance="0.01" />
-				<item name="TerjeAmpouleZivirol" chance="0.01" />
-				<item name="TerjeSurgicalTool_White" chance="0.01" />
-				<item name="Defibrillator" chance="0.01" />
-				<item name="TerjeFirstAidKitLarge" chance="0.01" />
 		</cargo>
 		<cargo chance="0.25" name="toolsPolice">
 				<item name="Battery9V" chance="0.1" />
